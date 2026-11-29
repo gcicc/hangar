@@ -74,22 +74,6 @@
     "type": "Government"
    },
    {
-    "agency": "CNSA",
-    "flights": 1,
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhang_zhiyuan_o_image_thumbnail_20260524125922.png",
-    "name": "Zhang Zhiyuan",
-    "status": "Active",
-    "type": "Government"
-   },
-   {
-    "agency": "CNSA",
-    "flights": 1,
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/lai_ka-ying_off_image_thumbnail_20260524130423.png",
-    "name": "Lai Ka-ying",
-    "status": "Active",
-    "type": "Government"
-   },
-   {
     "agency": "CCCP",
     "flights": 1,
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/laika_image_thumbnail_20261102201325.jpeg",
@@ -104,17 +88,9 @@
     "name": "Wu Yi",
     "status": "Active",
     "type": "Government"
-   },
-   {
-    "agency": "SUPARCO",
-    "flights": 1,
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/muhammad_zeesha_image_thumbnail_20261124223937.jpeg",
-    "name": "Muhammad Zeeshan Ali",
-    "status": "Active",
-    "type": "Government"
    }
   ],
-  "astronauts_count": 14,
+  "astronauts_count": 11,
   "cadence": {
    "labels": [
     "2026-05",
@@ -164,8 +140,8 @@
    "mission": "USSF-380",
    "mission_type": "Government/Top Secret",
    "name": "Falcon 9 Block 5 | USSF-380",
-   "net": "2026-11-30T02:26:00Z",
-   "net_precision": "MIN",
+   "net": "2026-11-30T04:22:05Z",
+   "net_precision": "SEC",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
    "pad_location": "Vandenberg SFB, CA, USA",
@@ -195,7 +171,7 @@
   },
   "pads": [
    {
-    "count": 58,
+    "count": 59,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -205,7 +181,7 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 32,
+    "count": 31,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -702,8 +678,8 @@
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/d74afbc7-0de5-491c-be05-4e9c31f736ac",
     "webcast_live": false,
     "webcasts": []
@@ -2056,8 +2032,8 @@
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/d74afbc7-0de5-491c-be05-4e9c31f736ac",
     "webcast_live": false,
     "webcasts": [
@@ -2087,8 +2063,8 @@
     "mission": "USSF-380",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | USSF-380",
-    "net": "2026-11-30T02:26:00Z",
-    "net_precision": "MIN",
+    "net": "2026-11-30T04:22:05Z",
+    "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
@@ -2486,28 +2462,28 @@
     "webcasts": []
    },
    {
-    "description": "AST SpaceMobile\u2019s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applicatio",
-    "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_thumbnail_20240919072420.jpeg",
-    "lat": 28.56194122,
-    "lon": -80.57735736,
-    "mission": "BlueBird 14-16 (Block 2 #9-11)",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+    "description": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+    "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Tracking Layer A",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
     "net": "2026-12-31T00:00:00Z",
     "net_precision": "Q4",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 40",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
     "status": "TBD",
     "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/11b218b1-5e40-4b9d-854e-50320299239d",
+    "url": "https://nextspaceflight.com/launches/details/2d0472b9-463d-49c8-afb1-7925e49a3368",
     "webcast_live": false,
     "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-11-29T16:47:39.905128+00:00"
+ "fetched_at": "2026-11-29T23:47:25.328634+00:00"
 }
