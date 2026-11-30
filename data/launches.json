@@ -155,7 +155,7 @@
   },
   "pads": [
    {
-    "count": 61,
+    "count": 63,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -165,7 +165,7 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 31,
+    "count": 30,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -437,16 +437,6 @@
    {
     "count": 2,
     "last_net": "2026-12-31T00:00:00Z",
-    "lat": 28.458,
-    "location": "Cape Canaveral SFS, FL, USA",
-    "lon": -80.528,
-    "name": "Unknown Pad",
-    "spacex": true,
-    "top_provider": "SpaceX"
-   },
-   {
-    "count": 2,
-    "last_net": "2026-12-31T00:00:00Z",
     "lat": -39.260881,
     "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "lon": 177.865826,
@@ -633,6 +623,16 @@
     "name": "South China Sea (launch location 4)",
     "spacex": false,
     "top_provider": "CAS Space"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": 28.458,
+    "location": "Cape Canaveral SFS, FL, USA",
+    "lon": -80.528,
+    "name": "Unknown Pad",
+    "spacex": true,
+    "top_provider": "SpaceX"
    }
   ],
   "passengers": [
@@ -1979,44 +1979,6 @@
   },
   "upcoming": [
    {
-    "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 28.56194122,
-    "lon": -80.57735736,
-    "mission": "Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell)",
-    "mission_type": "Resupply",
-    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James \u201cJim\u201d A. Lovell)",
-    "net": "2026-11-29T15:47:23Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 40",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/d74afbc7-0de5-491c-be05-4e9c31f736ac",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "NASA",
-      "url": "https://www.youtube.com/watch?v=p60kliiJUTs"
-     },
-     {
-      "official": true,
-      "publisher": "NASA",
-      "url": "https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-launch/"
-     },
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2gqOaJVRyzQolq"
-     }
-    ]
-   },
-   {
     "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
     "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2032,8 +1994,8 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "In Flight",
-    "status_name": "Launch in Flight",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/b0d27def-0a88-44c3-a947-1fd5b8503e2c",
     "webcast_live": false,
     "webcasts": [
@@ -2114,11 +2076,17 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
+     }
+    ]
    },
    {
     "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Eart",
@@ -2147,6 +2115,28 @@
       "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
      }
     ]
+   },
+   {
+    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "OneWeb 21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | OneWeb 21",
+    "net": "2026-12-06T15:44:00Z",
+    "net_precision": "MIN",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+    "webcast_live": false,
+    "webcasts": []
    },
    {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
@@ -2255,72 +2245,6 @@
     "status": "TBD",
     "status_name": "To Be Determined",
     "url": "https://nextspaceflight.com/launches/details/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "OneWeb 21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | OneWeb 21",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 28.458,
-    "lon": -80.528,
-    "mission": "SDA Tranche 2 Transport Layer D",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "PO",
-    "pad": "Unknown Pad",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/71df1dd0-d658-4762-b0bc-0fca6886aea7",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-    "id": "71ed4649-8d71-42e8-8548-d42ffa2c5a6e",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "SDA Tranche 2 Transport Layer E",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer E",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/71ed4649-8d71-42e8-8548-d42ffa2c5a6e",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2466,8 +2390,74 @@
     "url": "https://nextspaceflight.com/launches/details/dca8749f-1552-485a-8061-f1ad79055b8d",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+    "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Tracking Layer D",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/a9ee8337-127d-4f17-9e3a-a07999f80099",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
+    "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Transport Layer D",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
+    "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Transport Layer F",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-11-30T06:51:01.875213+00:00"
+ "fetched_at": "2026-11-30T20:55:11.758011+00:00"
 }
