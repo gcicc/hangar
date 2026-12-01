@@ -99,7 +99,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "note": "Current month is incomplete; earliest sampled month omitted.",
    "other": [
@@ -109,9 +110,11 @@
     12,
     19,
     10,
-    19
+    19,
+    1
    ],
    "partial": [
+    false,
     false,
     false,
     false,
@@ -127,35 +130,36 @@
     14,
     8,
     11,
-    8
+    8,
+    0
    ]
   },
   "calls_used": 4,
   "next": {
    "description": "Details TBD.",
-   "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
-   "lat": 21.133333,
-   "lon": 112.683333,
+   "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+   "lat": 40.969117,
+   "lon": 100.343333,
    "mission": "Unknown Payload",
    "mission_type": "Unknown",
-   "name": "Kinetica 1 | Unknown Payload",
-   "net": "2026-12-01T01:45:00Z",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "net": "2026-12-02T11:55:00Z",
    "net_precision": "HR",
    "orbit": "N/A",
-   "pad": "South China Sea (launch location 4)",
-   "pad_location": "Haiyang Oriental Spaceport",
-   "provider": "CAS Space",
-   "rocket": "Kinetica 1",
+   "pad": "Launch Area 95A",
+   "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "provider": "ExPace",
+   "rocket": "Kuaizhou 11",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/8b46d360-6b3b-423f-9036-d5568e485624",
+   "url": "https://nextspaceflight.com/launches/details/e2523821-9760-4cb4-ad1f-7ce2e30419bd",
    "webcast_live": false,
    "webcasts": []
   },
   "pads": [
    {
-    "count": 63,
+    "count": 62,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -165,7 +169,7 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 30,
+    "count": 29,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -376,6 +380,16 @@
    },
    {
     "count": 2,
+    "last_net": "2026-12-01T01:49:00Z",
+    "lat": 21.133333,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 112.683333,
+    "name": "South China Sea (launch location 4)",
+    "spacex": false,
+    "top_provider": "CAS Space"
+   },
+   {
+    "count": 2,
     "last_net": "2026-11-25T00:18:52Z",
     "lat": 40.957893,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -403,6 +417,16 @@
     "name": "Yellow Sea (launch location 5)",
     "spacex": false,
     "top_provider": "Orienspace Technology"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": 69.1084,
+    "location": "And\u00f8ya Spaceport",
+    "lon": 15.5895,
+    "name": "Orbital Launch Pad",
+    "spacex": false,
+    "top_provider": "Isar Aerospace"
    },
    {
     "count": 2,
@@ -493,16 +517,6 @@
     "name": "LC-2",
     "spacex": false,
     "top_provider": "Korea Aerospace Research Institute"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-09-05T20:12:00Z",
-    "lat": 69.1084,
-    "location": "And\u00f8ya Spaceport",
-    "lon": 15.5895,
-    "name": "Orbital Launch Pad",
-    "spacex": false,
-    "top_provider": "Isar Aerospace"
    },
    {
     "count": 1,
@@ -616,16 +630,6 @@
    },
    {
     "count": 1,
-    "last_net": "2026-12-01T01:45:00Z",
-    "lat": 21.133333,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 112.683333,
-    "name": "South China Sea (launch location 4)",
-    "spacex": false,
-    "top_provider": "CAS Space"
-   },
-   {
-    "count": 1,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 28.458,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -646,6 +650,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
+    "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+    "lat": 21.133333,
+    "lon": 112.683333,
+    "mission": "Tiangang Group 01",
+    "mission_type": "Navigation",
+    "name": "Kinetica 1 | Tiangang Group 01",
+    "net": "2026-12-01T01:49:00Z",
+    "net_precision": "MIN",
+    "orbit": "SSO",
+    "pad": "South China Sea (launch location 4)",
+    "pad_location": "Haiyang Oriental Spaceport",
+    "provider": "CAS Space",
+    "rocket": "Kinetica 1",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/8b46d360-6b3b-423f-9036-d5568e485624",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
     "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -1943,97 +1969,37 @@
     "url": "https://nextspaceflight.com/launches/details/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "USSF-259 is a classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
-    "id": "17c71937-dd80-406f-bb47-0c9ee9a24276",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-259",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-259",
-    "net": "2026-09-17T01:07:56Z",
-    "net_precision": "SEC",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/17c71937-dd80-406f-bb47-0c9ee9a24276",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 88,
-   "spacex_share": 0.44,
+   "spacex_sampled": 87,
+   "spacex_share": 0.435,
    "window": {
-    "from": "2026-04-14",
-    "to": "2026-11-30"
+    "from": "2026-04-15",
+    "to": "2026-12-01"
    }
   },
   "upcoming": [
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
-    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-380",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-380",
-    "net": "2026-11-30T04:22:05Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2ybQqgpAAEJmBB"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=6l2g2CgK1nM"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=IwYSJ4ne7GM"
-     }
-    ]
-   },
-   {
-    "description": "Details TBD.",
+    "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
     "id": "8b46d360-6b3b-423f-9036-d5568e485624",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
     "lat": 21.133333,
     "lon": 112.683333,
-    "mission": "Unknown Payload",
-    "mission_type": "Unknown",
-    "name": "Kinetica 1 | Unknown Payload",
-    "net": "2026-12-01T01:45:00Z",
-    "net_precision": "HR",
-    "orbit": "N/A",
+    "mission": "Tiangang Group 01",
+    "mission_type": "Navigation",
+    "name": "Kinetica 1 | Tiangang Group 01",
+    "net": "2026-12-01T01:49:00Z",
+    "net_precision": "MIN",
+    "orbit": "SSO",
     "pad": "South China Sea (launch location 4)",
     "pad_location": "Haiyang Oriental Spaceport",
     "provider": "CAS Space",
     "rocket": "Kinetica 1",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/8b46d360-6b3b-423f-9036-d5568e485624",
     "webcast_live": false,
     "webcasts": []
@@ -2069,7 +2035,7 @@
     "mission": "NROL-132",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | NROL-132",
-    "net": "2026-12-02T20:30:00Z",
+    "net": "2026-12-03T20:16:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
@@ -2456,8 +2422,30 @@
     "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space\u2019s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
+    "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg",
+    "lat": 69.1084,
+    "lon": 15.5895,
+    "mission": "AT-Astra and Others (Spectrum Flight 3)",
+    "mission_type": "Technology",
+    "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "SSO",
+    "pad": "Orbital Launch Pad",
+    "pad_location": "And\u00f8ya Spaceport",
+    "provider": "Isar Aerospace",
+    "rocket": "Spectrum",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/dff42a2e-f047-48d7-b260-3888d3a4fe33",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-11-30T20:55:11.758011+00:00"
+ "fetched_at": "2026-12-01T10:28:08.112270+00:00"
 }
