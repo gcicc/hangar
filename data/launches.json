@@ -379,14 +379,14 @@
     "top_provider": "Avio S.p.A"
    },
    {
-    "count": 2,
-    "last_net": "2026-12-01T01:49:00Z",
-    "lat": 21.133333,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 112.683333,
-    "name": "South China Sea (launch location 4)",
+    "count": 3,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": -39.260881,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.865826,
+    "name": "Unknown Pad",
     "spacex": false,
-    "top_provider": "CAS Space"
+    "top_provider": "Rocket Lab"
    },
    {
     "count": 2,
@@ -420,16 +420,6 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 69.1084,
-    "location": "And\u00f8ya Spaceport",
-    "lon": 15.5895,
-    "name": "Orbital Launch Pad",
-    "spacex": false,
-    "top_provider": "Isar Aerospace"
-   },
-   {
-    "count": 2,
     "last_net": "2026-07-23T12:00:00Z",
     "lat": 28.245504,
     "location": "Xichang Satellite Launch Center, People's Republic of China",
@@ -459,14 +449,14 @@
     "top_provider": "Rocket Lab"
    },
    {
-    "count": 2,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": -39.260881,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.865826,
-    "name": "Unknown Pad",
+    "count": 1,
+    "last_net": "2026-12-01T01:49:00Z",
+    "lat": 21.133333,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 112.683333,
+    "name": "South China Sea (launch location 4)",
     "spacex": false,
-    "top_provider": "Rocket Lab"
+    "top_provider": "CAS Space"
    },
    {
     "count": 1,
@@ -517,6 +507,16 @@
     "name": "LC-2",
     "spacex": false,
     "top_provider": "Korea Aerospace Research Institute"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-09-05T20:12:00Z",
+    "lat": 69.1084,
+    "location": "And\u00f8ya Spaceport",
+    "lon": 15.5895,
+    "name": "Orbital Launch Pad",
+    "spacex": false,
+    "top_provider": "Isar Aerospace"
    },
    {
     "count": 1,
@@ -637,6 +637,16 @@
     "name": "Unknown Pad",
     "spacex": true,
     "top_provider": "SpaceX"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": 67.877368,
+    "location": "Esrange Space Center",
+    "lon": 21.165001,
+    "name": "Launch Complex 3B",
+    "spacex": false,
+    "top_provider": "European Space Agency"
    }
   ],
   "passengers": [
@@ -1983,28 +1993,6 @@
   },
   "upcoming": [
    {
-    "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
-    "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
-    "lat": 21.133333,
-    "lon": 112.683333,
-    "mission": "Tiangang Group 01",
-    "mission_type": "Navigation",
-    "name": "Kinetica 1 | Tiangang Group 01",
-    "net": "2026-12-01T01:49:00Z",
-    "net_precision": "MIN",
-    "orbit": "SSO",
-    "pad": "South China Sea (launch location 4)",
-    "pad_location": "Haiyang Oriental Spaceport",
-    "provider": "CAS Space",
-    "rocket": "Kinetica 1",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/8b46d360-6b3b-423f-9036-d5568e485624",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "Details TBD.",
     "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
@@ -2025,34 +2013,6 @@
     "url": "https://nextspaceflight.com/launches/details/e2523821-9760-4cb4-ad1f-7ce2e30419bd",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "NROL-132",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | NROL-132",
-    "net": "2026-12-03T20:16:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
-     }
-    ]
    },
    {
     "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Eart",
@@ -2079,6 +2039,34 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
+     }
+    ]
+   },
+   {
+    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "NROL-132",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "net": "2026-12-04T20:02:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
      }
     ]
    },
@@ -2424,28 +2412,50 @@
     "webcasts": []
    },
    {
-    "description": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space\u2019s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-    "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_thumbnail_20250321072643.jpeg",
-    "lat": 69.1084,
-    "lon": 15.5895,
-    "mission": "AT-Astra and Others (Spectrum Flight 3)",
-    "mission_type": "Technology",
-    "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+    "description": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
+    "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_thumbnail_20250919095336.jpeg",
+    "lat": 67.877368,
+    "lon": 21.165001,
+    "mission": "T1H-1",
+    "mission_type": "Test Flight",
+    "name": "Themis Demonstrator | T1H-1",
     "net": "2026-12-31T00:00:00Z",
     "net_precision": "Q4",
-    "orbit": "SSO",
-    "pad": "Orbital Launch Pad",
-    "pad_location": "And\u00f8ya Spaceport",
-    "provider": "Isar Aerospace",
-    "rocket": "Spectrum",
+    "orbit": "Sub",
+    "pad": "Launch Complex 3B",
+    "pad_location": "Esrange Space Center",
+    "provider": "European Space Agency",
+    "rocket": "Themis Demonstrator",
     "status": "TBD",
     "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/dff42a2e-f047-48d7-b260-3888d3a4fe33",
+    "url": "https://nextspaceflight.com/launches/details/3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
+    "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "iQPS Launch 11",
+    "mission_type": "Earth Science",
+    "name": "Electron | iQPS Launch 11",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Y",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
     "webcast_live": false,
     "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-01T10:28:08.112270+00:00"
+ "fetched_at": "2026-12-02T10:20:43.046087+00:00"
 }
