@@ -111,7 +111,7 @@
     19,
     10,
     19,
-    1
+    3
    ],
    "partial": [
     false,
@@ -136,30 +136,36 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Details TBD.",
-   "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-   "lat": 40.969117,
-   "lon": 100.343333,
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-02T11:55:00Z",
-   "net_precision": "HR",
-   "orbit": "N/A",
-   "pad": "Launch Area 95A",
-   "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "provider": "ExPace",
-   "rocket": "Kuaizhou 11",
+   "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Eart",
+   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "lat": 28.56194122,
+   "lon": -80.57735736,
+   "mission": "CHORUS",
+   "mission_type": "Earth Science",
+   "name": "Falcon 9 Block 5 | CHORUS",
+   "net": "2026-12-04T12:55:00Z",
+   "net_precision": "MIN",
+   "orbit": "LEO",
+   "pad": "Space Launch Complex 40",
+   "pad_location": "Cape Canaveral SFS, FL, USA",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+   "url": "https://nextspaceflight.com/launches/details/8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "X",
+     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
+    }
+   ]
   },
   "pads": [
    {
-    "count": 62,
+    "count": 63,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -230,6 +236,16 @@
    },
    {
     "count": 5,
+    "last_net": "2026-12-03T04:00:00Z",
+    "lat": 62.9273,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.45,
+    "name": "43/3 (43L)",
+    "spacex": false,
+    "top_provider": "Russian Space Forces"
+   },
+   {
+    "count": 5,
     "last_net": "2026-12-18T00:36:00Z",
     "lat": 5.256319,
     "location": "Guiana Space Centre, French Guiana",
@@ -257,6 +273,16 @@
     "name": "201",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 4,
+    "last_net": "2026-12-02T11:56:00Z",
+    "lat": 40.969117,
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "lon": 100.343333,
+    "name": "Launch Area 95A",
+    "spacex": false,
+    "top_provider": "ExPace"
    },
    {
     "count": 4,
@@ -300,16 +326,6 @@
    },
    {
     "count": 4,
-    "last_net": "2026-12-02T11:55:00Z",
-    "lat": 40.969117,
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "lon": 100.343333,
-    "name": "Launch Area 95A",
-    "spacex": false,
-    "top_provider": "ExPace"
-   },
-   {
-    "count": 4,
     "last_net": "2026-10-14T11:40:00Z",
     "lat": 40.91491,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -340,16 +356,6 @@
    },
    {
     "count": 3,
-    "last_net": "2026-11-07T13:22:00Z",
-    "lat": 62.9273,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.45,
-    "name": "43/3 (43L)",
-    "spacex": false,
-    "top_provider": "Russian Space Forces"
-   },
-   {
-    "count": 3,
     "last_net": "2026-10-19T19:41:03Z",
     "lat": 30.400938,
     "location": "Tanegashima Space Center, Japan",
@@ -377,16 +383,6 @@
     "name": "Ariane Launch Area 1 (ELV)",
     "spacex": false,
     "top_provider": "Avio S.p.A"
-   },
-   {
-    "count": 3,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": -39.260881,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.865826,
-    "name": "Unknown Pad",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
    },
    {
     "count": 2,
@@ -430,21 +426,21 @@
    },
    {
     "count": 2,
-    "last_net": "2026-07-19T17:51:00Z",
-    "lat": 62.92883,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.457098,
-    "name": "43/4 (43R)",
-    "spacex": false,
-    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
-   },
-   {
-    "count": 2,
     "last_net": "2026-06-11T08:00:00Z",
     "lat": 37.833262,
     "location": "Wallops Flight Facility, Virginia, USA",
     "lon": -75.488235,
     "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": -39.260881,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.865826,
+    "name": "Unknown Pad",
     "spacex": false,
     "top_provider": "Rocket Lab"
    },
@@ -550,6 +546,16 @@
    },
    {
     "count": 1,
+    "last_net": "2026-07-19T17:51:00Z",
+    "lat": 62.92883,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.457098,
+    "name": "43/4 (43R)",
+    "spacex": false,
+    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
+   },
+   {
+    "count": 1,
     "last_net": "2026-07-18T06:35:30Z",
     "lat": 13.733,
     "location": "Satish Dhawan Space Centre, India",
@@ -637,16 +643,6 @@
     "name": "Unknown Pad",
     "spacex": true,
     "top_provider": "SpaceX"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 67.877368,
-    "location": "Esrange Space Center",
-    "lon": 21.165001,
-    "name": "Launch Complex 3B",
-    "spacex": false,
-    "top_provider": "European Space Agency"
    }
   ],
   "passengers": [
@@ -660,6 +656,50 @@
    }
   ],
   "previous": [
+   {
+    "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "lat": 62.9273,
+    "lon": 40.45,
+    "mission": "16 x Rassvet-3",
+    "mission_type": "Communications",
+    "name": "Soyuz 2.1b | 16 x Rassvet-3",
+    "net": "2026-12-03T04:00:00Z",
+    "net_precision": "HR",
+    "orbit": "PO",
+    "pad": "43/3 (43L)",
+    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
+    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+    "rocket": "Soyuz 2.1b",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
+    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+    "lat": 40.969117,
+    "lon": 100.343333,
+    "mission": "DEAR-6 & DEAR-11",
+    "mission_type": "Technology",
+    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
+    "net": "2026-12-02T11:56:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Launch Area 95A",
+    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "provider": "ExPace",
+    "rocket": "Kuaizhou 11",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
     "id": "8b46d360-6b3b-423f-9036-d5568e485624",
@@ -683,7 +723,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -837,7 +877,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
+    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
     "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -925,7 +965,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20261122120903.jpeg",
     "lat": 34.632,
@@ -1079,7 +1119,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "6aa7b90b-e5ed-45d8-a52e-04fbf399d178",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -1167,7 +1207,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "54d471e8-695c-4fa7-a3cf-dbd8b389e8ae",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -1519,7 +1559,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of ascent rocket stage drop zones being fits with previous SDA Transport Layer launches.",
+    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
     "id": "df88cfbf-f504-4e11-8370-e33dd6280b5b",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -1761,7 +1801,7 @@
     "webcasts": []
    },
    {
-    "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX\u2019s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "7330d83b-c478-426c-8859-f9e3a335876d",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
@@ -1935,82 +1975,38 @@
     "url": "https://nextspaceflight.com/launches/details/f4c720ce-0cfd-43e6-b8dd-00273073bc01",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Glonass-K are the third generation of satellite design for GLONASS satellite navigation system. GLONASS is a Russian space-based navigation system comparable to the similar GPS and Galileo systems. This generation improves on accuracy, power consumption and design life. Each satellite is unpressurized and weighs 935 kg,  and has an operational lifetime of 10 years.",
-    "id": "ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "lat": 62.9273,
-    "lon": 40.45,
-    "mission": "Glonass-K1 No. 19 (Kosmos 2620)",
-    "mission_type": "Navigation",
-    "name": "Soyuz 2.1b/Fregat | Glonass-K1 No. 19 (Kosmos 2620)",
-    "net": "2026-09-17T16:50:00Z",
-    "net_precision": "MIN",
-    "orbit": "MEO",
-    "pad": "43/3 (43L)",
-    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
-    "provider": "Russian Space Forces",
-    "rocket": "Soyuz 2.1b Fregat-M",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/ab3c1e6c-03fe-48a7-b6ce-30c79569bdfb",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "2 Earth observation radar satellites built by the Chinese satellite manufacturer SpaceTY.",
-    "id": "71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-    "lat": 40.969117,
-    "lon": 100.343333,
-    "mission": "SpaceTY-51 & 52",
-    "mission_type": "Earth Science",
-    "name": "Kuaizhou 11 | SpaceTY-51 & 52",
-    "net": "2026-09-17T02:40:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Launch Area 95A",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "ExPace",
-    "rocket": "Kuaizhou 11",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/71aa4d56-0ce9-4c7d-a808-cc22f2ac5a84",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 87,
-   "spacex_share": 0.435,
+   "spacex_sampled": 86,
+   "spacex_share": 0.43,
    "window": {
-    "from": "2026-04-15",
-    "to": "2026-12-01"
+    "from": "2026-04-17",
+    "to": "2026-12-03"
    }
   },
   "upcoming": [
    {
-    "description": "Details TBD.",
-    "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
-    "lat": 40.969117,
-    "lon": 100.343333,
-    "mission": "Unknown Payload",
-    "mission_type": "Unknown",
-    "name": "Kuaizhou 11 | Unknown Payload",
-    "net": "2026-12-02T11:55:00Z",
+    "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "lat": 62.9273,
+    "lon": 40.45,
+    "mission": "16 x Rassvet-3",
+    "mission_type": "Communications",
+    "name": "Soyuz 2.1b | 16 x Rassvet-3",
+    "net": "2026-12-03T04:00:00Z",
     "net_precision": "HR",
-    "orbit": "N/A",
-    "pad": "Launch Area 95A",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "ExPace",
-    "rocket": "Kuaizhou 11",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/e2523821-9760-4cb4-ad1f-7ce2e30419bd",
+    "orbit": "PO",
+    "pad": "43/3 (43L)",
+    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
+    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+    "rocket": "Soyuz 2.1b",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2111,6 +2107,50 @@
     "status": "TBC",
     "status_name": "To Be Confirmed",
     "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "NROL-53",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | NROL-53",
+    "net": "2026-12-10T13:50:00Z",
+    "net_precision": "MIN",
+    "orbit": "N/A",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets fro",
+    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "USSF-xxx (\"TH-4\")",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+    "net": "2026-12-13T00:20:00Z",
+    "net_precision": "MIN",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2410,52 +2450,8 @@
     "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-    "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_thumbnail_20250919095336.jpeg",
-    "lat": 67.877368,
-    "lon": 21.165001,
-    "mission": "T1H-1",
-    "mission_type": "Test Flight",
-    "name": "Themis Demonstrator | T1H-1",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "Sub",
-    "pad": "Launch Complex 3B",
-    "pad_location": "Esrange Space Center",
-    "provider": "European Space Agency",
-    "rocket": "Themis Demonstrator",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-    "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "iQPS Launch 11",
-    "mission_type": "Earth Science",
-    "name": "Electron | iQPS Launch 11",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Y",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-    "webcast_live": false,
-    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-02T10:20:43.046087+00:00"
+ "fetched_at": "2026-12-03T14:41:22.494332+00:00"
 }
