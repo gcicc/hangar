@@ -236,16 +236,6 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-03T04:00:00Z",
-    "lat": 62.9273,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.45,
-    "name": "43/3 (43L)",
-    "spacex": false,
-    "top_provider": "Russian Space Forces"
-   },
-   {
-    "count": 5,
     "last_net": "2026-12-18T00:36:00Z",
     "lat": 5.256319,
     "location": "Guiana Space Centre, French Guiana",
@@ -253,6 +243,16 @@
     "name": "Ariane Launch Area 4",
     "spacex": false,
     "top_provider": "Arianespace"
+   },
+   {
+    "count": 5,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": 25.99677,
+    "location": "SpaceX Starbase, TX, USA",
+    "lon": -97.15799,
+    "name": "Orbital Launch Pad 2",
+    "spacex": true,
+    "top_provider": "SpaceX"
    },
    {
     "count": 5,
@@ -316,16 +316,6 @@
    },
    {
     "count": 4,
-    "last_net": "2026-11-13T22:47:36Z",
-    "lat": 25.99677,
-    "location": "SpaceX Starbase, TX, USA",
-    "lon": -97.15799,
-    "name": "Orbital Launch Pad 2",
-    "spacex": true,
-    "top_provider": "SpaceX"
-   },
-   {
-    "count": 4,
     "last_net": "2026-10-14T11:40:00Z",
     "lat": 40.91491,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -353,6 +343,16 @@
     "name": "Launch Complex 9",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 3,
+    "last_net": "2026-11-07T13:22:00Z",
+    "lat": 62.9273,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.45,
+    "name": "43/3 (43L)",
+    "spacex": false,
+    "top_provider": "Russian Space Forces"
    },
    {
     "count": 3,
@@ -443,6 +443,16 @@
     "name": "Unknown Pad",
     "spacex": false,
     "top_provider": "Rocket Lab"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-03T03:30:00Z",
+    "lat": 62.925556,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.577778,
+    "name": "Unknown Pad",
+    "spacex": false,
+    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
    },
    {
     "count": 1,
@@ -660,15 +670,15 @@
     "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
     "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "lat": 62.9273,
-    "lon": 40.45,
+    "lat": 62.925556,
+    "lon": 40.577778,
     "mission": "16 x Rassvet-3",
     "mission_type": "Communications",
     "name": "Soyuz 2.1b | 16 x Rassvet-3",
-    "net": "2026-12-03T04:00:00Z",
+    "net": "2026-12-03T03:30:00Z",
     "net_precision": "HR",
     "orbit": "PO",
-    "pad": "43/3 (43L)",
+    "pad": "Unknown Pad",
     "pad_location": "Plesetsk Cosmodrome, Russian Federation",
     "provider": "Russian Federal Space Agency (ROSCOSMOS)",
     "rocket": "Soyuz 2.1b",
@@ -1989,28 +1999,6 @@
   },
   "upcoming": [
    {
-    "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
-    "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "lat": 62.9273,
-    "lon": 40.45,
-    "mission": "16 x Rassvet-3",
-    "mission_type": "Communications",
-    "name": "Soyuz 2.1b | 16 x Rassvet-3",
-    "net": "2026-12-03T04:00:00Z",
-    "net_precision": "HR",
-    "orbit": "PO",
-    "pad": "43/3 (43L)",
-    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
-    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-    "rocket": "Soyuz 2.1b",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Eart",
     "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
@@ -2075,18 +2063,24 @@
     "mission": "OneWeb 21",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | OneWeb 21",
-    "net": "2026-12-06T15:44:00Z",
+    "net": "2026-12-06T15:54:00Z",
     "net_precision": "MIN",
     "orbit": "PO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+     }
+    ]
    },
    {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
@@ -2119,18 +2113,24 @@
     "mission": "NROL-53",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | NROL-53",
-    "net": "2026-12-10T13:50:00Z",
+    "net": "2026-12-10T14:01:00Z",
     "net_precision": "MIN",
     "orbit": "N/A",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
+     }
+    ]
    },
    {
     "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets fro",
@@ -2274,6 +2274,28 @@
       "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
      }
     ]
+   },
+   {
+    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+    "lat": 25.99677,
+    "lon": -97.15799,
+    "mission": "Starlink Group 31-3 (Starship Flight 16)",
+    "mission_type": "Communications",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "LEO",
+    "pad": "Orbital Launch Pad 2",
+    "pad_location": "SpaceX Starbase, TX, USA",
+    "provider": "SpaceX",
+    "rocket": "Starship V3",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "webcast_live": false,
+    "webcasts": []
    },
    {
     "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
@@ -2453,5 +2475,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-03T14:41:22.494332+00:00"
+ "fetched_at": "2026-12-04T08:53:57.642213+00:00"
 }

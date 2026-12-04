@@ -5,13 +5,13 @@
   },
   "quotes": {
    "SPCX": {
-    "change": -0.06,
-    "change_pct": -0.05,
+    "change": -1.13,
+    "change_pct": -0.81,
     "currency": "USD",
     "exchange": "NasdaqGS",
     "first_trade": 1781271000,
     "name": "Space Exploration Technologies Corp.",
-    "price": 139.81,
+    "price": 138.74,
     "series": [
      160.95,
      192.5,
@@ -133,22 +133,21 @@
      137.92,
      137.5,
      139.87,
-     139.8
+     138.74
     ],
     "symbol": "SPCX",
     "week52_high": 225.64,
     "week52_low": 104.83
    },
    "TSLA": {
-    "change": -2.71,
-    "change_pct": -0.64,
+    "change": 0.17,
+    "change_pct": 0.04,
     "currency": "USD",
     "exchange": "NasdaqGS",
     "first_trade": 1277818200,
     "name": "Tesla, Inc.",
-    "price": 421.88,
+    "price": 424.76,
     "series": [
-     446.74,
      454.53,
      455.0,
      439.58,
@@ -399,7 +398,7 @@
      413.73,
      424.46,
      424.59,
-     421.88
+     424.76
     ],
     "symbol": "TSLA",
     "week52_high": 498.83,
@@ -1494,5 +1493,5 @@
    }
   }
  },
- "fetched_at": "2026-12-03T14:41:23.978706+00:00"
+ "fetched_at": "2026-12-04T08:54:00.353413+00:00"
 }
