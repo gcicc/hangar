@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 79,
+  "times_seen": 80,
   "outlets": [
    "Autonomy",
    "Production"
@@ -37,7 +37,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 32,
+  "times_seen": 33,
   "outlets": [
    "Production",
    "Autonomy"
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 31,
+  "times_seen": 32,
   "outlets": [
    "Autonomy",
    "Production"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 5,
+  "times_seen": 6,
   "outlets": [
    "Not a Tesla App"
   ]
@@ -100,7 +100,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 113,
+  "times_seen": 114,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -119,7 +119,7 @@
   "topics": [],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 124,
+  "times_seen": 125,
   "outlets": [
    "X"
   ]
@@ -139,7 +139,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 180,
+  "times_seen": 181,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -160,7 +160,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 154,
+  "times_seen": 155,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -183,7 +183,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Optimus"
   ]
@@ -245,7 +245,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 182,
+  "times_seen": 183,
   "outlets": [
    "Neuralink"
   ]
@@ -286,7 +286,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 160,
+  "times_seen": 161,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -308,7 +308,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 133,
+  "times_seen": 134,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -351,7 +351,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "InsideEVs"
   ]
@@ -372,7 +372,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Autonomy"
   ]
@@ -393,7 +393,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-04",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Autonomy"
   ]
@@ -441,28 +441,6 @@
   ]
  },
  {
-  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-02",
-  "times_seen": 59,
-  "outlets": [
-   "Humanoids",
-   "Optimus",
-   "TSLA"
-  ]
- },
- {
   "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
   "entity": "Starlink",
   "horizon_phrase": "in 2027",
@@ -477,8 +455,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-02",
-  "times_seen": 10,
+  "last_seen": "2026-12-04",
+  "times_seen": 11,
   "outlets": [
    "Starlink"
   ]
@@ -497,8 +475,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-01",
-  "times_seen": 77,
+  "last_seen": "2026-12-04",
+  "times_seen": 78,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -518,10 +496,94 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-01",
-  "times_seen": 63,
+  "last_seen": "2026-12-04",
+  "times_seen": 64,
   "outlets": [
    "Optimus"
+  ]
+ },
+ {
+  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
+  "entity": "Tesla",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-04",
+  "times_seen": 1,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "Musk Says Scaling Optimus Is \u201cAt Least 10 Times Harder\u201d Than Designing It. Mass Production Starts in Q4 2027 - Yahoo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "in Q4 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "quarter",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHM4c3RkeFIxNDZIa0xPT3FyU2RFN0VSRlBkd18xaEk2YmVtanNxQVNGRFZyaXVIdUlPQ2VsX3d5MWxqTGVKeXBGVlhvS3Z4SGIyS2xPTHlmbVRrdDJrMExtS1lvVjd5Z1RHVE9OOElzZkVjOVBBa3pCXzl2VE92WmtXNnA3TDVWeUhYcXlDZktrQVVmUEpQUHlaTGw?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "optimus",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-04",
+  "times_seen": 1,
+  "outlets": [
+   "Optimus"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Roadster Will Have a US$250,000 Variant, Deliveries in 2028 - Drive Tesla Canada",
+  "entity": "Musk",
+  "horizon_phrase": "in 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Production",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2JWSHVNR3RHMWRSZDB1dzc3dGhkYmZ6Q2xlZGpFSzExdXlyWEo5ZnpHbXB1QVJ3MzJKTkdrVU90aExjM3pNNk9ia1V1YktUZmFyYVUtckc1TnM2WnprckczTnVCbkw1Tnl6SlBRZXMxbGlQV09FTmNfNXc0ekFTNmlPZFNnM1oweG5NaQ?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-04",
+  "times_seen": 1,
+  "outlets": [
+   "Production"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-02",
+  "times_seen": 59,
+  "outlets": [
+   "Humanoids",
+   "Optimus",
+   "TSLA"
   ]
  },
  {
@@ -2368,64 +2430,6 @@
   "times_seen": 9,
   "outlets": [
    "SPCX"
-  ]
- },
- {
-  "statement": "Elon Musk pledges to give every child in America a SpaceX share next year - Fox Business",
-  "entity": "Musk",
-  "horizon_phrase": "next year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "SPCX",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFlGV1JSamlaNDExT1dST21MR3lPcU00aFZDZjF6Sjd4S1J4MjJoV1B4TnN4T2U5V3JiLWh1UjRVS1J2MENDeXQ4R25XX1ZkbThFRm93aDVwdmhfX0tXZkpVenBYT2dsNXNVcGN4YzRINWx3V1RRYTFaTHdwZDRraTQtZGIyUWZtTEFLYU5jQ29JRTl5TXp30gGcAUFVX3lxTFBSZmtzUkRCOGRESkgxV0E5WU9uUXJ4eEtVVlRPZnJibUNYckJZaC1WOWU0T2NVVXFNcVpJbzE5NHhDSnNKNHI1UEY0Y0tCaUdVRWZTUzdfSlhoZS14RGpLcjZUZGx2SVAxSVR2YVV2RDJ6RGdzczlNaHZoNjFiN1FTeUFRRl8yamJ6WnlUWnFPN2dDRFhjcW5fLUhZTw?oc=5",
-  "first_seen": "2026-10-20",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-21",
-  "times_seen": 7,
-  "outlets": [
-   "SPCX"
-  ]
- },
- {
-  "statement": "Waymo plans to grow robotaxi fleet to 20,000 vehicles by 2027: Report - Drive Tesla Canada",
-  "entity": "robotaxi",
-  "horizon_phrase": "by 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": "20,000 vehicles",
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDVUcnNreVhqYkJtbXhtMkxyLXA0Nm1GM2hwQy0zMlB0ZkpkYWxNdFkzcldmVlV2cGRtSTFjYXZnbExWOUhmUTFndVI3Y1JqMldzTjhDUzc2c3dzVWpUQkxaaTRKMVdGTW5CbFRabFpudExGODJBZmNaMmNobER6RWxqR1ptWEhzMDZmRA?oc=5",
-  "first_seen": "2026-10-20",
-  "topics": [
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-21",
-  "times_seen": 7,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "Musk says he plans to give children a stake in SpaceX next year - cbs19.tv",
-  "entity": "Musk",
-  "horizon_phrase": "next year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Musk",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOWp3VjMxRzU5SGQ2cGxFOFd2bWZrZXdtUnV5TXpwZEs1STAxZXN5RkZhNDF1R2pCRHFPT2dhbHkzQnI1MldNMkJoeGlSenNCX2hiSjJNOEx2WmphVF9KZXB1V2I3N3JWTmhDOF80X1JLd3lDY2EyTVdaWXVYSVB5QzFOMWN5STE1ZmJ4TU9ZY1ctcWtmNjZnblVUcnBJZmVFMG5PcFpqck9XNENvZVBkWVlDX2JmZ0xYcDYtd1RZU1FDUHAxNFhzVXNzR1hteE4tNHpxVnB1eTl5dw?oc=5",
-  "first_seen": "2026-10-20",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-10-21",
-  "times_seen": 5,
-  "outlets": [
-   "Musk"
   ]
  }
 ]
