@@ -131,46 +131,41 @@
     8,
     11,
     8,
-    1
+    2
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+   "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "lat": 34.632,
    "lon": -120.611,
-   "mission": "NROL-132",
-   "mission_type": "Government/Top Secret",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-05T19:48:00Z",
+   "mission": "OneWeb 21",
+   "mission_type": "Communications",
+   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "net": "2026-12-07T15:50:00Z",
    "net_precision": "MIN",
-   "orbit": "LEO",
+   "orbit": "PO",
    "pad": "Space Launch Complex 4E",
    "pad_location": "Vandenberg SFB, CA, USA",
    "provider": "SpaceX",
    "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "webcast_live": false,
    "webcasts": [
     {
      "official": true,
      "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
-    },
-    {
-     "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=ojZZHkUU55g"
+     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
     }
    ]
   },
   "pads": [
    {
-    "count": 63,
+    "count": 64,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -641,16 +636,6 @@
    },
    {
     "count": 1,
-    "last_net": "2026-04-19T11:25:00Z",
-    "lat": 28.4705556,
-    "location": "Cape Canaveral SFS, FL, USA",
-    "lon": -80.542194,
-    "name": "Launch Complex 36A",
-    "spacex": false,
-    "top_provider": "Blue Origin"
-   },
-   {
-    "count": 1,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 28.458,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -671,6 +656,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "NROL-132",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "net": "2026-12-05T21:00:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
+    "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Eart",
     "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -1968,59 +1975,37 @@
     "url": "https://nextspaceflight.com/launches/details/d1471f9d-e9d0-4146-8e97-90863e48bfc8",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "4 X-band synthetic-aperture radar Earth observation satellites for the Chinese Earth observation satellite company PIESAT.",
-    "id": "a527b585-f01f-4ecc-9230-711dcef72ef1",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193719.jpeg",
-    "lat": 38.863128,
-    "lon": 111.589567,
-    "mission": "PIESAT-2 13-16",
-    "mission_type": "Earth Science",
-    "name": "Long March 2D | PIESAT-2 13-16",
-    "net": "2026-09-19T10:50:00Z",
-    "net_precision": "MIN",
-    "orbit": "SSO",
-    "pad": "Launch Complex 9",
-    "pad_location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 2D",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/a527b585-f01f-4ecc-9230-711dcef72ef1",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 87,
-   "spacex_share": 0.435,
+   "spacex_sampled": 88,
+   "spacex_share": 0.44,
    "window": {
     "from": "2026-04-19",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
    }
   },
   "upcoming": [
    {
     "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
     "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
     "lat": 34.632,
     "lon": -120.611,
     "mission": "NROL-132",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | NROL-132",
-    "net": "2026-12-05T19:48:00Z",
+    "net": "2026-12-05T21:00:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
     "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
     "webcast_live": false,
     "webcasts": [
@@ -2033,6 +2018,11 @@
       "official": false,
       "publisher": "SPACE AFFAIRS",
       "url": "https://www.youtube.com/watch?v=ojZZHkUU55g"
+     },
+     {
+      "official": false,
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=616dSPCHYio"
      }
     ]
    },
@@ -2479,5 +2469,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-05T13:01:07.333050+00:00"
+ "fetched_at": "2026-12-05T21:46:12.460460+00:00"
 }

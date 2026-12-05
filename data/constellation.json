@@ -1,14 +1,14 @@
 {
  "data": {
-  "altitude_median_km": 465.5,
+  "altitude_median_km": 465.4,
   "by_launch_year": {
    "added": [
     10,
     135,
-    554,
+    553,
     1411,
     1782,
-    1850,
+    1849,
     3139,
     2295
    ],
@@ -16,12 +16,12 @@
    "cumulative": [
     10,
     145,
-    699,
-    2110,
-    3892,
-    5742,
-    8881,
-    11176
+    698,
+    2109,
+    3891,
+    5740,
+    8879,
+    11174
    ],
    "years": [
     2019,
@@ -35,10 +35,10 @@
    ]
   },
   "group": "starlink",
-  "in_orbit": 11176,
+  "in_orbit": 11174,
   "shells": [
    {
-    "count": 3968,
+    "count": 3958,
     "shell": "~450 km / 53\u00b0"
    },
    {
@@ -46,19 +46,19 @@
     "shell": "~500 km / 43\u00b0"
    },
    {
-    "count": 1450,
+    "count": 1449,
     "shell": "~450 km / 97\u00b0"
    },
    {
-    "count": 675,
+    "count": 680,
     "shell": "~450 km / 70\u00b0"
    },
    {
-    "count": 533,
+    "count": 532,
     "shell": "~350 km / 53\u00b0"
    },
    {
-    "count": 386,
+    "count": 395,
     "shell": "~400 km / 53\u00b0"
    },
    {
@@ -66,11 +66,11 @@
     "shell": "~350 km / 43\u00b0"
    },
    {
-    "count": 192,
+    "count": 188,
     "shell": "~500 km / 70\u00b0"
    }
   ],
   "shells_caveat": "Altitude is derived from mean motion assuming a circular orbit, good to about +/-10 km, and grouped into 50 km bands. Counts are of the current fleet, not of any historical shell population."
  },
- "fetched_at": "2026-12-05T13:01:14.830793+00:00"
+ "fetched_at": "2026-12-05T21:46:14.219670+00:00"
 }
