@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 81,
+  "times_seen": 82,
   "outlets": [
    "Autonomy",
    "Production"
@@ -37,7 +37,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 34,
+  "times_seen": 35,
   "outlets": [
    "Production",
    "Autonomy"
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 33,
+  "times_seen": 34,
   "outlets": [
    "Autonomy",
    "Production"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 7,
+  "times_seen": 8,
   "outlets": [
    "Not a Tesla App"
   ]
@@ -100,7 +100,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 156,
+  "times_seen": 157,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 162,
+  "times_seen": 163,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -144,7 +144,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 135,
+  "times_seen": 136,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -166,7 +166,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 233,
+  "times_seen": 234,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -187,7 +187,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 3,
+  "times_seen": 4,
   "outlets": [
    "InsideEVs"
   ]
@@ -208,7 +208,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 12,
+  "times_seen": 13,
   "outlets": [
    "Starlink"
   ]
@@ -228,7 +228,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 79,
+  "times_seen": 80,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -249,7 +249,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 65,
+  "times_seen": 66,
   "outlets": [
    "Optimus"
   ]
@@ -270,7 +270,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -292,7 +292,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Optimus"
   ]
@@ -312,7 +312,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Production"
   ]
@@ -332,7 +332,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 60,
+  "times_seen": 61,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -377,9 +377,28 @@
   ],
   "primary": false,
   "last_seen": "2026-12-05",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla Unveils Powercore, a New 7.4 MW Solid-State Transformer Coming in 2027",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": "7.4 MW",
+  "source": "Not a Tesla App",
+  "link": "https://www.notateslaapp.com/news/5026/tesla-unveils-powercore-a-new-74-mw-solid-state-transformer-coming-in-2027",
+  "first_seen": "2026-11-17",
+  "topics": [],
+  "primary": false,
+  "last_seen": "2026-12-05",
+  "times_seen": 29,
+  "outlets": [
+   "Not a Tesla App",
+   "Energy"
   ]
  },
  {
@@ -788,24 +807,6 @@
   "times_seen": 4,
   "outlets": [
    "SPCX"
-  ]
- },
- {
-  "statement": "Tesla Unveils Powercore, a New 7.4 MW Solid-State Transformer Coming in 2027",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": "7.4 MW",
-  "source": "Not a Tesla App",
-  "link": "https://www.notateslaapp.com/news/5026/tesla-unveils-powercore-a-new-74-mw-solid-state-transformer-coming-in-2027",
-  "first_seen": "2026-11-17",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-11-27",
-  "times_seen": 28,
-  "outlets": [
-   "Not a Tesla App"
   ]
  },
  {
