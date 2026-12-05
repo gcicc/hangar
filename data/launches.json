@@ -687,8 +687,8 @@
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
     "webcast_live": false,
     "webcasts": []
@@ -2019,8 +2019,8 @@
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
     "webcast_live": false,
     "webcasts": [
@@ -2083,7 +2083,7 @@
     "mission": "OneWeb 21",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | OneWeb 21",
-    "net": "2026-12-06T15:54:00Z",
+    "net": "2026-12-07T15:50:00Z",
     "net_precision": "MIN",
     "orbit": "PO",
     "pad": "Space Launch Complex 4E",
@@ -2495,5 +2495,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-04T18:48:34.638436+00:00"
+ "fetched_at": "2026-12-05T02:19:14.667941+00:00"
 }
