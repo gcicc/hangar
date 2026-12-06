@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 83,
+  "last_seen": "2026-12-06",
+  "times_seen": 84,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,8 +36,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 36,
+  "last_seen": "2026-12-06",
+  "times_seen": 37,
   "outlets": [
    "Production",
    "Autonomy"
@@ -57,8 +57,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 35,
+  "last_seen": "2026-12-06",
+  "times_seen": 36,
   "outlets": [
    "Autonomy",
    "Production"
@@ -79,8 +79,8 @@
    "regulatory"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 9,
+  "last_seen": "2026-12-06",
+  "times_seen": 10,
   "outlets": [
    "Not a Tesla App"
   ]
@@ -99,8 +99,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 158,
+  "last_seen": "2026-12-06",
+  "times_seen": 159,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 164,
+  "last_seen": "2026-12-06",
+  "times_seen": 165,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -143,8 +143,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 137,
+  "last_seen": "2026-12-06",
+  "times_seen": 138,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -165,8 +165,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 235,
+  "last_seen": "2026-12-06",
+  "times_seen": 236,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -186,8 +186,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 5,
+  "last_seen": "2026-12-06",
+  "times_seen": 6,
   "outlets": [
    "InsideEVs"
   ]
@@ -207,8 +207,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 14,
+  "last_seen": "2026-12-06",
+  "times_seen": 15,
   "outlets": [
    "Starlink"
   ]
@@ -227,8 +227,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 81,
+  "last_seen": "2026-12-06",
+  "times_seen": 82,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -248,8 +248,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 67,
+  "last_seen": "2026-12-06",
+  "times_seen": 68,
   "outlets": [
    "Optimus"
   ]
@@ -269,8 +269,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 4,
+  "last_seen": "2026-12-06",
+  "times_seen": 5,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -291,10 +291,72 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 4,
+  "last_seen": "2026-12-06",
+  "times_seen": 5,
   "outlets": [
    "Optimus"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-06",
+  "times_seen": 63,
+  "outlets": [
+   "Humanoids",
+   "Optimus",
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+  "first_seen": "2026-12-05",
+  "topics": [
+   "autonomy",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-06",
+  "times_seen": 4,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla Unveils Powercore, a New 7.4 MW Solid-State Transformer Coming in 2027",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": "7.4 MW",
+  "source": "Not a Tesla App",
+  "link": "https://www.notateslaapp.com/news/5026/tesla-unveils-powercore-a-new-74-mw-solid-state-transformer-coming-in-2027",
+  "first_seen": "2026-11-17",
+  "topics": [],
+  "primary": false,
+  "last_seen": "2026-12-06",
+  "times_seen": 30,
+  "outlets": [
+   "Not a Tesla App",
+   "Energy"
   ]
  },
  {
@@ -318,28 +380,6 @@
   ]
  },
  {
-  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 62,
-  "outlets": [
-   "Humanoids",
-   "Optimus",
-   "TSLA"
-  ]
- },
- {
   "statement": "Bernstein projects SpaceX stock near $268 and $792B revenue by 2031 on 3,100 Starship AI launches - MLQ.ai",
   "entity": "SpaceX",
   "horizon_phrase": "by 2031",
@@ -359,46 +399,6 @@
   "times_seen": 1,
   "outlets": [
    "Starship"
-  ]
- },
- {
-  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-  "first_seen": "2026-12-05",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 3,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla Unveils Powercore, a New 7.4 MW Solid-State Transformer Coming in 2027",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": "7.4 MW",
-  "source": "Not a Tesla App",
-  "link": "https://www.notateslaapp.com/news/5026/tesla-unveils-powercore-a-new-74-mw-solid-state-transformer-coming-in-2027",
-  "first_seen": "2026-11-17",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-12-05",
-  "times_seen": 29,
-  "outlets": [
-   "Not a Tesla App",
-   "Energy"
   ]
  },
  {
