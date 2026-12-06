@@ -1,6 +1,6 @@
 {
  "data": {
-  "altitude_median_km": 465.4,
+  "altitude_median_km": 465.5,
   "by_launch_year": {
    "added": [
     10,
@@ -38,7 +38,7 @@
   "in_orbit": 11174,
   "shells": [
    {
-    "count": 3958,
+    "count": 3946,
     "shell": "~450 km / 53\u00b0"
    },
    {
@@ -46,19 +46,19 @@
     "shell": "~500 km / 43\u00b0"
    },
    {
-    "count": 1449,
+    "count": 1448,
     "shell": "~450 km / 97\u00b0"
    },
    {
-    "count": 680,
+    "count": 689,
     "shell": "~450 km / 70\u00b0"
    },
    {
-    "count": 532,
+    "count": 534,
     "shell": "~350 km / 53\u00b0"
    },
    {
-    "count": 395,
+    "count": 405,
     "shell": "~400 km / 53\u00b0"
    },
    {
@@ -66,11 +66,11 @@
     "shell": "~350 km / 43\u00b0"
    },
    {
-    "count": 188,
+    "count": 182,
     "shell": "~500 km / 70\u00b0"
    }
   ],
   "shells_caveat": "Altitude is derived from mean motion assuming a circular orbit, good to about +/-10 km, and grouped into 50 km bands. Counts are of the current fleet, not of any historical shell population."
  },
- "fetched_at": "2026-12-05T21:46:14.219670+00:00"
+ "fetched_at": "2026-12-06T12:58:29.924414+00:00"
 }
