@@ -165,7 +165,7 @@
   },
   "pads": [
    {
-    "count": 64,
+    "count": 63,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -643,6 +643,16 @@
     "name": "Unknown Pad",
     "spacex": true,
     "top_provider": "SpaceX"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": 67.877368,
+    "location": "Esrange Space Center",
+    "lon": 21.165001,
+    "name": "Launch Complex 3B",
+    "spacex": false,
+    "top_provider": "European Space Agency"
    }
   ],
   "passengers": [
@@ -1989,44 +1999,6 @@
   },
   "upcoming": [
    {
-    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "NROL-132",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | NROL-132",
-    "net": "2026-12-05T21:00:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=z-838WHey7A"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=616dSPCHYio"
-     }
-    ]
-   },
-   {
     "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
     "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
@@ -2466,8 +2438,30 @@
     "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
+    "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_thumbnail_20250919095336.jpeg",
+    "lat": 67.877368,
+    "lon": 21.165001,
+    "mission": "T1H-1",
+    "mission_type": "Test Flight",
+    "name": "Themis Demonstrator | T1H-1",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "Sub",
+    "pad": "Launch Complex 3B",
+    "pad_location": "Esrange Space Center",
+    "provider": "European Space Agency",
+    "rocket": "Themis Demonstrator",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-06T12:58:29.154734+00:00"
+ "fetched_at": "2026-12-06T21:39:14.232604+00:00"
 }
