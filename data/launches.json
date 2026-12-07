@@ -160,6 +160,16 @@
      "official": true,
      "publisher": "X",
      "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+    },
+    {
+     "official": false,
+     "publisher": "SPACE AFFAIRS",
+     "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8"
+    },
+    {
+     "official": false,
+     "publisher": "Spaceflight Now",
+     "url": "https://www.youtube.com/watch?v=AR5Vge3Cf48"
     }
    ]
   },
@@ -226,7 +236,7 @@
    },
    {
     "count": 7,
-    "last_net": "2026-12-10T07:00:00Z",
+    "last_net": "2026-12-14T07:25:00Z",
     "lat": 19.59755,
     "location": "Wenchang Space Launch Site, People's Republic of China",
     "lon": 110.936481,
@@ -306,6 +316,16 @@
    },
    {
     "count": 4,
+    "last_net": "2026-12-11T03:10:00Z",
+    "lat": 38.863128,
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "lon": 111.589567,
+    "name": "Launch Complex 9",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 4,
     "last_net": "2026-11-15T17:40:30Z",
     "lat": 28.58341025,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -333,16 +353,6 @@
     "name": "Launch Area 130",
     "spacex": false,
     "top_provider": "CAS Space"
-   },
-   {
-    "count": 3,
-    "last_net": "2026-11-18T22:51:00Z",
-    "lat": 38.863128,
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "lon": 111.589567,
-    "name": "Launch Complex 9",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 3,
@@ -643,16 +653,6 @@
     "name": "Unknown Pad",
     "spacex": true,
     "top_provider": "SpaceX"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 67.877368,
-    "location": "Esrange Space Center",
-    "lon": 21.165001,
-    "name": "Launch Complex 3B",
-    "spacex": false,
-    "top_provider": "European Space Agency"
    }
   ],
   "passengers": [
@@ -2023,6 +2023,16 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8"
+     },
+     {
+      "official": false,
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=AR5Vge3Cf48"
      }
     ]
    },
@@ -2045,28 +2055,6 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
-    "lat": 19.59755,
-    "lon": 110.936481,
-    "mission": "SatNet LEO Group TBD?",
-    "mission_type": "Communications",
-    "name": "Long March 12 | SatNet LEO Group TBD?",
-    "net": "2026-12-10T07:00:00Z",
-    "net_precision": "HR",
-    "orbit": "LEO",
-    "pad": "Commercial LC-2",
-    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 12",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
-    "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2099,6 +2087,28 @@
     ]
    },
    {
+    "description": "Details TBD.",
+    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+    "lat": 38.863128,
+    "lon": 111.589567,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Long March 4B | Unknown Payload",
+    "net": "2026-12-11T03:10:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Launch Complex 9",
+    "pad_location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 4B",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets fro",
     "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2117,6 +2127,28 @@
     "status": "TBC",
     "status_name": "To Be Confirmed",
     "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+    "lat": 19.59755,
+    "lon": 110.936481,
+    "mission": "SatNet LEO Group TBD?",
+    "mission_type": "Communications",
+    "name": "Long March 12 | SatNet LEO Group TBD?",
+    "net": "2026-12-14T07:25:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Commercial LC-2",
+    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 12",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2438,30 +2470,8 @@
     "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-    "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/themis_t1h_on_t_image_thumbnail_20250919095336.jpeg",
-    "lat": 67.877368,
-    "lon": 21.165001,
-    "mission": "T1H-1",
-    "mission_type": "Test Flight",
-    "name": "Themis Demonstrator | T1H-1",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "Sub",
-    "pad": "Launch Complex 3B",
-    "pad_location": "Esrange Space Center",
-    "provider": "European Space Agency",
-    "rocket": "Themis Demonstrator",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-    "webcast_live": false,
-    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-07T03:04:10.011424+00:00"
+ "fetched_at": "2026-12-07T14:49:02.763573+00:00"
 }
