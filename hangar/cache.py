@@ -39,6 +39,8 @@ MAX_AGE: dict[str, timedelta] = {
     "launches": timedelta(hours=2),
     "financials": timedelta(hours=2),
     "constellation": timedelta(hours=6),
+    # Starlink launches and re-entries, from the 7 MB SATCAT file.
+    "reentries": timedelta(days=1),
     "sites": timedelta(days=7),
     # The time-lapse catalogue and the end-state element sets. Weekly, because
     # both are committed and git keeps every version; the page upgrades the

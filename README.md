@@ -28,7 +28,7 @@ means the page works offline and the refresh job and the page are fully
 decoupled.
 
 Every source declares its own `max_age` in `hangar/cache.py`, so one cron at
-`0 */2 * * *` produces six different refresh rates:
+`0 */2 * * *` produces several different refresh rates:
 
 | Source | max_age | Why |
 |---|---|---|
@@ -36,6 +36,7 @@ Every source declares its own `max_age` in `hangar/cache.py`, so one cron at
 | Launch Library | 2h | 4 calls per run, under the 15/hour ceiling |
 | Yahoo quotes | 2h | free, no key |
 | CelesTrak | 6h | upstream itself only updates every 2h |
+| SATCAT Starlink re-entries (`reentries`) | 1d | large file; decay dates post daily |
 | supercharge.info | 7d | large payload, changes slowly |
 | SATCAT + GCAT catalogue (`orbits`) | 7d | time-lapse; published to `docs/orbits.json` |
 | CelesTrak `active` elements (`fleet`) | 7d | time-lapse end state; published to `docs/fleet.json` |

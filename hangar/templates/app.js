@@ -297,6 +297,19 @@
           : measured("starlink_in_orbit")));
     }
 
+    // The fleet count is net of re-entries, so it can fall while SpaceX is busy
+    // launching other customers' payloads. This shows both sides.
+    var re = D.reentries;
+    if (re) {
+      rail.appendChild(stat(fmt(re.reentered), "Starlink re-entered",
+        "of " + fmt(re.launched) + " launched · last " + re.window_days + " days: " +
+          fmt(re.recent_launched) + " up, " + fmt(re.recent_reentered) +
+          " down · latest Starlink launch " + re.last_launch,
+        re.cumulative.length > 1
+          ? { values: re.cumulative, span: re.years[0] + "–" + re.years[re.years.length - 1] }
+          : null));
+    }
+
     if (lp) {
       rail.appendChild(stat(fmt(lp.astronauts_count), "People in space",
         (lp.passengers && lp.passengers.length) ? "+ Starman, not a person" : null,

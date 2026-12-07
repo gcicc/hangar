@@ -23,6 +23,7 @@ from hangar import (
     history,
     launches,
     orbits_history,
+    reentries,
     sites,
     targets,
     xfeed,
@@ -170,6 +171,7 @@ def build_payload() -> dict:
         "news": cached("news"),
         "launches": cached("launches"),
         "constellation": cached("constellation"),
+        "reentries": cached("reentries"),
         "financials": cached("financials"),
         "sites": cached("sites"),
         "status": cache.status_report(),
@@ -219,6 +221,9 @@ def main() -> None:
 
         print("\n=== CONSTELLATION ===")
         cache.refresh("constellation", constellation.fetch, force=args.force)
+
+        print("\n=== RE-ENTRIES ===")
+        cache.refresh("reentries", reentries.fetch, force=args.force)
 
         # Published to docs/ for the globe's time-lapse; not inlined in the page.
         print("\n=== ORBITS (time-lapse catalogue) ===")
