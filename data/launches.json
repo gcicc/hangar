@@ -131,47 +131,31 @@
     8,
     11,
     8,
-    2
+    3
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "OneWeb 21",
-   "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-07T15:50:00Z",
-   "net_precision": "MIN",
-   "orbit": "PO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "description": "Details TBD.",
+   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+   "lat": 40.960482,
+   "lon": 100.298059,
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-09T23:25:00Z",
+   "net_precision": "HR",
+   "orbit": "N/A",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "rocket": "Long March 4B",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
-    },
-    {
-     "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8"
-    },
-    {
-     "official": false,
-     "publisher": "Spaceflight Now",
-     "url": "https://www.youtube.com/watch?v=AR5Vge3Cf48"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
@@ -396,6 +380,16 @@
    },
    {
     "count": 2,
+    "last_net": "2026-12-03T03:30:00Z",
+    "lat": 62.92883,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.457098,
+    "name": "43/4 (43R)",
+    "spacex": false,
+    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
+   },
+   {
+    "count": 2,
     "last_net": "2026-11-25T00:18:52Z",
     "lat": 40.957893,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -453,16 +447,6 @@
     "name": "Unknown Pad",
     "spacex": false,
     "top_provider": "Rocket Lab"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-03T03:30:00Z",
-    "lat": 62.925556,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.577778,
-    "name": "Unknown Pad",
-    "spacex": false,
-    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
    },
    {
     "count": 1,
@@ -566,16 +550,6 @@
    },
    {
     "count": 1,
-    "last_net": "2026-07-19T17:51:00Z",
-    "lat": 62.92883,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.457098,
-    "name": "43/4 (43R)",
-    "spacex": false,
-    "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
-   },
-   {
-    "count": 1,
     "last_net": "2026-07-18T06:35:30Z",
     "lat": 13.733,
     "location": "Satish Dhawan Space Centre, India",
@@ -667,6 +641,28 @@
   ],
   "previous": [
    {
+    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
+    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "OneWeb 21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | OneWeb 21",
+    "net": "2026-12-07T15:50:00Z",
+    "net_precision": "MIN",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
     "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
@@ -714,15 +710,15 @@
     "description": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
     "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-    "lat": 62.925556,
-    "lon": 40.577778,
+    "lat": 62.92883,
+    "lon": 40.457098,
     "mission": "16 x Rassvet-3",
     "mission_type": "Communications",
     "name": "Soyuz 2.1b | 16 x Rassvet-3",
     "net": "2026-12-03T03:30:00Z",
     "net_precision": "HR",
     "orbit": "PO",
-    "pad": "Unknown Pad",
+    "pad": "43/4 (43R)",
     "pad_location": "Plesetsk Cosmodrome, Russian Federation",
     "provider": "Russian Federal Space Agency (ROSCOSMOS)",
     "rocket": "Soyuz 2.1b",
@@ -1963,28 +1959,6 @@
     "url": "https://nextspaceflight.com/launches/details/5af31461-bce5-4cfb-a0ee-b527cf285d90",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "d1471f9d-e9d0-4146-8e97-90863e48bfc8",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-27",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-27",
-    "net": "2026-09-20T01:47:00Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/d1471f9d-e9d0-4146-8e97-90863e48bfc8",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
@@ -1993,8 +1967,8 @@
    "spacex_sampled": 88,
    "spacex_share": 0.44,
    "window": {
-    "from": "2026-04-19",
-    "to": "2026-12-05"
+    "from": "2026-04-21",
+    "to": "2026-12-07"
    }
   },
   "upcoming": [
@@ -2014,20 +1988,20 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
     "webcast_live": false,
     "webcasts": [
      {
       "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=-vXedsRcBMI"
      },
      {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8"
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
      },
      {
       "official": false,
@@ -2109,14 +2083,36 @@
     "webcasts": []
    },
    {
-    "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets fro",
+    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "BlackSky Gen-3 6",
+    "mission_type": "Earth Science",
+    "name": "Electron | BlackSky Gen-3 6",
+    "net": "2026-12-11T06:00:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
     "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
     "lon": -120.611,
-    "mission": "USSF-xxx (\"TH-4\")",
+    "mission": "USSF-321",
     "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+    "name": "Falcon 9 Block 5 | USSF-321",
     "net": "2026-12-13T00:20:00Z",
     "net_precision": "MIN",
     "orbit": "PO",
@@ -2124,11 +2120,17 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+     }
+    ]
    },
    {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
@@ -2153,6 +2155,28 @@
     "webcasts": []
    },
    {
+    "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for th",
+    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "USSF-xxx (\"R-8\")",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+    "net": "2026-12-16T02:35:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
     "id": "22e117bf-041c-49d5-9d09-7b180036e143",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
@@ -2173,6 +2197,34 @@
     "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "net": "2026-12-18T21:14:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+     }
+    ]
    },
    {
     "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
@@ -2241,39 +2293,6 @@
     "webcasts": []
    },
    {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "SpaceX",
-      "url": "https://x.com/i/broadcasts/1aJbdEgvmWaKX"
-     },
-     {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
-     }
-    ]
-   },
-   {
     "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
     "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
@@ -2314,28 +2333,6 @@
     "status": "TBD",
     "status_name": "To Be Determined",
     "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "BlackSky Gen-3 Earth-imaging satellites",
-    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "BlackSky Gen-3 6",
-    "mission_type": "Earth Science",
-    "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2448,30 +2445,8 @@
     "url": "https://nextspaceflight.com/launches/details/4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
-    "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "SDA Tranche 1 Transport Layer F",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
-    "webcast_live": false,
-    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-07T14:49:02.763573+00:00"
+ "fetched_at": "2026-12-08T04:51:26.509138+00:00"
 }

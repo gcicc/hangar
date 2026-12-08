@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 88,
+  "last_seen": "2026-12-08",
+  "times_seen": 89,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,8 +36,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 41,
+  "last_seen": "2026-12-08",
+  "times_seen": 42,
   "outlets": [
    "Production",
    "Autonomy"
@@ -57,8 +57,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 40,
+  "last_seen": "2026-12-08",
+  "times_seen": 41,
   "outlets": [
    "Autonomy",
    "Production"
@@ -79,8 +79,8 @@
    "regulatory"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 14,
+  "last_seen": "2026-12-08",
+  "times_seen": 15,
   "outlets": [
    "Not a Tesla App"
   ]
@@ -99,8 +99,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 163,
+  "last_seen": "2026-12-08",
+  "times_seen": 164,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 169,
+  "last_seen": "2026-12-08",
+  "times_seen": 170,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -143,8 +143,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 142,
+  "last_seen": "2026-12-08",
+  "times_seen": 143,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -165,8 +165,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 240,
+  "last_seen": "2026-12-08",
+  "times_seen": 241,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -186,31 +186,10 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 10,
+  "last_seen": "2026-12-08",
+  "times_seen": 11,
   "outlets": [
    "InsideEVs"
-  ]
- },
- {
-  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
-  "entity": "Starlink",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
-  "first_seen": "2026-11-13",
-  "topics": [
-   "starlink",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 19,
-  "outlets": [
-   "Starlink"
   ]
  },
  {
@@ -227,8 +206,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 86,
+  "last_seen": "2026-12-08",
+  "times_seen": 87,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -248,8 +227,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 71,
+  "last_seen": "2026-12-08",
+  "times_seen": 72,
   "outlets": [
    "Optimus"
   ]
@@ -269,8 +248,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 9,
+  "last_seen": "2026-12-08",
+  "times_seen": 10,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -290,8 +269,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 67,
+  "last_seen": "2026-12-08",
+  "times_seen": 68,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -313,10 +292,52 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-07",
-  "times_seen": 8,
+  "last_seen": "2026-12-08",
+  "times_seen": 9,
   "outlets": [
    "Autonomy"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship booster prepares for move to Florida ahead of next month's launch, CEO says - WESH",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1FXTXF0WVllV3ZtRmN3MVJ0UW9fZ25pdmtuOE9FTHFqZVhheGdYNmwxaVcxNXE1VUJjSC1ueWItV3czYXRNRUVEdlBHaWZPZnB4RlBReUdxR0pvekdKc1AwNlNsYWNvQ0xlRUlHNGxoQjU3c19wRWdiaU5YRnhJR3U3c3VSWWdHMG5reWRRR1dVNElz?oc=5",
+  "first_seen": "2026-12-08",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-08",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
+  "entity": "Starlink",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
+  "first_seen": "2026-11-13",
+  "topics": [
+   "starlink",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-07",
+  "times_seen": 19,
+  "outlets": [
+   "Starlink"
   ]
  },
  {
@@ -2406,26 +2427,6 @@
   "quantity": null,
   "source": "Autonomy",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHlkQXlQS2lhbURrWi1SOVk4U3FJbGFTSjF4NFVlNHZ3dW1MdkNtZGotOEtuem02MlJMZ2I0Mms4c3k4aXlTaU0yOXU4dzlaUFZ2OTJWcEpkbVYzSEdUdGdvWjJOaXFOalNBVG1WYW81bHB6eHIyVmNBYnEtMFZYYTk0UTdVMFp1ckQxTlBHSHZEZU05bVZwMGpiM1RkTi1BbEtobmlHemU5QTY5N1lNS19pMi01UQ?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-22",
-  "times_seen": 2,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla Plans Cybercab Sales By The End Of 2026 - Dataconomy",
-  "entity": "Tesla",
-  "horizon_phrase": "By The End Of 2026",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVVjRFdXRjV3Uzg4ZU1FNExkWC1qeTh2bF93R0VWWnk1YW9Rekw1aUVNOEdyUnVGQ292Q2NoQlE0UGh2bjBjQ0FZQXNRMW5RTU10cG5GZV8yWTY1d0JpazREV0xXUEpwaXhiUTIwb3FzSExlblBkemFLWXpmOUlNd2hR?oc=5",
   "first_seen": "2026-10-22",
   "topics": [
    "autonomy"
