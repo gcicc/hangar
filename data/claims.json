@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 90,
+  "last_seen": "2026-12-09",
+  "times_seen": 91,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,8 +36,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 43,
+  "last_seen": "2026-12-09",
+  "times_seen": 44,
   "outlets": [
    "Production",
    "Autonomy"
@@ -57,8 +57,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 42,
+  "last_seen": "2026-12-09",
+  "times_seen": 43,
   "outlets": [
    "Autonomy",
    "Production"
@@ -79,8 +79,8 @@
    "regulatory"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 16,
+  "last_seen": "2026-12-09",
+  "times_seen": 17,
   "outlets": [
    "Not a Tesla App"
   ]
@@ -99,8 +99,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 165,
+  "last_seen": "2026-12-09",
+  "times_seen": 166,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 171,
+  "last_seen": "2026-12-09",
+  "times_seen": 172,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -143,8 +143,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 144,
+  "last_seen": "2026-12-09",
+  "times_seen": 145,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -165,31 +165,11 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 242,
+  "last_seen": "2026-12-09",
+  "times_seen": 243,
   "outlets": [
    "Optimus",
    "Optimus Features"
-  ]
- },
- {
-  "statement": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "InsideEVs",
-  "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
-  "first_seen": "2026-12-04",
-  "topics": [
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 11,
-  "outlets": [
-   "InsideEVs"
   ]
  },
  {
@@ -206,8 +186,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 88,
+  "last_seen": "2026-12-09",
+  "times_seen": 89,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -227,8 +207,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 73,
+  "last_seen": "2026-12-09",
+  "times_seen": 74,
   "outlets": [
    "Optimus"
   ]
@@ -248,8 +228,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 11,
+  "last_seen": "2026-12-09",
+  "times_seen": 12,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -269,8 +249,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 69,
+  "last_seen": "2026-12-09",
+  "times_seen": 70,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -292,8 +272,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 10,
+  "last_seen": "2026-12-09",
+  "times_seen": 11,
   "outlets": [
    "Autonomy"
   ]
@@ -313,8 +293,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 2,
+  "last_seen": "2026-12-09",
+  "times_seen": 3,
   "outlets": [
    "Starship"
   ]
@@ -334,8 +314,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 1,
+  "last_seen": "2026-12-09",
+  "times_seen": 2,
   "outlets": [
    "Starship"
   ]
@@ -354,10 +334,72 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-08",
-  "times_seen": 1,
+  "last_seen": "2026-12-09",
+  "times_seen": 2,
   "outlets": [
    "Autonomy"
+  ]
+ },
+ {
+  "statement": "SpaceX targets first Florida launch of Starship as soon as next month - The Business Journals",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVi0tVFZBU2VMM0tQajBka3h4ZG5wOUVrU2VPbkkzbUtLOUFxVUVUUk1jTDZJX25ZV3YyZjVtUzFhWEM0ajNLajBCRldQaTFEeFB0V1dDUWhKZ29zNlU1NFYyYjhnekF3YklsejZEUEZPREd5NlBYZEljX09ZZEU1VGY2RWFyQkdFeWN6dk1RV2lxYmNRUE5kX1lJT05yNks5UVMtRmlDRUdycjg?oc=5",
+  "first_seen": "2026-12-09",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-09",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship will launch from Florida in January 2027 - WKMG",
+  "entity": "SpaceX",
+  "horizon_phrase": "in January 2027",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalFMRldScllwdFFROU5BaFNTUkZyeHZqbTM2cDJOMVp1bXZmMXpHM0E2VWtmbWJIMnBmM29TUVo2MW9ONEk0a2pDM252QkpRSW1IYWJyV29nbkhjdDBtNmxZY1ZYTFVmMEN6WV9sYzNOcWpfcklmRkxQdTRNU2lXaFd6RkZ2YzVUdHFCekY1SmczLUd2bUtuSWlwX2ZRdVVqeFJPczZVWFRSRE4xYTlDXzNXSl8?oc=5",
+  "first_seen": "2026-12-09",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-09",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "InsideEVs",
+  "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-08",
+  "times_seen": 11,
+  "outlets": [
+   "InsideEVs"
   ]
  },
  {
@@ -2395,48 +2437,6 @@
   "times_seen": 1,
   "outlets": [
    "Optimus"
-  ]
- },
- {
-  "statement": "Tesla plans to begin Cybercab deliveries to customers by the end of 2026 \u2014 InsideEVs - UA.NEWS",
-  "entity": "Tesla",
-  "horizon_phrase": "by the end of 2026",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaURBY2RVdXRvdVBiQVg0a2pzeHVkQ1V5YndObG1kRGdUUEgtMmRNUFF2Q3ZmeFBmYmlYR3ZZeWpTeUZUbWlicmxRY1ZZQVJDNi1hdHAzNjNqVWpNRWJRUzZZSXdXUC1Ic3MtZ1dmRnRoeXhyaDlfYnFnMEdLVWNBTjBjdkoySVBFdWJDQnc5Q2ZJUlcwdkYxbHdNbVdfc1h5dWdRTXNqQnZHckY0?oc=5",
-  "first_seen": "2026-10-21",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-22",
-  "times_seen": 2,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla aims to sell Cybercab robotaxis by end of 2026 despite federal probe - The Straits Times",
-  "entity": "Tesla",
-  "horizon_phrase": "by end of 2026",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVUwOHh2M2VZcW9aM09LSVkxcXFwSk4taXhheXRDOERjbE1aUkFMZ09MdjJtY3duNWRtaWRGaVpVZ1ZYMXFHdElyMF9HMU9WOTlfZXZpV2Nza3EzdEtaejRrUWd3dXpNajlnS25oWTA0OXpTYjl4WnhOdkZJbnlPZGQxODhiSUdyLWtqZkYzZHg3N3BHYnpVdUdJOXVNMTctZHFFRWZuLXo1SDBZYVg1dFVB?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "autonomy",
-   "regulatory"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-22",
-  "times_seen": 2,
-  "outlets": [
-   "Autonomy"
   ]
  }
 ]
