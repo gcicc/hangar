@@ -111,7 +111,7 @@
     19,
     10,
     19,
-    3
+    4
    ],
    "partial": [
     false,
@@ -136,26 +136,32 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Details TBD.",
-   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-   "lat": 40.960482,
-   "lon": 100.298059,
-   "mission": "Unknown Payload",
-   "mission_type": "Unknown",
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-09T23:25:00Z",
-   "net_precision": "HR",
+   "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+   "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "lat": 34.632,
+   "lon": -120.611,
+   "mission": "NROL-53",
+   "mission_type": "Government/Top Secret",
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-10T14:00:00Z",
+   "net_precision": "MIN",
    "orbit": "N/A",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "rocket": "Long March 4B",
+   "pad": "Space Launch Complex 4E",
+   "pad_location": "Vandenberg SFB, CA, USA",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "X",
+     "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
+    }
+   ]
   },
   "pads": [
    {
@@ -229,6 +235,16 @@
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
+    "count": 6,
+    "last_net": "2026-12-09T23:27:00Z",
+    "lat": 40.960482,
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "lon": 100.298059,
+    "name": "Launch Area 94 (SLS-2 / 603)",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
     "count": 5,
     "last_net": "2026-12-18T00:36:00Z",
     "lat": 5.256319,
@@ -247,16 +263,6 @@
     "name": "Orbital Launch Pad 2",
     "spacex": true,
     "top_provider": "SpaceX"
-   },
-   {
-    "count": 5,
-    "last_net": "2026-12-09T23:25:00Z",
-    "lat": 40.960482,
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "lon": 100.298059,
-    "name": "Launch Area 94 (SLS-2 / 603)",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 5,
@@ -370,7 +376,7 @@
    },
    {
     "count": 3,
-    "last_net": "2026-12-31T00:00:00Z",
+    "last_net": "2026-12-23T00:00:00Z",
     "lat": 5.236,
     "location": "Guiana Space Centre, French Guiana",
     "lon": -52.775,
@@ -617,16 +623,6 @@
     "name": "35/1",
     "spacex": false,
     "top_provider": "Russian Space Forces"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 28.458,
-    "location": "Cape Canaveral SFS, FL, USA",
-    "lon": -80.528,
-    "name": "Unknown Pad",
-    "spacex": true,
-    "top_provider": "SpaceX"
    }
   ],
   "passengers": [
@@ -640,6 +636,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
+    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+    "lat": 40.960482,
+    "lon": 100.298059,
+    "mission": "Yaogan 56-22 to 27",
+    "mission_type": "Government/Top Secret",
+    "name": "Long March 4B | Yaogan 56-22 to 27",
+    "net": "2026-12-09T23:27:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Launch Area 94 (SLS-2 / 603)",
+    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 4B",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
     "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -1937,59 +1955,37 @@
     "url": "https://nextspaceflight.com/launches/details/63063b9d-ade9-4448-8717-6f910aa81188",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Share-ride of 9 commercial Earth observation and technology demonstration satellites to SSO, details TBD.",
-    "id": "5af31461-bce5-4cfb-a0ee-b527cf285d90",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
-    "lat": 40.8182,
-    "lon": 100.22514,
-    "mission": "9 satellites",
-    "mission_type": "Earth Science",
-    "name": "Kinetica 1 | 9 satellites",
-    "net": "2026-09-20T04:03:00Z",
-    "net_precision": "MIN",
-    "orbit": "SSO",
-    "pad": "Launch Area 130",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "CAS Space",
-    "rocket": "Kinetica 1",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/5af31461-bce5-4cfb-a0ee-b527cf285d90",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 88,
-   "spacex_share": 0.44,
+   "spacex_sampled": 87,
+   "spacex_share": 0.435,
    "window": {
-    "from": "2026-04-21",
-    "to": "2026-12-07"
+    "from": "2026-04-22",
+    "to": "2026-12-09"
    }
   },
   "upcoming": [
    {
-    "description": "Details TBD.",
+    "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
     "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
     "lat": 40.960482,
     "lon": 100.298059,
-    "mission": "Unknown Payload",
-    "mission_type": "Unknown",
-    "name": "Long March 4B | Unknown Payload",
-    "net": "2026-12-09T23:25:00Z",
-    "net_precision": "HR",
-    "orbit": "N/A",
+    "mission": "Yaogan 56-22 to 27",
+    "mission_type": "Government/Top Secret",
+    "name": "Long March 4B | Yaogan 56-22 to 27",
+    "net": "2026-12-09T23:27:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
     "pad": "Launch Area 94 (SLS-2 / 603)",
     "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
     "provider": "China Aerospace Science and Technology Corporation",
     "rocket": "Long March 4B",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
     "webcast_live": false,
     "webcasts": []
@@ -2053,15 +2049,15 @@
     "mission": "BlackSky Gen-3 6",
     "mission_type": "Earth Science",
     "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-11T06:00:00Z",
+    "net": "2026-12-11T13:15:00Z",
     "net_precision": "HR",
     "orbit": "LEO",
     "pad": "Unknown Pad",
     "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "provider": "Rocket Lab",
     "rocket": "Electron",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
     "webcast_live": false,
     "webcasts": []
@@ -2233,6 +2229,34 @@
     ]
    },
    {
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
+    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 28.56194122,
+    "lon": -80.57735736,
+    "mission": "Amazon Leo (LF-04)",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "net": "2026-12-19T08:53:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 40",
+    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/9b9db235-8ffb-4569-b09b-0e852ad231a0",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+     }
+    ]
+   },
+   {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
     "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
@@ -2283,24 +2307,24 @@
     ]
    },
    {
-    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 28.458,
-    "lon": -80.528,
-    "mission": "Amazon Leo (LF-04)",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
+    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+    "lat": 5.236,
+    "lon": -52.775,
+    "mission": "IRIDE 1",
+    "mission_type": "Earth Science",
+    "name": "Vega-C | IRIDE 1",
+    "net": "2026-12-23T00:00:00Z",
+    "net_precision": "DAY",
+    "orbit": "SSO",
+    "pad": "Ariane Launch Area 1 (ELV)",
+    "pad_location": "Guiana Space Centre, French Guiana",
+    "provider": "Avio S.p.A",
+    "rocket": "Vega-C",
     "status": "TBD",
     "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/9b9db235-8ffb-4569-b09b-0e852ad231a0",
+    "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2371,28 +2395,6 @@
     "webcasts": []
    },
    {
-    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
-    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
-    "lat": 5.236,
-    "lon": -52.775,
-    "mission": "IRIDE 1",
-    "mission_type": "Earth Science",
-    "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "SSO",
-    "pad": "Ariane Launch Area 1 (ELV)",
-    "pad_location": "Guiana Space Centre, French Guiana",
-    "provider": "Avio S.p.A",
-    "rocket": "Vega-C",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "BlackSky Gen-3 Earth-imaging satellites",
     "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -2438,5 +2440,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-09T17:43:13.723375+00:00"
+ "fetched_at": "2026-12-10T07:25:08.368081+00:00"
 }
