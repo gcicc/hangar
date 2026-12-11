@@ -136,32 +136,26 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-   "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "NROL-53",
-   "mission_type": "Government/Top Secret",
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T14:00:00Z",
-   "net_precision": "MIN",
+   "description": "Details TBD.",
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+   "lat": 38.863128,
+   "lon": 111.589567,
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-11T03:10:00Z",
+   "net_precision": "HR",
    "orbit": "N/A",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "pad": "Launch Complex 9",
+   "pad_location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "rocket": "Long March 4B",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+   "url": "https://nextspaceflight.com/launches/details/4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
@@ -235,7 +229,7 @@
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
-    "count": 6,
+    "count": 5,
     "last_net": "2026-12-09T23:27:00Z",
     "lat": 40.960482,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -396,7 +390,7 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-03T03:30:00Z",
+    "last_net": "2026-12-03T03:22:00Z",
     "lat": 62.92883,
     "location": "Plesetsk Cosmodrome, Russian Federation",
     "lon": 40.457098,
@@ -426,16 +420,6 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-17T02:00:00Z",
-    "lat": 35.391667,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 119.598667,
-    "name": "Rizhao offshore launch location",
-    "spacex": false,
-    "top_provider": "Galactic Energy"
-   },
-   {
-    "count": 2,
     "last_net": "2026-09-15T22:00:00Z",
     "lat": 31.2,
     "location": "Haiyang Oriental Spaceport",
@@ -453,6 +437,16 @@
     "name": "Launch Complex 2 (LC-2)",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-11T06:00:00Z",
+    "lat": 62.927319,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.574897,
+    "name": "35/1",
+    "spacex": false,
+    "top_provider": "Russian Space Forces"
    },
    {
     "count": 2,
@@ -503,6 +497,16 @@
     "name": "Launch Area 140",
     "spacex": false,
     "top_provider": "CAS Space"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-10-21T03:39:00Z",
+    "lat": 35.391667,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 119.598667,
+    "name": "Rizhao offshore launch location",
+    "spacex": false,
+    "top_provider": "Galactic Energy"
    },
    {
     "count": 1,
@@ -616,13 +620,13 @@
    },
    {
     "count": 1,
-    "last_net": "2026-04-23T08:29:00Z",
-    "lat": 62.927319,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.574897,
-    "name": "35/1",
+    "last_net": "2026-12-15T03:15:00Z",
+    "lat": 35.15,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 120.766667,
+    "name": "Yellow Sea (launch location 6)",
     "spacex": false,
-    "top_provider": "Russian Space Forces"
+    "top_provider": "CAS Space"
    }
   ],
   "passengers": [
@@ -733,8 +737,8 @@
     "mission": "16 x Rassvet-3",
     "mission_type": "Communications",
     "name": "Soyuz 2.1b | 16 x Rassvet-3",
-    "net": "2026-12-03T03:30:00Z",
-    "net_precision": "HR",
+    "net": "2026-12-03T03:22:00Z",
+    "net_precision": "MIN",
     "orbit": "PO",
     "pad": "43/4 (43R)",
     "pad_location": "Plesetsk Cosmodrome, Russian Federation",
@@ -1253,14 +1257,14 @@
     "webcasts": []
    },
    {
-    "description": "Note: Payload identity uncertain.\r\n\r\nGlonass-K are the third generation of satellite design for GLONASS satellite navigation system. GLONASS is a Russian space-based navigation system comparable to the similar GPS and Galileo systems. This generation improves on accuracy, power consumption and design life. Each satellite is unpressurized and weighs 935 kg,  and has an operational lifetime of 10 ye",
+    "description": "Note: Kosmos designation uncertain.\r\n\r\nGlonass-K are the third generation of satellite design for GLONASS satellite navigation system. GLONASS is a Russian space-based navigation system comparable to the similar GPS and Galileo systems. This generation improves on accuracy, power consumption and design life. Each satellite is unpressurized and weighs 935 kg,  and has an operational lifetime of 10 ",
     "id": "c476fea7-7814-4adb-91d1-98918bc2cc57",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
     "lat": 62.9273,
     "lon": 40.45,
-    "mission": "Glonass-K1? (Kosmos 2621?)",
+    "mission": "Glonass-K1 No. 21 (Kosmos 2621?)",
     "mission_type": "Navigation",
-    "name": "Soyuz 2.1b/Fregat | Glonass-K1? (Kosmos 2621?)",
+    "name": "Soyuz 2.1b/Fregat | Glonass-K1 No. 21 (Kosmos 2621?)",
     "net": "2026-11-07T13:22:00Z",
     "net_precision": "MIN",
     "orbit": "MEO",
@@ -1969,56 +1973,6 @@
   },
   "upcoming": [
    {
-    "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
-    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "lat": 40.960482,
-    "lon": 100.298059,
-    "mission": "Yaogan 56-22 to 27",
-    "mission_type": "Government/Top Secret",
-    "name": "Long March 4B | Yaogan 56-22 to 27",
-    "net": "2026-12-09T23:27:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Launch Area 94 (SLS-2 / 603)",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 4B",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/269aaac7-1875-4fd8-88df-dadfdea16c50",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "NROL-53",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | NROL-53",
-    "net": "2026-12-10T14:00:00Z",
-    "net_precision": "MIN",
-    "orbit": "N/A",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
-     }
-    ]
-   },
-   {
     "description": "Details TBD.",
     "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
@@ -2041,6 +1995,66 @@
     "webcasts": []
    },
    {
+    "description": "Classified satellite(s) for the Russian military.",
+    "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193449.jpeg",
+    "lat": 62.927319,
+    "lon": 40.574897,
+    "mission": "Kosmos (Unknown Payload)",
+    "mission_type": "Government/Top Secret",
+    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+    "net": "2026-12-11T06:00:00Z",
+    "net_precision": "DAY",
+    "orbit": "SSO",
+    "pad": "35/1",
+    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
+    "provider": "Russian Space Forces",
+    "rocket": "Angara 1.2",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/a2987e9d-6996-4d39-a386-4de61b3f122d",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "NROL-53",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | NROL-53",
+    "net": "2026-12-11T14:00:00Z",
+    "net_precision": "MIN",
+    "orbit": "N/A",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=M0POdCgWevQ"
+     },
+     {
+      "official": false,
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=A98HPpLJ_VU"
+     }
+    ]
+   },
+   {
     "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
     "id": "548df42c-ae26-4cc9-921a-f0042941911a",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -2049,7 +2063,7 @@
     "mission": "BlackSky Gen-3 6",
     "mission_type": "Earth Science",
     "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-11T13:15:00Z",
+    "net": "2026-12-12T12:45:00Z",
     "net_precision": "HR",
     "orbit": "LEO",
     "pad": "Unknown Pad",
@@ -2071,7 +2085,7 @@
     "mission": "USSF-321",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | USSF-321",
-    "net": "2026-12-13T00:20:00Z",
+    "net": "2026-12-14T00:11:00Z",
     "net_precision": "MIN",
     "orbit": "PO",
     "pad": "Space Launch Complex 4E",
@@ -2087,6 +2101,11 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
      }
     ]
    },
@@ -2135,6 +2154,28 @@
     "webcasts": []
    },
    {
+    "description": "Details TBD.",
+    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+    "lat": 35.15,
+    "lon": 120.766667,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Kinetica 1 | Unknown Payload",
+    "net": "2026-12-15T03:15:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Yellow Sea (launch location 6)",
+    "pad_location": "Haiyang Oriental Spaceport",
+    "provider": "CAS Space",
+    "rocket": "Kinetica 1",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/987c220c-0e1f-41ed-95b4-5980efa8e907",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for th",
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2143,7 +2184,7 @@
     "mission": "USSF-xxx (\"R-8\")",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-    "net": "2026-12-16T02:35:00Z",
+    "net": "2026-12-17T02:21:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
@@ -2153,28 +2194,6 @@
     "status": "TBC",
     "status_name": "To Be Confirmed",
     "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Details TBD.",
-    "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
-    "lat": 35.391667,
-    "lon": 119.598667,
-    "mission": "Unknown Payload",
-    "mission_type": "Unknown",
-    "name": "Smart Dragon 3 | Unknown Payload",
-    "net": "2026-12-17T02:00:00Z",
-    "net_precision": "HR",
-    "orbit": "N/A",
-    "pad": "Rizhao offshore launch location",
-    "pad_location": "Haiyang Oriental Spaceport",
-    "provider": "China Rocket Co. Ltd.",
-    "rocket": "Smart Dragon 3",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
-    "url": "https://nextspaceflight.com/launches/details/987c220c-0e1f-41ed-95b4-5980efa8e907",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2198,33 +2217,16 @@
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
     "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-18T21:14:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "webcast_live": false,
     "webcasts": [
      {
       "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+      "publisher": "Arianespace",
+      "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
+     },
+     {
+      "official": true,
+      "publisher": "Arianespace",
+      "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
      }
     ]
    },
@@ -2253,6 +2255,34 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+     }
+    ]
+   },
+   {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "net": "2026-12-19T16:35:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
      }
     ]
    },
@@ -2287,15 +2317,15 @@
     "mission": "Starlink Group 15-19",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-    "net": "2026-12-21T20:30:00Z",
-    "net_precision": "MIN",
+    "net": "2026-12-22T00:00:00Z",
+    "net_precision": "DAY",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "TBD",
+    "status_name": "To Be Determined",
     "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
     "webcast_live": false,
     "webcasts": [
@@ -2440,5 +2470,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-10T07:25:08.368081+00:00"
+ "fetched_at": "2026-12-11T01:14:21.775661+00:00"
 }
