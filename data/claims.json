@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 94,
+  "times_seen": 95,
   "outlets": [
    "Autonomy",
    "Production"
@@ -37,7 +37,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 47,
+  "times_seen": 48,
   "outlets": [
    "Production",
    "Autonomy"
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 46,
+  "times_seen": 47,
   "outlets": [
    "Autonomy",
    "Production"
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 169,
+  "times_seen": 170,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 175,
+  "times_seen": 176,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -123,7 +123,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 148,
+  "times_seen": 149,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -145,7 +145,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 246,
+  "times_seen": 247,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -166,7 +166,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 92,
+  "times_seen": 93,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -187,7 +187,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 77,
+  "times_seen": 78,
   "outlets": [
    "Optimus"
   ]
@@ -207,7 +207,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 73,
+  "times_seen": 74,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -230,7 +230,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 14,
+  "times_seen": 15,
   "outlets": [
    "Autonomy"
   ]
@@ -251,7 +251,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 6,
+  "times_seen": 7,
   "outlets": [
    "Starship"
   ]
@@ -272,7 +272,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 5,
+  "times_seen": 6,
   "outlets": [
    "Starship"
   ]
@@ -293,7 +293,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starship"
   ]
@@ -314,7 +314,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starship"
   ]
@@ -335,7 +335,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 3,
+  "times_seen": 4,
   "outlets": [
    "Starlink"
   ]
@@ -374,7 +374,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Starship"
   ]
@@ -394,9 +394,31 @@
   ],
   "primary": false,
   "last_seen": "2026-12-11",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "TSLA"
+  ]
+ },
+ {
+  "statement": "Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "by End of 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": "1 Million Units",
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "optimus",
+   "production",
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-11",
+  "times_seen": 1,
+  "outlets": [
+   "Humanoids"
   ]
  },
  {
@@ -2419,26 +2441,6 @@
   "times_seen": 7,
   "outlets": [
    "Starlink"
-  ]
- },
- {
-  "statement": "Tesla Says It Will Start Selling the Cybercab by the End of the Year - Root-Nation.com",
-  "entity": "Tesla",
-  "horizon_phrase": "by the End of the Year",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWlqWEF4bUlWNWtTa0hSRWRITVd4ZlRUY3dHTVJHb0tWZFBscXNEWkluMnBWRVphWUxPQUV1emRiVGxOVURHMmxoSUQzSHZXclhpdXlTOE1UTWVZWGNaalZwT3lhYklLZHdiV09XektQRndwQ0RkNmVGdS1yNDFsQUxDcGpJRkw3aTJfbzE4cU1saDdUSldzbmdoT3UySVZkOGc?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-23",
-  "times_seen": 2,
-  "outlets": [
-   "Autonomy"
   ]
  }
 ]
