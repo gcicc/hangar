@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 95,
+  "last_seen": "2026-12-12",
+  "times_seen": 96,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,8 +36,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 48,
+  "last_seen": "2026-12-12",
+  "times_seen": 49,
   "outlets": [
    "Production",
    "Autonomy"
@@ -57,8 +57,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 47,
+  "last_seen": "2026-12-12",
+  "times_seen": 48,
   "outlets": [
    "Autonomy",
    "Production"
@@ -78,8 +78,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 170,
+  "last_seen": "2026-12-12",
+  "times_seen": 171,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -100,8 +100,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 176,
+  "last_seen": "2026-12-12",
+  "times_seen": 177,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,11 +122,284 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 149,
+  "last_seen": "2026-12-12",
+  "times_seen": 150,
   "outlets": [
    "Optimus",
    "Optimus Features"
+  ]
+ },
+ {
+  "statement": "Tesla is set to open reservations for Optimus robot later this year, says industry expert - The San Francisco Standard",
+  "entity": "Tesla",
+  "horizon_phrase": "this year",
+  "horizon": "2026-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ydi14SkhhWXNPcUhScTJtc1ZiTzZrSy1mV1hLbEtTNUEycFlTTVYyNjNpXzNFQ3B3R3FQQmFLVUxFVTd2WkpLOTRKeExCaEhuRVJ3Qml3eVdITjdwanJnY2RKU1dXaUFSaHpTNGFoNGg?oc=5",
+  "first_seen": "2026-10-31",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 94,
+  "outlets": [
+   "Optimus",
+   "Humanoids"
+  ]
+ },
+ {
+  "statement": "Tesla Targets 20K Optimus Robots a Week by 2027 [2026] - shattered.io",
+  "entity": "Tesla",
+  "horizon_phrase": "by 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqamRuZ19Ma0YxU050ZGpVaEhOb3dnWnFrLXZqVFRxV1AzZmdxYktUYUlFN0R6dTFLbEVXY0hEUnFxa1VOYXczLW1BZVdxMzRabzBFLS01OEYwNUt6dk5LQ0VYN1hILWRNQkVFRA?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 79,
+  "outlets": [
+   "Optimus"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 75,
+  "outlets": [
+   "Humanoids",
+   "Optimus",
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+  "first_seen": "2026-12-05",
+  "topics": [
+   "autonomy",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 16,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship booster prepares for move to Florida ahead of next month's launch, CEO says - WESH",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1FXTXF0WVllV3ZtRmN3MVJ0UW9fZ25pdmtuOE9FTHFqZVhheGdYNmwxaVcxNXE1VUJjSC1ueWItV3czYXRNRUVEdlBHaWZPZnB4RlBReUdxR0pvekdKc1AwNlNsYWNvQ0xlRUlHNGxoQjU3c19wRWdiaU5YRnhJR3U3c3VSWWdHMG5reWRRR1dVNElz?oc=5",
+  "first_seen": "2026-12-08",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 8,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship will launch from Florida in January 2027, Elon Musk says - WKMG",
+  "entity": "SpaceX",
+  "horizon_phrase": "in January 2027",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEZIMW15dVZXM0EtZ0NKNzl3TnpucXE0ZkdsaG1mcU1manhzeEV2QktoRllnSnR2aktNQXhGc2J2aGR4bzVYalZYNjJhVW1TRFh3dzZLVFl3MEVMaklSY1JFLVVtRzR1NElmVmhIUlJHYnZEeExQTkVXTmxaNXNRaS16WlhMblphV2daaHgtVVNFcHhCX1hVZVVINGFRTzlwd2RxcDVZLVBNbzR0VTJwQ1E1UEs5cGF3SkVPNmFWRnQ?oc=5",
+  "first_seen": "2026-12-08",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 7,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "SpaceX targets first Florida launch of Starship as soon as next month - The Business Journals",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVi0tVFZBU2VMM0tQajBka3h4ZG5wOUVrU2VPbkkzbUtLOUFxVUVUUk1jTDZJX25ZV3YyZjVtUzFhWEM0ajNLajBCRldQaTFEeFB0V1dDUWhKZ29zNlU1NFYyYjhnekF3YklsejZEUEZPREd5NlBYZEljX09ZZEU1VGY2RWFyQkdFeWN6dk1RV2lxYmNRUE5kX1lJT05yNks5UVMtRmlDRUdycjg?oc=5",
+  "first_seen": "2026-12-09",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 6,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship will launch from Florida in January 2027 - WKMG",
+  "entity": "SpaceX",
+  "horizon_phrase": "in January 2027",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalFMRldScllwdFFROU5BaFNTUkZyeHZqbTM2cDJOMVp1bXZmMXpHM0E2VWtmbWJIMnBmM29TUVo2MW9ONEk0a2pDM252QkpRSW1IYWJyV29nbkhjdDBtNmxZY1ZYTFVmMEN6WV9sYzNOcWpfcklmRkxQdTRNU2lXaFd6RkZ2YzVUdHFCekY1SmczLUd2bUtuSWlwX2ZRdVVqeFJPczZVWFRSRE4xYTlDXzNXSl8?oc=5",
+  "first_seen": "2026-12-09",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 6,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "'Korean Starlink' to Launch on Domestic Rockets, With 20 or More Launches a Year by 2035 - \uad6d\ubbfc\uc77c\ubcf4",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2035",
+  "horizon": "2035-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVjV1VDVZNEZJLVpfcUpIT2xESlBfaGFxUFJYdFBpeWtLWUJ4aGJELUx2aVFaWGV3c0lUVlpIdWJkSUlfTVd1ZzhtRkVtQmlUaXgwQ25QMkUwWFlR?oc=5",
+  "first_seen": "2026-12-09",
+  "topics": [
+   "starlink",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 5,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Musk: Starship Launches From Cape Canaveral \u201cNext Month.\u201d BNP Paribas Says Wall Street Is Too Optimistic. Who\u2019s Right? - TIKR.com",
+  "entity": "Musk",
+  "horizon_phrase": "Next Month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2VCNk80Wkp3bzNMd1hSNTJpLVhRNGphOUdtblItWkZlaHdKRG9aWWQxMHZQbHktVUZuQ2w3Z3BaNlZ3YWs0ZnJsYTZaQjZqVUlhcURFTHJPREIzMXhoS3lxTHM5VnZIbFJnSWNnYzRZd2U5enZpMzBLcExFR182QnRjZWc4aXZtQk9hSFQ0X2p4U0ktejZrY3VDVldHeU9uQ2c0WVNGOVo3YnUxU0NjcUJ6SmotQnBSSUV6ck5abUUzOEtES1RiVmViT2xWbWY4cEpB?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 3,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 3,
+  "outlets": [
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "by End of 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": "1 Million Units",
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "optimus",
+   "production",
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 2,
+  "outlets": [
+   "Humanoids"
+  ]
+ },
+ {
+  "statement": "SpaceX plans first Starship launch from Florida next month - WFTV",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdS1hWjJiZ0tiMEI1OXpQV1gyWVJ5a3hOQVdieTJGODlnQndDSHQ5LV8zM2F1RmptZm8tOU9tWm02c1FLNHBmMkNaT1hZa0F2ZW9lYlpyTHMwUnBEcWZYbENndlB1bzF5RUM5NFBhS1o2V3BHckluM2dNMVZubnlyTnJBRW9qNjBGcHFMNF9kOEdvRzhqQTliMGdBNnpkRVFwamJxem4yZ2lEYlpmelR2ZGtGSdIBxwFBVV95cUxQaDN6Vzdzblp3eUNJUG04b0steko0RFBFaE91RWY2WlQ2V1AwMFhEMENVUFIxU3EyaVVLMW5JWDdsTUE2dUs1OGxHV1ZxczlXdmNZY1dHWFVnQVVINWx4ZEVOaDZPSVVMbkEwYVY4QVVEOXQtMDVsV1Q5TmtxVVpSZ0YzSHNUdFg3czRHNHB3OGtnTkdkTjBTWGlrUlhwcy1vdGNIZl9LRk1RUnF2U1pUaXZEb21oa0FxLUl5LUdOTHNKN1BONnhV?oc=5",
+  "first_seen": "2026-12-12",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-12",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
   ]
  },
  {
@@ -152,195 +425,6 @@
   ]
  },
  {
-  "statement": "Tesla is set to open reservations for Optimus robot later this year, says industry expert - The San Francisco Standard",
-  "entity": "Tesla",
-  "horizon_phrase": "this year",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ydi14SkhhWXNPcUhScTJtc1ZiTzZrSy1mV1hLbEtTNUEycFlTTVYyNjNpXzNFQ3B3R3FQQmFLVUxFVTd2WkpLOTRKeExCaEhuRVJ3Qml3eVdITjdwanJnY2RKU1dXaUFSaHpTNGFoNGg?oc=5",
-  "first_seen": "2026-10-31",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 93,
-  "outlets": [
-   "Optimus",
-   "Humanoids"
-  ]
- },
- {
-  "statement": "Tesla Targets 20K Optimus Robots a Week by 2027 [2026] - shattered.io",
-  "entity": "Tesla",
-  "horizon_phrase": "by 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqamRuZ19Ma0YxU050ZGpVaEhOb3dnWnFrLXZqVFRxV1AzZmdxYktUYUlFN0R6dTFLbEVXY0hEUnFxa1VOYXczLW1BZVdxMzRabzBFLS01OEYwNUt6dk5LQ0VYN1hILWRNQkVFRA?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 78,
-  "outlets": [
-   "Optimus"
-  ]
- },
- {
-  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 74,
-  "outlets": [
-   "Humanoids",
-   "Optimus",
-   "TSLA"
-  ]
- },
- {
-  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-  "first_seen": "2026-12-05",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 15,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "SpaceX Starship booster prepares for move to Florida ahead of next month's launch, CEO says - WESH",
-  "entity": "SpaceX",
-  "horizon_phrase": "next month",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1FXTXF0WVllV3ZtRmN3MVJ0UW9fZ25pdmtuOE9FTHFqZVhheGdYNmwxaVcxNXE1VUJjSC1ueWItV3czYXRNRUVEdlBHaWZPZnB4RlBReUdxR0pvekdKc1AwNlNsYWNvQ0xlRUlHNGxoQjU3c19wRWdiaU5YRnhJR3U3c3VSWWdHMG5reWRRR1dVNElz?oc=5",
-  "first_seen": "2026-12-08",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 7,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "SpaceX Starship will launch from Florida in January 2027, Elon Musk says - WKMG",
-  "entity": "SpaceX",
-  "horizon_phrase": "in January 2027",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEZIMW15dVZXM0EtZ0NKNzl3TnpucXE0ZkdsaG1mcU1manhzeEV2QktoRllnSnR2aktNQXhGc2J2aGR4bzVYalZYNjJhVW1TRFh3dzZLVFl3MEVMaklSY1JFLVVtRzR1NElmVmhIUlJHYnZEeExQTkVXTmxaNXNRaS16WlhMblphV2daaHgtVVNFcHhCX1hVZVVINGFRTzlwd2RxcDVZLVBNbzR0VTJwQ1E1UEs5cGF3SkVPNmFWRnQ?oc=5",
-  "first_seen": "2026-12-08",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 6,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "SpaceX targets first Florida launch of Starship as soon as next month - The Business Journals",
-  "entity": "SpaceX",
-  "horizon_phrase": "next month",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVi0tVFZBU2VMM0tQajBka3h4ZG5wOUVrU2VPbkkzbUtLOUFxVUVUUk1jTDZJX25ZV3YyZjVtUzFhWEM0ajNLajBCRldQaTFEeFB0V1dDUWhKZ29zNlU1NFYyYjhnekF3YklsejZEUEZPREd5NlBYZEljX09ZZEU1VGY2RWFyQkdFeWN6dk1RV2lxYmNRUE5kX1lJT05yNks5UVMtRmlDRUdycjg?oc=5",
-  "first_seen": "2026-12-09",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 5,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "SpaceX Starship will launch from Florida in January 2027 - WKMG",
-  "entity": "SpaceX",
-  "horizon_phrase": "in January 2027",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalFMRldScllwdFFROU5BaFNTUkZyeHZqbTM2cDJOMVp1bXZmMXpHM0E2VWtmbWJIMnBmM29TUVo2MW9ONEk0a2pDM252QkpRSW1IYWJyV29nbkhjdDBtNmxZY1ZYTFVmMEN6WV9sYzNOcWpfcklmRkxQdTRNU2lXaFd6RkZ2YzVUdHFCekY1SmczLUd2bUtuSWlwX2ZRdVVqeFJPczZVWFRSRE4xYTlDXzNXSl8?oc=5",
-  "first_seen": "2026-12-09",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 5,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "'Korean Starlink' to Launch on Domestic Rockets, With 20 or More Launches a Year by 2035 - \uad6d\ubbfc\uc77c\ubcf4",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2035",
-  "horizon": "2035-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVjV1VDVZNEZJLVpfcUpIT2xESlBfaGFxUFJYdFBpeWtLWUJ4aGJELUx2aVFaWGV3c0lUVlpIdWJkSUlfTVd1ZzhtRkVtQmlUaXgwQ25QMkUwWFlR?oc=5",
-  "first_seen": "2026-12-09",
-  "topics": [
-   "starlink",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 4,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
   "statement": "Promises of the Tesla semi truck turned 9 years old this quarter - CDLLife",
   "entity": "Tesla",
   "horizon_phrase": "this quarter",
@@ -356,69 +440,6 @@
   "times_seen": 2,
   "outlets": [
    "Production"
-  ]
- },
- {
-  "statement": "Musk: Starship Launches From Cape Canaveral \u201cNext Month.\u201d BNP Paribas Says Wall Street Is Too Optimistic. Who\u2019s Right? - TIKR.com",
-  "entity": "Musk",
-  "horizon_phrase": "Next Month",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2VCNk80Wkp3bzNMd1hSNTJpLVhRNGphOUdtblItWkZlaHdKRG9aWWQxMHZQbHktVUZuQ2w3Z3BaNlZ3YWs0ZnJsYTZaQjZqVUlhcURFTHJPREIzMXhoS3lxTHM5VnZIbFJnSWNnYzRZd2U5enZpMzBLcExFR182QnRjZWc4aXZtQk9hSFQ0X2p4U0ktejZrY3VDVldHeU9uQ2c0WVNGOVo3YnUxU0NjcUJ6SmotQnBSSUV6ck5abUUzOEtES1RiVmViT2xWbWY4cEpB?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 2,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 2,
-  "outlets": [
-   "TSLA"
-  ]
- },
- {
-  "statement": "Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance",
-  "entity": "Musk",
-  "horizon_phrase": "by End of 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": "1 Million Units",
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "optimus",
-   "production",
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 1,
-  "outlets": [
-   "Humanoids"
   ]
  },
  {
@@ -2421,26 +2442,6 @@
   "times_seen": 1,
   "outlets": [
    "Starship"
-  ]
- },
- {
-  "statement": "How Much Does Starlink Cost in 2026? Plans, Hardware and Fees - KeepTrack",
-  "entity": "Starlink",
-  "horizon_phrase": "in 2026",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NOUVoS0tRQlZBdDJkRERTelNmVlNZZlV5bWxLYzEwT2dxRHNnWHhndUlRT1dLNUY0MWoyRHJSajZWN1ZSaFVBM2pPRnE5blY1dWRucEZvQURpODhqNVZFeTYwX0NpblFtNnlTUERn?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-23",
-  "times_seen": 7,
-  "outlets": [
-   "Starlink"
   ]
  }
 ]

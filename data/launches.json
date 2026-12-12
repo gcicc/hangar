@@ -144,7 +144,7 @@
    "mission": "BlackSky Gen-3 6",
    "mission_type": "Earth Science",
    "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-12T12:45:00Z",
+   "net": "2026-12-13T12:15:00Z",
    "net_precision": "HR",
    "orbit": "LEO",
    "pad": "Unknown Pad",
@@ -159,7 +159,7 @@
   },
   "pads": [
    {
-    "count": 60,
+    "count": 61,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -230,16 +230,6 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-11T03:11:00Z",
-    "lat": 38.863128,
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "lon": 111.589567,
-    "name": "Launch Complex 9",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 5,
     "last_net": "2026-12-09T23:27:00Z",
     "lat": 40.960482,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -275,6 +265,16 @@
     "location": "Wenchang Space Launch Site, People's Republic of China",
     "lon": 110.955356,
     "name": "201",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 4,
+    "last_net": "2026-12-11T03:11:00Z",
+    "lat": 38.863128,
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "lon": 111.589567,
+    "name": "Launch Complex 9",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
@@ -1973,28 +1973,6 @@
   },
   "upcoming": [
    {
-    "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "lat": 38.863128,
-    "lon": 111.589567,
-    "mission": "Gaofen 7-02",
-    "mission_type": "Earth Science",
-    "name": "Long March 4B | Gaofen 7-02",
-    "net": "2026-12-11T03:11:00Z",
-    "net_precision": "MIN",
-    "orbit": "SSO",
-    "pad": "Launch Complex 9",
-    "pad_location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 4B",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "Classified satellite(s) for the Russian military.",
     "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
@@ -2063,7 +2041,7 @@
     "mission": "BlackSky Gen-3 6",
     "mission_type": "Earth Science",
     "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-12T12:45:00Z",
+    "net": "2026-12-13T12:15:00Z",
     "net_precision": "HR",
     "orbit": "LEO",
     "pad": "Unknown Pad",
@@ -2106,6 +2084,11 @@
       "official": false,
       "publisher": "SPACE AFFAIRS",
       "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
+     },
+     {
+      "official": false,
+      "publisher": "NASASpaceflight",
+      "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
      }
     ]
    },
@@ -2176,14 +2159,14 @@
     "webcasts": []
    },
    {
-    "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for th",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
     "lon": -120.611,
-    "mission": "USSF-xxx (\"R-8\")",
+    "mission": "USSF-491",
     "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+    "name": "Falcon 9 Block 5 | USSF-491",
     "net": "2026-12-17T02:21:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
@@ -2191,11 +2174,17 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
+     }
+    ]
    },
    {
     "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
@@ -2467,8 +2456,30 @@
     "url": "https://nextspaceflight.com/launches/details/dca8749f-1552-485a-8061-f1ad79055b8d",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+    "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Tracking Layer D",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/a9ee8337-127d-4f17-9e3a-a07999f80099",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-11T17:46:18.213269+00:00"
+ "fetched_at": "2026-12-12T09:14:48.719222+00:00"
 }
