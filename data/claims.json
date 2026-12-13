@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 97,
+  "times_seen": 98,
   "outlets": [
    "Autonomy",
    "Production"
@@ -37,7 +37,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 50,
+  "times_seen": 51,
   "outlets": [
    "Production",
    "Autonomy"
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 49,
+  "times_seen": 50,
   "outlets": [
    "Autonomy",
    "Production"
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 172,
+  "times_seen": 173,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 178,
+  "times_seen": 179,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -123,7 +123,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 151,
+  "times_seen": 152,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -144,7 +144,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 95,
+  "times_seen": 96,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -165,7 +165,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 80,
+  "times_seen": 81,
   "outlets": [
    "Optimus"
   ]
@@ -185,7 +185,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 76,
+  "times_seen": 77,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -208,7 +208,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 17,
+  "times_seen": 18,
   "outlets": [
    "Autonomy"
   ]
@@ -229,7 +229,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 9,
+  "times_seen": 10,
   "outlets": [
    "Starship"
   ]
@@ -250,7 +250,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 8,
+  "times_seen": 9,
   "outlets": [
    "Starship"
   ]
@@ -271,7 +271,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 7,
+  "times_seen": 8,
   "outlets": [
    "Starship"
   ]
@@ -292,7 +292,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 7,
+  "times_seen": 8,
   "outlets": [
    "Starship"
   ]
@@ -313,7 +313,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starship"
   ]
@@ -333,7 +333,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "TSLA"
   ]
@@ -376,9 +376,31 @@
   ],
   "primary": false,
   "last_seen": "2026-12-13",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Starship"
+  ]
+ },
+ {
+  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
+  "first_seen": "2026-09-06",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-13",
+  "times_seen": 248,
+  "outlets": [
+   "Optimus",
+   "Optimus Features"
   ]
  },
  {
@@ -400,28 +422,6 @@
   "times_seen": 5,
   "outlets": [
    "Starlink"
-  ]
- },
- {
-  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
-  "first_seen": "2026-09-06",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-11",
-  "times_seen": 247,
-  "outlets": [
-   "Optimus",
-   "Optimus Features"
   ]
  },
  {

@@ -136,26 +136,42 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "lat": -39.260881,
-   "lon": 177.865826,
-   "mission": "BlackSky Gen-3 6",
-   "mission_type": "Earth Science",
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-13T12:15:00Z",
-   "net_precision": "HR",
-   "orbit": "LEO",
-   "pad": "Unknown Pad",
-   "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
+   "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
+   "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+   "lat": 34.632,
+   "lon": -120.611,
+   "mission": "USSF-321",
+   "mission_type": "Government/Top Secret",
+   "name": "Falcon 9 Block 5 | USSF-321",
+   "net": "2026-12-14T02:10:58Z",
+   "net_precision": "SEC",
+   "orbit": "PO",
+   "pad": "Space Launch Complex 4E",
+   "pad_location": "Vandenberg SFB, CA, USA",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
+   "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "X",
+     "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+    },
+    {
+     "official": false,
+     "publisher": "SPACE AFFAIRS",
+     "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
+    },
+    {
+     "official": false,
+     "publisher": "NASASpaceflight",
+     "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
+    }
+   ]
   },
   "pads": [
    {
@@ -1973,28 +1989,6 @@
   },
   "upcoming": [
    {
-    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "BlackSky Gen-3 6",
-    "mission_type": "Earth Science",
-    "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-13T12:15:00Z",
-    "net_precision": "HR",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
     "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2003,8 +1997,8 @@
     "mission": "USSF-321",
     "mission_type": "Government/Top Secret",
     "name": "Falcon 9 Block 5 | USSF-321",
-    "net": "2026-12-14T00:11:00Z",
-    "net_precision": "MIN",
+    "net": "2026-12-14T02:10:58Z",
+    "net_precision": "SEC",
     "orbit": "PO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
@@ -2051,6 +2045,28 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "BlackSky Gen-3 6",
+    "mission_type": "Earth Science",
+    "name": "Electron | BlackSky Gen-3 6",
+    "net": "2026-12-14T12:00:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2465,5 +2481,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-13T01:52:02.999593+00:00"
+ "fetched_at": "2026-12-13T15:41:43.003247+00:00"
 }
