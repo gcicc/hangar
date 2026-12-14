@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 98,
+  "last_seen": "2026-12-14",
+  "times_seen": 99,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,8 +36,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 51,
+  "last_seen": "2026-12-14",
+  "times_seen": 52,
   "outlets": [
    "Production",
    "Autonomy"
@@ -57,8 +57,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 50,
+  "last_seen": "2026-12-14",
+  "times_seen": 51,
   "outlets": [
    "Autonomy",
    "Production"
@@ -78,8 +78,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 173,
+  "last_seen": "2026-12-14",
+  "times_seen": 174,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -100,8 +100,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 179,
+  "last_seen": "2026-12-14",
+  "times_seen": 180,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,8 +122,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 152,
+  "last_seen": "2026-12-14",
+  "times_seen": 153,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -143,8 +143,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 96,
+  "last_seen": "2026-12-14",
+  "times_seen": 97,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -164,8 +164,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 81,
+  "last_seen": "2026-12-14",
+  "times_seen": 82,
   "outlets": [
    "Optimus"
   ]
@@ -184,8 +184,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 77,
+  "last_seen": "2026-12-14",
+  "times_seen": 78,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -207,8 +207,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 18,
+  "last_seen": "2026-12-14",
+  "times_seen": 19,
   "outlets": [
    "Autonomy"
   ]
@@ -228,8 +228,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 10,
+  "last_seen": "2026-12-14",
+  "times_seen": 11,
   "outlets": [
    "Starship"
   ]
@@ -249,10 +249,116 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 9,
+  "last_seen": "2026-12-14",
+  "times_seen": 10,
   "outlets": [
    "Starship"
+  ]
+ },
+ {
+  "statement": "Musk: Starship Launches From Cape Canaveral \u201cNext Month.\u201d BNP Paribas Says Wall Street Is Too Optimistic. Who\u2019s Right? - TIKR.com",
+  "entity": "Musk",
+  "horizon_phrase": "Next Month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2VCNk80Wkp3bzNMd1hSNTJpLVhRNGphOUdtblItWkZlaHdKRG9aWWQxMHZQbHktVUZuQ2w3Z3BaNlZ3YWs0ZnJsYTZaQjZqVUlhcURFTHJPREIzMXhoS3lxTHM5VnZIbFJnSWNnYzRZd2U5enZpMzBLcExFR182QnRjZWc4aXZtQk9hSFQ0X2p4U0ktejZrY3VDVldHeU9uQ2c0WVNGOVo3YnUxU0NjcUJ6SmotQnBSSUV6ck5abUUzOEtES1RiVmViT2xWbWY4cEpB?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-14",
+  "times_seen": 6,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-14",
+  "times_seen": 6,
+  "outlets": [
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "by End of 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": "1 Million Units",
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "optimus",
+   "production",
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-14",
+  "times_seen": 4,
+  "outlets": [
+   "Humanoids"
+  ]
+ },
+ {
+  "statement": "SpaceX plans first Starship launch from Florida next month - WFTV",
+  "entity": "SpaceX",
+  "horizon_phrase": "next month",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdS1hWjJiZ0tiMEI1OXpQV1gyWVJ5a3hOQVdieTJGODlnQndDSHQ5LV8zM2F1RmptZm8tOU9tWm02c1FLNHBmMkNaT1hZa0F2ZW9lYlpyTHMwUnBEcWZYbENndlB1bzF5RUM5NFBhS1o2V3BHckluM2dNMVZubnlyTnJBRW9qNjBGcHFMNF9kOEdvRzhqQTliMGdBNnpkRVFwamJxem4yZ2lEYlpmelR2ZGtGSdIBxwFBVV95cUxQaDN6Vzdzblp3eUNJUG04b0steko0RFBFaE91RWY2WlQ2V1AwMFhEMENVUFIxU3EyaVVLMW5JWDdsTUE2dUs1OGxHV1ZxczlXdmNZY1dHWFVnQVVINWx4ZEVOaDZPSVVMbkEwYVY4QVVEOXQtMDVsV1Q5TmtxVVpSZ0YzSHNUdFg3czRHNHB3OGtnTkdkTjBTWGlrUlhwcy1vdGNIZl9LRk1RUnF2U1pUaXZEb21oa0FxLUl5LUdOTHNKN1BONnhV?oc=5",
+  "first_seen": "2026-12-12",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-14",
+  "times_seen": 4,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
+  "first_seen": "2026-09-06",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-14",
+  "times_seen": 249,
+  "outlets": [
+   "Optimus",
+   "Optimus Features"
   ]
  },
  {
@@ -295,112 +401,6 @@
   "times_seen": 8,
   "outlets": [
    "Starship"
-  ]
- },
- {
-  "statement": "Musk: Starship Launches From Cape Canaveral \u201cNext Month.\u201d BNP Paribas Says Wall Street Is Too Optimistic. Who\u2019s Right? - TIKR.com",
-  "entity": "Musk",
-  "horizon_phrase": "Next Month",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb2VCNk80Wkp3bzNMd1hSNTJpLVhRNGphOUdtblItWkZlaHdKRG9aWWQxMHZQbHktVUZuQ2w3Z3BaNlZ3YWs0ZnJsYTZaQjZqVUlhcURFTHJPREIzMXhoS3lxTHM5VnZIbFJnSWNnYzRZd2U5enZpMzBLcExFR182QnRjZWc4aXZtQk9hSFQ0X2p4U0ktejZrY3VDVldHeU9uQ2c0WVNGOVo3YnUxU0NjcUJ6SmotQnBSSUV6ck5abUUzOEtES1RiVmViT2xWbWY4cEpB?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 5,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 5,
-  "outlets": [
-   "TSLA"
-  ]
- },
- {
-  "statement": "Musk Expects Humanoid Robot Production to Hit 1 Million Units by End of 2027; China A-Share Concept Stocks Rally - BigGo Finance",
-  "entity": "Musk",
-  "horizon_phrase": "by End of 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": "1 Million Units",
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hS0VsX3JXLXZCbmRyTi0zVnFWc3dCSHFJMnhfVWoydXRTTkRLenRyWDlpSVZJVzhaeUItMGlVTm1hUnJoWUV6bnJWanlFRmlQUFN4eGh5UTlTX0ZpRGcteVl3ams0cVJpMXVrM0N5UGtWdXV3ZWc?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "optimus",
-   "production",
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 3,
-  "outlets": [
-   "Humanoids"
-  ]
- },
- {
-  "statement": "SpaceX plans first Starship launch from Florida next month - WFTV",
-  "entity": "SpaceX",
-  "horizon_phrase": "next month",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdS1hWjJiZ0tiMEI1OXpQV1gyWVJ5a3hOQVdieTJGODlnQndDSHQ5LV8zM2F1RmptZm8tOU9tWm02c1FLNHBmMkNaT1hZa0F2ZW9lYlpyTHMwUnBEcWZYbENndlB1bzF5RUM5NFBhS1o2V3BHckluM2dNMVZubnlyTnJBRW9qNjBGcHFMNF9kOEdvRzhqQTliMGdBNnpkRVFwamJxem4yZ2lEYlpmelR2ZGtGSdIBxwFBVV95cUxQaDN6Vzdzblp3eUNJUG04b0steko0RFBFaE91RWY2WlQ2V1AwMFhEMENVUFIxU3EyaVVLMW5JWDdsTUE2dUs1OGxHV1ZxczlXdmNZY1dHWFVnQVVINWx4ZEVOaDZPSVVMbkEwYVY4QVVEOXQtMDVsV1Q5TmtxVVpSZ0YzSHNUdFg3czRHNHB3OGtnTkdkTjBTWGlrUlhwcy1vdGNIZl9LRk1RUnF2U1pUaXZEb21oa0FxLUl5LUdOTHNKN1BONnhV?oc=5",
-  "first_seen": "2026-12-12",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 3,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
-  "first_seen": "2026-09-06",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-13",
-  "times_seen": 248,
-  "outlets": [
-   "Optimus",
-   "Optimus Features"
   ]
  },
  {

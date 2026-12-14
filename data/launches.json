@@ -131,51 +131,46 @@
     8,
     11,
     8,
-    4
+    5
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
-   "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "USSF-321",
-   "mission_type": "Government/Top Secret",
-   "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-14T02:10:58Z",
-   "net_precision": "SEC",
-   "orbit": "PO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+   "lat": 19.59755,
+   "lon": 110.936481,
+   "mission": "SatNet LEO Group TBD?",
+   "mission_type": "Communications",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-14T07:25:00Z",
+   "net_precision": "HR",
+   "orbit": "LEO",
+   "pad": "Commercial LC-2",
+   "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "rocket": "Long March 12",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
+   "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
    "webcast_live": false,
    "webcasts": [
     {
-     "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
+     "official": false,
+     "publisher": "International Rocket Launches",
+     "url": "https://www.youtube.com/watch?v=f_72kKO26wk"
     },
     {
      "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
-    },
-    {
-     "official": false,
-     "publisher": "NASASpaceflight",
-     "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
+     "publisher": "ThatSpaceDogeGuy",
+     "url": "https://www.youtube.com/watch?v=olmTsPOEWuA"
     }
    ]
   },
   "pads": [
    {
-    "count": 62,
+    "count": 63,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -396,16 +391,6 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-11T10:50:00Z",
-    "lat": 62.927319,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.574897,
-    "name": "35/1",
-    "spacex": false,
-    "top_provider": "Russian Space Forces"
-   },
-   {
-    "count": 2,
     "last_net": "2026-12-03T03:22:00Z",
     "lat": 62.92883,
     "location": "Plesetsk Cosmodrome, Russian Federation",
@@ -456,7 +441,7 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-14T17:30:00Z",
+    "last_net": "2026-12-15T17:30:00Z",
     "lat": 37.833262,
     "location": "Wallops Flight Facility, Virginia, USA",
     "lon": -75.488235,
@@ -473,6 +458,16 @@
     "name": "Unknown Pad",
     "spacex": false,
     "top_provider": "Rocket Lab"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-11T10:50:00Z",
+    "lat": 62.927319,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.574897,
+    "name": "35/1",
+    "spacex": false,
+    "top_provider": "Russian Space Forces"
    },
    {
     "count": 1,
@@ -636,7 +631,7 @@
    },
    {
     "count": 1,
-    "last_net": "2026-12-15T03:15:00Z",
+    "last_net": "2026-12-16T03:15:00Z",
     "lat": 35.15,
     "location": "Haiyang Oriental Spaceport",
     "lon": 120.766667,
@@ -656,6 +651,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
+    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "USSF-321",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | USSF-321",
+    "net": "2026-12-14T02:10:58Z",
+    "net_precision": "SEC",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
     "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -1953,38 +1970,16 @@
     "url": "https://nextspaceflight.com/launches/details/7d1afb26-6f9c-429b-9ccf-29012fd1e519",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
-    "id": "7330d83b-c478-426c-8859-f9e3a335876d",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-385",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-385",
-    "net": "2026-09-26T14:00:54Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/7330d83b-c478-426c-8859-f9e3a335876d",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 87,
-   "spacex_share": 0.435,
+   "spacex_sampled": 88,
+   "spacex_share": 0.44,
    "window": {
-    "from": "2026-04-23",
-    "to": "2026-12-11"
+    "from": "2026-04-24",
+    "to": "2026-12-14"
    }
   },
   "upcoming": [
@@ -2004,8 +1999,8 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
     "webcast_live": false,
     "webcasts": [
@@ -2016,13 +2011,13 @@
      },
      {
       "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=UBjU6bTe1iw"
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc"
      },
      {
       "official": false,
-      "publisher": "NASASpaceflight",
-      "url": "https://www.youtube.com/watch?v=xLMwPl33QMU"
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=7TI9xdmhjt0"
      }
     ]
    },
@@ -2046,7 +2041,18 @@
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": false,
+      "publisher": "International Rocket Launches",
+      "url": "https://www.youtube.com/watch?v=f_72kKO26wk"
+     },
+     {
+      "official": false,
+      "publisher": "ThatSpaceDogeGuy",
+      "url": "https://www.youtube.com/watch?v=olmTsPOEWuA"
+     }
+    ]
    },
    {
     "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
@@ -2079,7 +2085,7 @@
     "mission": "Blizzard",
     "mission_type": "Government/Top Secret",
     "name": "HASTE | Blizzard",
-    "net": "2026-12-14T17:30:00Z",
+    "net": "2026-12-15T17:30:00Z",
     "net_precision": "HR",
     "orbit": "Sub",
     "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
@@ -2101,7 +2107,7 @@
     "mission": "Unknown Payload",
     "mission_type": "Unknown",
     "name": "Kinetica 1 | Unknown Payload",
-    "net": "2026-12-15T03:15:00Z",
+    "net": "2026-12-16T03:15:00Z",
     "net_precision": "HR",
     "orbit": "N/A",
     "pad": "Yellow Sea (launch location 6)",
@@ -2139,6 +2145,11 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ"
      }
     ]
    },
@@ -2200,6 +2211,11 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=XjiPXy16CPo"
      }
     ]
    },
@@ -2228,6 +2244,11 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
      }
     ]
    },
@@ -2278,6 +2299,11 @@
       "official": true,
       "publisher": "X",
       "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
      }
     ]
    },
@@ -2481,5 +2507,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-13T15:41:43.003247+00:00"
+ "fetched_at": "2026-12-14T06:09:31.369188+00:00"
 }
