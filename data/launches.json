@@ -111,7 +111,7 @@
     19,
     10,
     19,
-    6
+    8
    ],
    "partial": [
     false,
@@ -136,41 +136,30 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
-   "lat": 19.59755,
-   "lon": 110.936481,
-   "mission": "SatNet LEO Group TBD?",
-   "mission_type": "Communications",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-14T07:25:00Z",
+   "description": "Details TBD.",
+   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193659.png",
+   "lat": 35.15,
+   "lon": 120.766667,
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "name": "Kinetica 1 | Unknown Payload",
+   "net": "2026-12-16T03:15:00Z",
    "net_precision": "HR",
-   "orbit": "LEO",
-   "pad": "Commercial LC-2",
-   "pad_location": "Wenchang Space Launch Site, People's Republic of China",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "rocket": "Long March 12",
+   "orbit": "N/A",
+   "pad": "Yellow Sea (launch location 6)",
+   "pad_location": "Haiyang Oriental Spaceport",
+   "provider": "CAS Space",
+   "rocket": "Kinetica 1",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
+   "url": "https://nextspaceflight.com/launches/details/987c220c-0e1f-41ed-95b4-5980efa8e907",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": false,
-     "publisher": "International Rocket Launches",
-     "url": "https://www.youtube.com/watch?v=f_72kKO26wk"
-    },
-    {
-     "official": false,
-     "publisher": "ThatSpaceDogeGuy",
-     "url": "https://www.youtube.com/watch?v=olmTsPOEWuA"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
-    "count": 63,
+    "count": 62,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -190,12 +179,32 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 8,
-    "last_net": "2026-11-27T13:05:00Z",
+    "count": 9,
+    "last_net": "2026-12-18T17:10:00Z",
     "lat": 38.8583,
     "location": "Taiyuan Satellite Launch Center, People's Republic of China",
     "lon": 111.5802,
     "name": "Launch Complex 9A",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 8,
+    "last_net": "2026-12-14T12:34:00Z",
+    "lat": -39.262833,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.864469,
+    "name": "Rocket Lab Launch Complex 1A",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
+   },
+   {
+    "count": 8,
+    "last_net": "2026-12-14T07:25:00Z",
+    "lat": 19.59755,
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "lon": 110.936481,
+    "name": "Commercial LC-2",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
@@ -216,26 +225,6 @@
     "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "lon": 177.864469,
     "name": "Rocket Lab Launch Complex 1B",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
-   },
-   {
-    "count": 7,
-    "last_net": "2026-12-14T07:25:00Z",
-    "lat": 19.59755,
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "lon": 110.936481,
-    "name": "Commercial LC-2",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 6,
-    "last_net": "2026-11-14T05:30:00Z",
-    "lat": -39.262833,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.864469,
-    "name": "Rocket Lab Launch Complex 1A",
     "spacex": false,
     "top_provider": "Rocket Lab"
    },
@@ -261,7 +250,7 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-31T00:00:00Z",
+    "last_net": "2026-12-20T21:00:00Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
     "lon": -97.15799,
@@ -298,16 +287,6 @@
     "name": "Launch Area 95A",
     "spacex": false,
     "top_provider": "ExPace"
-   },
-   {
-    "count": 4,
-    "last_net": "2026-11-26T09:38:00Z",
-    "lat": 28.247059,
-    "location": "Xichang Satellite Launch Center, People's Republic of China",
-    "lon": 102.029008,
-    "name": "Launch Complex 3 (LC-3/LA-1)",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 4,
@@ -351,6 +330,16 @@
    },
    {
     "count": 3,
+    "last_net": "2026-11-26T09:38:00Z",
+    "lat": 28.247059,
+    "location": "Xichang Satellite Launch Center, People's Republic of China",
+    "lon": 102.029008,
+    "name": "Launch Complex 3 (LC-3/LA-1)",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 3,
     "last_net": "2026-11-07T13:22:00Z",
     "lat": 62.9273,
     "location": "Plesetsk Cosmodrome, Russian Federation",
@@ -381,7 +370,7 @@
    },
    {
     "count": 3,
-    "last_net": "2026-12-23T00:00:00Z",
+    "last_net": "2026-12-23T09:44:00Z",
     "lat": 5.236,
     "location": "Guiana Space Centre, French Guiana",
     "lon": -52.775,
@@ -441,21 +430,11 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-15T17:30:00Z",
+    "last_net": "2026-12-16T17:30:00Z",
     "lat": 37.833262,
     "location": "Wallops Flight Facility, Virginia, USA",
     "lon": -75.488235,
     "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
-   },
-   {
-    "count": 2,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": -39.260881,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.865826,
-    "name": "Unknown Pad",
     "spacex": false,
     "top_provider": "Rocket Lab"
    },
@@ -621,16 +600,6 @@
    },
    {
     "count": 1,
-    "last_net": "2026-04-25T12:15:00Z",
-    "lat": 38.868222,
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "lon": 111.58024,
-    "name": "Launch Complex 16",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 1,
     "last_net": "2026-12-16T03:15:00Z",
     "lat": 35.15,
     "location": "Haiyang Oriental Spaceport",
@@ -638,6 +607,16 @@
     "name": "Yellow Sea (launch location 6)",
     "spacex": false,
     "top_provider": "CAS Space"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-12-31T00:00:00Z",
+    "lat": -39.260881,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.865826,
+    "name": "Unknown Pad",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
    }
   ],
   "passengers": [
@@ -651,6 +630,50 @@
    }
   ],
   "previous": [
+   {
+    "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.262833,
+    "lon": 177.864469,
+    "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
+    "mission_type": "Earth Science",
+    "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+    "net": "2026-12-14T12:34:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Rocket Lab Launch Complex 1A",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+    "lat": 19.59755,
+    "lon": 110.936481,
+    "mission": "SatNet LEO Group 31",
+    "mission_type": "Communications",
+    "name": "Long March 12 | SatNet LEO Group 31",
+    "net": "2026-12-14T07:25:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Commercial LC-2",
+    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 12",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
     "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -1926,50 +1949,6 @@
     "url": "https://nextspaceflight.com/launches/details/67213393-7983-4c06-8b44-b8c785a5ed79",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "SpaceX Crew-13 is the thirteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
-    "id": "18441371-8b2e-457c-afb5-1ec1b11ab630",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192609.jpeg",
-    "lat": 28.56194122,
-    "lon": -80.57735736,
-    "mission": "Crew-13",
-    "mission_type": "Human Exploration",
-    "name": "Falcon 9 Block 5 | Crew-13",
-    "net": "2026-10-01T15:10:06Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 40",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/18441371-8b2e-457c-afb5-1ec1b11ab630",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "14th test flight of the two-stage Starship launch vehicle. 3rd flight of Starship V3 and the first Starship flight to deploy satellites (a group of Starlink satellites known as Starlink Group 31-1) into stable Low Earth Orbit.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 6 orbits around the planet for nearly 10 hours, with splashdown tar",
-    "id": "7d1afb26-6f9c-429b-9ccf-29012fd1e519",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_liftof_image_thumbnail_20260929153328.jpeg",
-    "lat": 25.99677,
-    "lon": -97.15799,
-    "mission": "Starlink Group 31-1 (Starship Flight 14)",
-    "mission_type": "Communications",
-    "name": "Starship | Starlink Group 31-1 (Starship Flight 14)",
-    "net": "2026-09-28T12:48:59Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Orbital Launch Pad 2",
-    "pad_location": "SpaceX Starbase, TX, USA",
-    "provider": "SpaceX",
-    "rocket": "Starship V3",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/7d1afb26-6f9c-429b-9ccf-29012fd1e519",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
@@ -1978,67 +1957,29 @@
    "spacex_sampled": 88,
    "spacex_share": 0.44,
    "window": {
-    "from": "2026-04-24",
+    "from": "2026-04-25",
     "to": "2026-12-14"
    }
   },
   "upcoming": [
-   {
-    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
-    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-321",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-321",
-    "net": "2026-12-14T02:10:58Z",
-    "net_precision": "SEC",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/204d06d4-dc38-4551-9f8b-129db30504c5",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=7TI9xdmhjt0"
-     }
-    ]
-   },
    {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
     "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
     "lat": 19.59755,
     "lon": 110.936481,
-    "mission": "SatNet LEO Group TBD?",
+    "mission": "SatNet LEO Group 31",
     "mission_type": "Communications",
-    "name": "Long March 12 | SatNet LEO Group TBD?",
+    "name": "Long March 12 | SatNet LEO Group 31",
     "net": "2026-12-14T07:25:00Z",
-    "net_precision": "HR",
+    "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Commercial LC-2",
     "pad_location": "Wenchang Space Launch Site, People's Republic of China",
     "provider": "China Aerospace Science and Technology Corporation",
     "rocket": "Long March 12",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/5ce59e3a-c343-430f-ae4e-e608ba536754",
     "webcast_live": false,
     "webcasts": [
@@ -2055,46 +1996,24 @@
     ]
    },
    {
-    "description": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
     "id": "548df42c-ae26-4cc9-921a-f0042941911a",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "BlackSky Gen-3 6",
+    "lat": -39.262833,
+    "lon": 177.864469,
+    "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
     "mission_type": "Earth Science",
-    "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-14T12:00:00Z",
+    "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+    "net": "2026-12-14T12:34:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
-    "pad": "Unknown Pad",
+    "pad": "Rocket Lab Launch Complex 1A",
     "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "provider": "Rocket Lab",
     "rocket": "Electron",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/548df42c-ae26-4cc9-921a-f0042941911a",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": 37.833262,
-    "lon": -75.488235,
-    "mission": "Blizzard",
-    "mission_type": "Government/Top Secret",
-    "name": "HASTE | Blizzard",
-    "net": "2026-12-15T17:30:00Z",
-    "net_precision": "HR",
-    "orbit": "Sub",
-    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "pad_location": "Wallops Flight Facility, Virginia, USA",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/04522dea-1450-48f5-bc9d-2d7f1e637f9b",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2117,6 +2036,28 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/987c220c-0e1f-41ed-95b4-5980efa8e907",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": 37.833262,
+    "lon": -75.488235,
+    "mission": "Blizzard",
+    "mission_type": "Government/Top Secret",
+    "name": "HASTE | Blizzard",
+    "net": "2026-12-16T17:30:00Z",
+    "net_precision": "HR",
+    "orbit": "Sub",
+    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "pad_location": "Wallops Flight Facility, Virginia, USA",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/04522dea-1450-48f5-bc9d-2d7f1e637f9b",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2181,10 +2122,37 @@
      },
      {
       "official": true,
+      "publisher": "European Space Agency, ESA",
+      "url": "https://www.youtube.com/watch?v=bb47_l6WIGs"
+     },
+     {
+      "official": true,
       "publisher": "Arianespace",
       "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
      }
     ]
+   },
+   {
+    "description": "Details TBD.",
+    "id": "71b49ac5-941f-4804-9943-e9346877914a",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg",
+    "lat": 38.8583,
+    "lon": 111.5802,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Long March 6A | Unknown Payload",
+    "net": "2026-12-18T17:10:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Launch Complex 9A",
+    "pad_location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 6A",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/71b49ac5-941f-4804-9943-e9346877914a",
+    "webcast_live": false,
+    "webcasts": []
    },
    {
     "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
@@ -2253,6 +2221,28 @@
     ]
    },
    {
+    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+    "lat": 25.99677,
+    "lon": -97.15799,
+    "mission": "Starlink Group 31-3 (Starship Flight 16)",
+    "mission_type": "Communications",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "net": "2026-12-20T21:00:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Orbital Launch Pad 2",
+    "pad_location": "SpaceX Starbase, TX, USA",
+    "provider": "SpaceX",
+    "rocket": "Starship V3",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
     "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
@@ -2316,15 +2306,15 @@
     "mission": "IRIDE 1",
     "mission_type": "Earth Science",
     "name": "Vega-C | IRIDE 1",
-    "net": "2026-12-23T00:00:00Z",
-    "net_precision": "DAY",
+    "net": "2026-12-23T09:44:00Z",
+    "net_precision": "MIN",
     "orbit": "SSO",
     "pad": "Ariane Launch Area 1 (ELV)",
     "pad_location": "Guiana Space Centre, French Guiana",
     "provider": "Avio S.p.A",
     "rocket": "Vega-C",
-    "status": "TBD",
-    "status_name": "To Be Determined",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
     "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "webcast_live": false,
     "webcasts": []
@@ -2348,28 +2338,6 @@
     "status": "TBD",
     "status_name": "To Be Determined",
     "url": "https://nextspaceflight.com/launches/details/e61d353c-db55-4a57-8184-0fab187231e6",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-    "lat": 25.99677,
-    "lon": -97.15799,
-    "mission": "Starlink Group 31-3 (Starship Flight 16)",
-    "mission_type": "Communications",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "LEO",
-    "pad": "Orbital Launch Pad 2",
-    "pad_location": "SpaceX Starbase, TX, USA",
-    "provider": "SpaceX",
-    "rocket": "Starship V3",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2507,5 +2475,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-14T06:09:31.369188+00:00"
+ "fetched_at": "2026-12-15T04:38:19.788408+00:00"
 }
