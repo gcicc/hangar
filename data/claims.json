@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 102,
+  "times_seen": 103,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 54,
+  "times_seen": 55,
   "outlets": [
    "Autonomy",
    "Production"
@@ -57,7 +57,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 177,
+  "times_seen": 178,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 183,
+  "times_seen": 184,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 156,
+  "times_seen": 157,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 100,
+  "times_seen": 101,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -163,7 +163,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 81,
+  "times_seen": 82,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -186,7 +186,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 22,
+  "times_seen": 23,
   "outlets": [
    "Autonomy"
   ]
@@ -207,7 +207,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 14,
+  "times_seen": 15,
   "outlets": [
    "Starship"
   ]
@@ -228,7 +228,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 13,
+  "times_seen": 14,
   "outlets": [
    "Starship"
   ]
@@ -249,7 +249,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 251,
+  "times_seen": 252,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -270,7 +270,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-16",
-  "times_seen": 17,
+  "times_seen": 18,
   "outlets": [
    "Production"
   ]
@@ -287,6 +287,27 @@
   "first_seen": "2026-12-16",
   "topics": [
    "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-16",
+  "times_seen": 2,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "'Says a Lot About Tesla's Confidence in FSD,' Futurum's Shay Boloor Says of Its Driverless Robotaxi Bid in California. The Stock Is Down 18% This Year - 24/7 Wall St.",
+  "entity": "Tesla",
+  "horizon_phrase": "This Year",
+  "horizon": "2026-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPa3RtWjZyR1VFdHBtYmpldVlRempQaGx2MVBqbGFFX2NSNUJVOFZVN3o1SEFNNUs4TC1ia0lfTTZtbTI4Nmh1T0NnandxaGhsTm16d0VjNFFISllPMDBwajZFTWZ6cWFUaDZ3SW9lcXBYQjNpb3RleU55aVpwTGVaVzhMNnZpMWhvLXRNSDdqd0FUbHhieXByOF9TNEt4N3Zpaksydk1ZSUdTd3A3akFMbWJ0OVNGR1B0Zy1Nc0UwekhPX2FHQkV4b2l4MWZKMGdXU1VON0dNZ2xEcWpCbVZDLXpjVkQxemU3MkpxY2RVYVBsTkRWMzFkS01DOEZRcVl3TXkxV0ZGdVpFNUZhSFdBWm1FcWhuQQ?oc=5",
+  "first_seen": "2026-12-16",
+  "topics": [
+   "autonomy",
+   "money"
   ],
   "primary": false,
   "last_seen": "2026-12-16",
@@ -2424,24 +2445,6 @@
   "times_seen": 2,
   "outlets": [
    "Starship"
-  ]
- },
- {
-  "statement": "SpaceX and Tesla aim to manufacture their own chips by 2028 \u2013 Musk\u2019s Terafab starts with an SRAM test chip - igor\u00b4sLAB",
-  "entity": "SpaceX",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LVU1hSEM5aldtWUpWOWpva1dTV0JuaGMtUW1KTzVlVVVFQzdIcDR2VXYxcEI0S2ZSbFV6Xy1IVWN0VmdnMmpTV0JRYVlTZklQaHZwZHdxanJSb3hQeTVtM2FqbUh3WEFkTXZqRXhrTHg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-10-24",
-  "times_seen": 3,
-  "outlets": [
-   "Production"
   ]
  }
 ]
