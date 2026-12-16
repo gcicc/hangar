@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 100,
+  "last_seen": "2026-12-16",
+  "times_seen": 101,
   "outlets": [
    "Autonomy",
    "Production"
@@ -35,8 +35,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 52,
+  "last_seen": "2026-12-16",
+  "times_seen": 53,
   "outlets": [
    "Autonomy",
    "Production"
@@ -56,8 +56,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 175,
+  "last_seen": "2026-12-16",
+  "times_seen": 176,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -78,8 +78,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 181,
+  "last_seen": "2026-12-16",
+  "times_seen": 182,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -100,8 +100,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 154,
+  "last_seen": "2026-12-16",
+  "times_seen": 155,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 98,
+  "last_seen": "2026-12-16",
+  "times_seen": 99,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -142,8 +142,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 83,
+  "last_seen": "2026-12-16",
+  "times_seen": 84,
   "outlets": [
    "Optimus"
   ]
@@ -162,8 +162,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 79,
+  "last_seen": "2026-12-16",
+  "times_seen": 80,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -185,8 +185,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 20,
+  "last_seen": "2026-12-16",
+  "times_seen": 21,
   "outlets": [
    "Autonomy"
   ]
@@ -206,8 +206,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 12,
+  "last_seen": "2026-12-16",
+  "times_seen": 13,
   "outlets": [
    "Starship"
   ]
@@ -227,10 +227,52 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-15",
-  "times_seen": 11,
+  "last_seen": "2026-12-16",
+  "times_seen": 12,
   "outlets": [
    "Starship"
+  ]
+ },
+ {
+  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
+  "first_seen": "2026-09-06",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-16",
+  "times_seen": 250,
+  "outlets": [
+   "Optimus",
+   "Optimus Features"
+  ]
+ },
+ {
+  "statement": "Tesla will phase out Cybertruck production next year, Musk says - Los Angeles Times",
+  "entity": "Tesla",
+  "horizon_phrase": "next year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Production",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3MwNzZJT3k1V09xNUxodERwTXlmcGlKNWFJSzV5T1BlZGxkb1drTjVIZnNRY0RxU001cjBnZ0hTXzJoMlZnSlA3Mm8xQVBhWEliX0NabW5FOVAyR0ROckJVX2YzV2diLWV6bFVKMWFsVC1xM2N4SWU5bUtmYnFMbTNyYXFxNjRWaDhrYjBXQ1Q2YzBZUnpxVGhCc2g0LUtQNUxUUmdjR3FBUHo5eDI2aFlR?oc=5",
+  "first_seen": "2026-11-06",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-16",
+  "times_seen": 16,
+  "outlets": [
+   "Production"
   ]
  },
  {
@@ -337,28 +379,6 @@
   "times_seen": 6,
   "outlets": [
    "TSLA"
-  ]
- },
- {
-  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
-  "first_seen": "2026-09-06",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-14",
-  "times_seen": 249,
-  "outlets": [
-   "Optimus",
-   "Optimus Features"
   ]
  },
  {
@@ -1155,26 +1175,6 @@
   "times_seen": 9,
   "outlets": [
    "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla will phase out Cybertruck production next year, Musk says - Los Angeles Times",
-  "entity": "Tesla",
-  "horizon_phrase": "next year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3MwNzZJT3k1V09xNUxodERwTXlmcGlKNWFJSzV5T1BlZGxkb1drTjVIZnNRY0RxU001cjBnZ0hTXzJoMlZnSlA3Mm8xQVBhWEliX0NabW5FOVAyR0ROckJVX2YzV2diLWV6bFVKMWFsVC1xM2N4SWU5bUtmYnFMbTNyYXFxNjRWaDhrYjBXQ1Q2YzBZUnpxVGhCc2g0LUtQNUxUUmdjR3FBUHo5eDI2aFlR?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-11-26",
-  "times_seen": 15,
-  "outlets": [
-   "Production"
   ]
  },
  {

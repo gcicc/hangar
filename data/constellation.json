@@ -4,8 +4,8 @@
   "by_launch_year": {
    "added": [
     10,
-    130,
-    541,
+    129,
+    540,
     1407,
     1779,
     1849,
@@ -15,13 +15,13 @@
    "caveat": "Current fleet grouped by the year each satellite launched. Satellites already deorbited are not in this data, so earlier years understate what was in orbit at the time.",
    "cumulative": [
     10,
-    140,
-    681,
-    2088,
-    3867,
-    5716,
-    8854,
-    11149
+    139,
+    679,
+    2086,
+    3865,
+    5714,
+    8852,
+    11147
    ],
    "years": [
     2019,
@@ -35,10 +35,10 @@
    ]
   },
   "group": "starlink",
-  "in_orbit": 11149,
+  "in_orbit": 11147,
   "shells": [
    {
-    "count": 3850,
+    "count": 3849,
     "shell": "~450 km / 53\u00b0"
    },
    {
@@ -50,15 +50,15 @@
     "shell": "~450 km / 97\u00b0"
    },
    {
-    "count": 750,
+    "count": 756,
     "shell": "~450 km / 70\u00b0"
    },
    {
-    "count": 608,
+    "count": 613,
     "shell": "~350 km / 53\u00b0"
    },
    {
-    "count": 412,
+    "count": 402,
     "shell": "~400 km / 53\u00b0"
    },
    {
@@ -66,11 +66,11 @@
     "shell": "~350 km / 43\u00b0"
    },
    {
-    "count": 126,
+    "count": 117,
     "shell": "~500 km / 70\u00b0"
    }
   ],
   "shells_caveat": "Altitude is derived from mean motion assuming a circular orbit, good to about +/-10 km, and grouped into 50 km bands. Counts are of the current fleet, not of any historical shell population."
  },
- "fetched_at": "2026-12-15T04:38:22.867944+00:00"
+ "fetched_at": "2026-12-16T02:00:51.618874+00:00"
 }
