@@ -175,7 +175,7 @@
   },
   "pads": [
    {
-    "count": 62,
+    "count": 61,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -206,6 +206,16 @@
    },
    {
     "count": 8,
+    "last_net": "2026-12-28T20:00:00Z",
+    "lat": 19.59755,
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "lon": 110.936481,
+    "name": "Commercial LC-2",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 8,
     "last_net": "2026-12-21T00:40:00Z",
     "lat": 19.597275,
     "location": "Wenchang Space Launch Site, People's Republic of China",
@@ -226,16 +236,6 @@
    },
    {
     "count": 7,
-    "last_net": "2026-12-14T07:25:00Z",
-    "lat": 19.59755,
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "lon": 110.936481,
-    "name": "Commercial LC-2",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 7,
     "last_net": "2026-11-27T00:15:00Z",
     "lat": -39.262833,
     "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -245,14 +245,24 @@
     "top_provider": "Rocket Lab"
    },
    {
-    "count": 5,
-    "last_net": "2026-12-09T23:27:00Z",
+    "count": 6,
+    "last_net": "2026-12-26T10:00:00Z",
     "lat": 40.960482,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
     "lon": 100.298059,
     "name": "Launch Area 94 (SLS-2 / 603)",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 5,
+    "last_net": "2026-12-21T18:35:00Z",
+    "lat": 40.969117,
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "lon": 100.343333,
+    "name": "Launch Area 95A",
+    "spacex": false,
+    "top_provider": "ExPace"
    },
    {
     "count": 5,
@@ -296,13 +306,13 @@
    },
    {
     "count": 4,
-    "last_net": "2026-12-02T11:56:00Z",
-    "lat": 40.969117,
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "lon": 100.343333,
-    "name": "Launch Area 95A",
+    "last_net": "2026-12-24T14:25:00Z",
+    "lat": 28.247059,
+    "location": "Xichang Satellite Launch Center, People's Republic of China",
+    "lon": 102.029008,
+    "name": "Launch Complex 3 (LC-3/LA-1)",
     "spacex": false,
-    "top_provider": "ExPace"
+    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 4,
@@ -323,26 +333,6 @@
     "name": "Launch Area 130",
     "spacex": false,
     "top_provider": "CAS Space"
-   },
-   {
-    "count": 3,
-    "last_net": "2026-12-16T20:39:00Z",
-    "lat": 37.833262,
-    "location": "Wallops Flight Facility, Virginia, USA",
-    "lon": -75.488235,
-    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
-   },
-   {
-    "count": 3,
-    "last_net": "2026-11-26T09:38:00Z",
-    "lat": 28.247059,
-    "location": "Xichang Satellite Launch Center, People's Republic of China",
-    "lon": 102.029008,
-    "name": "Launch Complex 3 (LC-3/LA-1)",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 3,
@@ -403,6 +393,16 @@
     "name": "Ariane Launch Area 1 (ELV)",
     "spacex": false,
     "top_provider": "Avio S.p.A"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-16T20:39:00Z",
+    "lat": 37.833262,
+    "location": "Wallops Flight Facility, Virginia, USA",
+    "lon": -75.488235,
+    "name": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
    },
    {
     "count": 2,
@@ -633,26 +633,6 @@
     "name": "45/1",
     "spacex": false,
     "top_provider": "RKK Energiya"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 28.458,
-    "location": "Cape Canaveral SFS, FL, USA",
-    "lon": -80.528,
-    "name": "Unknown Pad",
-    "spacex": true,
-    "top_provider": "SpaceX"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-12-31T00:00:00Z",
-    "lat": 36.676794,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 121.235103,
-    "name": "Unknown launch location",
-    "spacex": false,
-    "top_provider": "Orienspace Technology"
    }
   ],
   "passengers": [
@@ -1999,34 +1979,6 @@
   },
   "upcoming": [
    {
-    "description": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": 37.833262,
-    "lon": -75.488235,
-    "mission": "Blizzard",
-    "mission_type": "Government/Top Secret",
-    "name": "HASTE | Blizzard",
-    "net": "2026-12-16T20:39:00Z",
-    "net_precision": "MIN",
-    "orbit": "Sub",
-    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-    "pad_location": "Wallops Flight Facility, Virginia, USA",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
-    "url": "https://nextspaceflight.com/launches/details/04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": false,
-      "publisher": "Lets Talk Space-Kyle",
-      "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU"
-     }
-    ]
-   },
-   {
     "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2273,6 +2225,28 @@
     "webcasts": []
    },
    {
+    "description": "Details TBD.",
+    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+    "lat": 40.969117,
+    "lon": 100.343333,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Kuaizhou 11 | Unknown Payload",
+    "net": "2026-12-21T18:35:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Launch Area 95A",
+    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "provider": "ExPace",
+    "rocket": "Kuaizhou 11",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
     "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
@@ -2324,6 +2298,72 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Details TBD.",
+    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
+    "lat": 28.247059,
+    "lon": 102.029008,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Long March 2C | Unknown Payload",
+    "net": "2026-12-24T14:25:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Launch Complex 3 (LC-3/LA-1)",
+    "pad_location": "Xichang Satellite Launch Center, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 2C",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Details TBD.",
+    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
+    "lat": 40.960482,
+    "lon": 100.298059,
+    "mission": "Unknown Payload",
+    "mission_type": "Unknown",
+    "name": "Long March 4B | Unknown Payload",
+    "net": "2026-12-26T10:00:00Z",
+    "net_precision": "HR",
+    "orbit": "N/A",
+    "pad": "Launch Area 94 (SLS-2 / 603)",
+    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 4B",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
+    "lat": 19.59755,
+    "lon": 110.936481,
+    "mission": "SatNet LEO Group TBD?",
+    "mission_type": "Communications",
+    "name": "Long March 12 | SatNet LEO Group TBD?",
+    "net": "2026-12-28T20:00:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Commercial LC-2",
+    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 12",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/2827cda3-4066-4607-a3f5-2baac564cafd",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2458,74 +2498,8 @@
     "url": "https://nextspaceflight.com/launches/details/4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
-    "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "SDA Tranche 1 Transport Layer F",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/c5783e2b-d458-4b99-9936-4043c236190b",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "Classified US Space Force carrying two payloads directly to geostationary orbit.",
-    "id": "4c78e865-8f03-4f47-a081-b507da270d19",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 28.458,
-    "lon": -80.528,
-    "mission": "USSF-31",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-31",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Y",
-    "orbit": "Direct-GEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Cape Canaveral SFS, FL, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/4c78e865-8f03-4f47-a081-b507da270d19",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "First test launch of OrienSpace\u2019s Gravity-2 rocket.",
-    "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-    "image": null,
-    "lat": 36.676794,
-    "lon": 121.235103,
-    "mission": "Demo Flight",
-    "mission_type": "Test Flight",
-    "name": "Gravity-2 | Demo Flight",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Y",
-    "orbit": "N/A",
-    "pad": "Unknown launch location",
-    "pad_location": "Haiyang Oriental Spaceport",
-    "provider": "Orienspace Technology",
-    "rocket": "Gravity-2",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-    "webcast_live": false,
-    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-17T18:51:55.269300+00:00"
+ "fetched_at": "2026-12-17T23:24:25.121235+00:00"
 }
