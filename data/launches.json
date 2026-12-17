@@ -131,51 +131,51 @@
     8,
     11,
     8,
-    5
+    6
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
-   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "USSF-491",
-   "mission_type": "Government/Top Secret",
-   "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T06:19:16Z",
-   "net_precision": "SEC",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "lat": 5.256319,
+   "lon": -52.786838,
+   "mission": "Metop-SG B1",
+   "mission_type": "Earth Science",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-18T00:36:00Z",
+   "net_precision": "MIN",
+   "orbit": "SSO",
+   "pad": "Ariane Launch Area 4",
+   "pad_location": "Guiana Space Centre, French Guiana",
+   "provider": "Arianespace",
+   "rocket": "Ariane 62",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
+   "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
    "webcast_live": false,
    "webcasts": [
     {
      "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
+     "publisher": "Arianespace",
+     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
     },
     {
-     "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ"
+     "official": true,
+     "publisher": "European Space Agency, ESA",
+     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs"
     },
     {
-     "official": false,
-     "publisher": "Spaceflight Now",
-     "url": "https://www.youtube.com/watch?v=ardNhXWfoiM"
+     "official": true,
+     "publisher": "Arianespace",
+     "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
     }
    ]
   },
   "pads": [
    {
-    "count": 61,
+    "count": 62,
     "last_net": "2026-12-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -306,16 +306,6 @@
    },
    {
     "count": 4,
-    "last_net": "2026-11-15T17:40:30Z",
-    "lat": 28.58341025,
-    "location": "Cape Canaveral SFS, FL, USA",
-    "lon": -80.58303644,
-    "name": "Space Launch Complex 41",
-    "spacex": false,
-    "top_provider": "United Launch Alliance"
-   },
-   {
-    "count": 4,
     "last_net": "2026-10-14T11:40:00Z",
     "lat": 40.91491,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -363,6 +353,16 @@
     "name": "31/6",
     "spacex": false,
     "top_provider": "Russian Federal Space Agency (ROSCOSMOS)"
+   },
+   {
+    "count": 3,
+    "last_net": "2026-11-15T17:40:30Z",
+    "lat": 28.58341025,
+    "location": "Cape Canaveral SFS, FL, USA",
+    "lon": -80.58303644,
+    "name": "Space Launch Complex 41",
+    "spacex": false,
+    "top_provider": "United Launch Alliance"
    },
    {
     "count": 3,
@@ -666,6 +666,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
+    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "USSF-491",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | USSF-491",
+    "net": "2026-12-17T06:19:16Z",
+    "net_precision": "SEC",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
+    "webcast_live": true,
+    "webcasts": []
+   },
    {
     "description": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
     "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -1963,38 +1985,16 @@
     "url": "https://nextspaceflight.com/launches/details/a1bb0984-19d4-4b47-9bba-706d225573e2",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "NeonSat-2 to 6 are part of the South Korean government's Earth observation micro-satellite constellation NeonSat (New-space Earth Observation Satellite). The NeonSat constellation is the first satellite system developed by the government using a mass-production approach for precise monitoring of the Korean Peninsula.\r\n\r\n10 ride-sharing small satellites from various Korean institutes and organizati",
-    "id": "e0741415-6c63-4236-9736-24a6c04485bc",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/nuri_liftoff_2_image_thumbnail_20240820080542.jpeg",
-    "lat": 34.431867,
-    "lon": 127.535069,
-    "mission": "NeonSat-2 to 6",
-    "mission_type": "Earth Science",
-    "name": "Nuri | NeonSat-2 to 6",
-    "net": "2026-10-07T03:25:00Z",
-    "net_precision": "SEC",
-    "orbit": "SSO",
-    "pad": "LC-2",
-    "pad_location": "Naro Space Center, South Korea",
-    "provider": "Korea Aerospace Research Institute",
-    "rocket": "KSLV-2 Nuri",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/e0741415-6c63-4236-9736-24a6c04485bc",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 87,
-   "spacex_share": 0.435,
+   "spacex_sampled": 88,
+   "spacex_share": 0.44,
    "window": {
-    "from": "2026-04-28",
-    "to": "2026-12-16"
+    "from": "2026-04-29",
+    "to": "2026-12-17"
    }
   },
   "upcoming": [
@@ -2042,10 +2042,10 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
-    "webcast_live": false,
+    "webcast_live": true,
     "webcasts": [
      {
       "official": true,
@@ -2054,8 +2054,8 @@
      },
      {
       "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=-ViTRYm3coQ"
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=BGvEVoGb7Ck"
      },
      {
       "official": false,
@@ -2527,5 +2527,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-17T04:59:35.349997+00:00"
+ "fetched_at": "2026-12-17T12:34:48.295321+00:00"
 }
