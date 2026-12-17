@@ -206,7 +206,7 @@
    },
    {
     "count": 8,
-    "last_net": "2026-12-20T23:00:00Z",
+    "last_net": "2026-12-21T00:40:00Z",
     "lat": 19.597275,
     "location": "Wenchang Space Launch Site, People's Republic of China",
     "lon": 110.930753,
@@ -685,7 +685,7 @@
     "status": "Success",
     "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
-    "webcast_live": true,
+    "webcast_live": false,
     "webcasts": []
    },
    {
@@ -2045,7 +2045,7 @@
     "status": "Success",
     "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
-    "webcast_live": true,
+    "webcast_live": false,
     "webcasts": [
      {
       "official": true,
@@ -2237,15 +2237,15 @@
     "mission": "SatNet LEO Group TBD?",
     "mission_type": "Communications",
     "name": "Long March 8A | SatNet LEO Group TBD?",
-    "net": "2026-12-20T23:00:00Z",
+    "net": "2026-12-21T00:40:00Z",
     "net_precision": "HR",
     "orbit": "LEO",
     "pad": "Commercial LC-1",
     "pad_location": "Wenchang Space Launch Site, People's Republic of China",
     "provider": "China Aerospace Science and Technology Corporation",
     "rocket": "Long March 8A",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "webcast_live": false,
     "webcasts": []
@@ -2527,5 +2527,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-17T12:34:48.295321+00:00"
+ "fetched_at": "2026-12-17T18:51:55.269300+00:00"
 }
