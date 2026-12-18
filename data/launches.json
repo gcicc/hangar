@@ -168,8 +168,8 @@
     },
     {
      "official": false,
-     "publisher": "NASASpaceflight",
-     "url": "https://www.youtube.com/watch?v=y1ltvm3biZM"
+     "publisher": "Spaceflight Now",
+     "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
     }
    ]
   },
@@ -266,7 +266,7 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-31T00:00:00Z",
+    "last_net": "2026-12-20T00:36:00Z",
     "lat": 5.256319,
     "location": "Guiana Space Centre, French Guiana",
     "lon": -52.786838,
@@ -2043,8 +2043,41 @@
      },
      {
       "official": false,
-      "publisher": "NASASpaceflight",
-      "url": "https://www.youtube.com/watch?v=y1ltvm3biZM"
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
+     }
+    ]
+   },
+   {
+    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "lat": 5.256319,
+    "lon": -52.786838,
+    "mission": "Metop-SG B1",
+    "mission_type": "Earth Science",
+    "name": "Ariane 62 | Metop-SG B1",
+    "net": "2026-12-20T00:36:00Z",
+    "net_precision": "MIN",
+    "orbit": "SSO",
+    "pad": "Ariane Launch Area 4",
+    "pad_location": "Guiana Space Centre, French Guiana",
+    "provider": "Arianespace",
+    "rocket": "Ariane 62",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "Arianespace",
+      "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
+     },
+     {
+      "official": true,
+      "publisher": "Arianespace",
+      "url": "https://www.youtube.com/watch?v=PK3ktub36WM"
      }
     ]
    },
@@ -2155,28 +2188,6 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
-    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
-    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "LOXSAT 1",
-    "mission_type": "Technology",
-    "name": "Electron | LOXSAT 1",
-    "net": "2026-12-22T01:45:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2307,9 +2318,9 @@
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
     "lat": 34.632,
     "lon": -120.611,
-    "mission": "USSF-xxx (\"R-9\")",
+    "mission": "USSF-494",
     "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+    "name": "Falcon 9 Block 5 | USSF-494",
     "net": "2026-12-28T01:48:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
@@ -2317,11 +2328,17 @@
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/0825dab9-0f0f-4855-818e-3e88038d5799",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
+     }
+    ]
    },
    {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
@@ -2346,42 +2363,26 @@
     "webcasts": []
    },
    {
-    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
-    "lat": 5.256319,
-    "lon": -52.786838,
-    "mission": "Metop-SG B1",
-    "mission_type": "Earth Science",
-    "name": "Ariane 62 | Metop-SG B1",
+    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
+    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "LOXSAT 1",
+    "mission_type": "Technology",
+    "name": "Electron | LOXSAT 1",
     "net": "2026-12-31T00:00:00Z",
     "net_precision": "M",
-    "orbit": "SSO",
-    "pad": "Ariane Launch Area 4",
-    "pad_location": "Guiana Space Centre, French Guiana",
-    "provider": "Arianespace",
-    "rocket": "Ariane 62",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
     "status": "TBD",
     "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
+    "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
     "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "Arianespace",
-      "url": "https://www.youtube.com/watch?v=hVEwA7QldlU"
-     },
-     {
-      "official": true,
-      "publisher": "European Space Agency, ESA",
-      "url": "https://www.youtube.com/watch?v=bb47_l6WIGs"
-     },
-     {
-      "official": true,
-      "publisher": "Arianespace",
-      "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw"
-     }
-    ]
+    "webcasts": []
    },
    {
     "description": "BlackSky Gen-3 Earth-imaging satellites",
@@ -2495,5 +2496,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-18T18:40:57.799837+00:00"
+ "fetched_at": "2026-12-18T23:25:14.318114+00:00"
 }
