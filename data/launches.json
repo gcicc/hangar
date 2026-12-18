@@ -1963,44 +1963,6 @@
   },
   "upcoming": [
    {
-    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
-    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-491",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-491",
-    "net": "2026-12-17T06:19:16Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/05ffd064-8ad7-417e-a36c-905f046c602f",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=BGvEVoGb7Ck"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=ardNhXWfoiM"
-     }
-    ]
-   },
-   {
     "description": "Details TBD.",
     "id": "71b49ac5-941f-4804-9943-e9346877914a",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_thumbnail_20251209050224.jpeg",
@@ -2482,8 +2444,30 @@
     "url": "https://nextspaceflight.com/launches/details/a9ee8337-127d-4f17-9e3a-a07999f80099",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
+    "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "SDA Tranche 1 Transport Layer D",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
+    "net": "2026-12-31T00:00:00Z",
+    "net_precision": "Q4",
+    "orbit": "PO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-18T04:25:50.375484+00:00"
+ "fetched_at": "2026-12-18T12:10:19.781922+00:00"
 }
