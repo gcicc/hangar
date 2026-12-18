@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 109,
+  "times_seen": 110,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 61,
+  "times_seen": 62,
   "outlets": [
    "Autonomy",
    "Production"
@@ -57,7 +57,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 184,
+  "times_seen": 185,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 190,
+  "times_seen": 191,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 163,
+  "times_seen": 164,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 107,
+  "times_seen": 108,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -143,7 +143,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 91,
+  "times_seen": 92,
   "outlets": [
    "Optimus"
   ]
@@ -163,7 +163,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 88,
+  "times_seen": 89,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -186,7 +186,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 29,
+  "times_seen": 30,
   "outlets": [
    "Autonomy"
   ]
@@ -207,7 +207,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 21,
+  "times_seen": 22,
   "outlets": [
    "Starship"
   ]
@@ -228,7 +228,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 20,
+  "times_seen": 21,
   "outlets": [
    "Starship"
   ]
@@ -249,7 +249,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 258,
+  "times_seen": 259,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -270,7 +270,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 24,
+  "times_seen": 25,
   "outlets": [
    "Production"
   ]
@@ -290,7 +290,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 8,
+  "times_seen": 9,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -334,7 +334,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 25,
+  "times_seen": 26,
   "outlets": [
    "Starlink"
   ]
@@ -354,9 +354,29 @@
   ],
   "primary": false,
   "last_seen": "2026-12-18",
-  "times_seen": 6,
+  "times_seen": 7,
   "outlets": [
    "Musk"
+  ]
+ },
+ {
+  "statement": "Ukraine plans to use Starlink alternative provided by Europe next year - Gwara Media",
+  "entity": "Starlink",
+  "horizon_phrase": "next year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekNoQVBUeGdteWZGTHNxSGludkw3OW11S1JLbUZSZ2xqWnZ1OXROQjdkckIyU1NxeHJCa0ZmN0VzZ3BVSGFpOWh5Si1jNjZPZk5oMm5qUmxEczRhTjRoalFRSlh6NV9oVXZxa0FicDNOUEsxYkFINlg2S0FqamtvT3AtWEhqWUd5Y1ZSOWR2V1hmdkt3Tl85b1hWS3pHdw?oc=5",
+  "first_seen": "2026-12-18",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-18",
+  "times_seen": 1,
+  "outlets": [
+   "Starlink"
   ]
  },
  {
@@ -2428,25 +2448,6 @@
   "times_seen": 8,
   "outlets": [
    "SPCX"
-  ]
- },
- {
-  "statement": "Tesla Aiming to Deliver First Customer Cybercabs by End of 2026 - driveteslacanada.ca",
-  "entity": "Tesla",
-  "horizon_phrase": "by End of 2026",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vU09UeEFZQ3dDM1NlMF9WVEk3UWtWY2xsZ1E4Q3h0S0V4TjF3UlczSzVldDB2UWRzRHBqR3N2eXQ5Sy1TZUs1UTNGQllGTzNZOEh3dlJSXzJTY2ZCMjRyLVl1NU5TU3lFMThhZ1I2NmdBTWZCRnNUbA?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-10-25",
-  "times_seen": 12,
-  "outlets": [
-   "Autonomy",
-   "Production"
   ]
  }
 ]
