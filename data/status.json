@@ -1,45 +1,46 @@
 {
  "constellation": {
-  "last_attempt": "2026-12-19T11:38:02.211113+00:00",
+  "last_attempt": "2026-12-19T16:40:14.791031+00:00",
   "last_error": null,
   "last_error_at": "2026-12-11T01:15:21.805861+00:00",
   "last_success": "2026-12-19T11:38:02.211118+00:00"
  },
  "financials": {
-  "last_attempt": "2026-12-19T11:38:03.264232+00:00",
+  "last_attempt": "2026-12-19T16:42:15.533541+00:00",
   "last_error": null,
-  "last_success": "2026-12-19T11:38:03.264237+00:00"
+  "last_success": "2026-12-19T16:42:15.533547+00:00"
  },
  "fleet": {
-  "last_attempt": "2026-12-19T11:38:02.287044+00:00",
+  "last_attempt": "2026-12-19T16:42:14.989153+00:00",
   "last_error": null,
   "last_error_at": "2026-11-17T00:03:22.754308+00:00",
   "last_success": "2026-12-16T22:05:49.470634+00:00"
  },
  "launches": {
-  "last_attempt": "2026-12-19T11:38:01.100788+00:00",
+  "last_attempt": "2026-12-19T16:40:14.790617+00:00",
   "last_error": null,
   "last_error_at": "2026-12-16T02:00:33.644256+00:00",
-  "last_success": "2026-12-19T11:38:01.100794+00:00"
+  "last_success": "2026-12-19T16:40:14.790625+00:00"
  },
  "news": {
-  "last_attempt": "2026-12-19T11:37:50.632576+00:00",
+  "last_attempt": "2026-12-19T16:39:56.974094+00:00",
   "last_error": null,
-  "last_success": "2026-12-19T11:37:50.632580+00:00"
+  "last_success": "2026-12-19T16:39:56.974117+00:00"
  },
  "orbits": {
-  "last_attempt": "2026-12-19T11:38:02.261526+00:00",
+  "last_attempt": "2026-12-19T16:42:14.963871+00:00",
   "last_error": null,
   "last_error_at": "2026-11-17T00:03:22.503414+00:00",
   "last_success": "2026-12-16T22:05:44.981264+00:00"
  },
  "reentries": {
-  "last_attempt": "2026-12-19T11:38:02.211563+00:00",
-  "last_error": null,
+  "last_attempt": "2026-12-19T16:42:14.922215+00:00",
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='celestrak.org', port=443): Max retries exceeded with url: /pub/satcat.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='celestrak.org', port=443) at 0x7f7c61ce8290>, 'Connection to celestrak.org timed out. (connect timeout=120)'))",
+  "last_error_at": "2026-12-19T16:42:14.922231+00:00",
   "last_success": "2026-12-18T12:10:23.227003+00:00"
  },
  "sites": {
-  "last_attempt": "2026-12-19T11:38:03.265287+00:00",
+  "last_attempt": "2026-12-19T16:42:15.534420+00:00",
   "last_error": null,
   "last_success": "2026-12-16T02:00:56.520041+00:00"
  }
