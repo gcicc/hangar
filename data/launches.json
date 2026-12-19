@@ -131,51 +131,51 @@
     8,
     11,
     8,
-    6
+    7
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "lat": 28.56194122,
-   "lon": -80.57735736,
-   "mission": "Amazon Leo (LF-04)",
-   "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:53:00Z",
+   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+   "lat": 5.256319,
+   "lon": -52.786838,
+   "mission": "Metop-SG B1",
+   "mission_type": "Earth Science",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-20T00:36:00Z",
    "net_precision": "MIN",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 40",
-   "pad_location": "Cape Canaveral SFS, FL, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "orbit": "SSO",
+   "pad": "Ariane Launch Area 4",
+   "pad_location": "Guiana Space Centre, French Guiana",
+   "provider": "Arianespace",
+   "rocket": "Ariane 62",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "url": "https://nextspaceflight.com/launches/details/22e117bf-041c-49d5-9d09-7b180036e143",
    "webcast_live": false,
    "webcasts": [
     {
      "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj"
+     "publisher": "Arianespace",
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
     },
     {
-     "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=XjiPXy16CPo"
+     "official": true,
+     "publisher": "European Space Agency, ESA",
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis"
     },
     {
-     "official": false,
-     "publisher": "Spaceflight Now",
-     "url": "https://www.youtube.com/watch?v=DS0Njsyy3ts"
+     "official": true,
+     "publisher": "Arianespace",
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM"
     }
    ]
   },
   "pads": [
    {
-    "count": 58,
+    "count": 57,
     "last_net": "2027-01-03T08:50:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -185,8 +185,8 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 28,
-    "last_net": "2026-12-19T08:53:00Z",
+    "count": 29,
+    "last_net": "2026-12-19T11:18:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
     "lon": -80.57735736,
@@ -246,7 +246,7 @@
    },
    {
     "count": 6,
-    "last_net": "2026-12-26T10:00:00Z",
+    "last_net": "2026-12-26T11:40:00Z",
     "lat": 40.960482,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
     "lon": 100.298059,
@@ -656,6 +656,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
+    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 28.56194122,
+    "lon": -80.57735736,
+    "mission": "Amazon Leo (LF-04)",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "net": "2026-12-19T11:18:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 40",
+    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
+    "url": "https://nextspaceflight.com/launches/details/9b9db235-8ffb-4569-b09b-0e852ad231a0",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "The Yaogan 50-05 is a Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
     "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -1953,28 +1975,6 @@
     "url": "https://nextspaceflight.com/launches/details/97c6f5e1-299e-4652-b72d-9618ac047076",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Tranche 1 Transport Layer A is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellatio",
-    "id": "da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "SDA Tranche 1 Transport Layer A",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer A",
-    "net": "2026-10-10T07:39:44Z",
-    "net_precision": "SEC",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/da43dc2c-00af-4cc1-8ef1-90a60b2eb9e5",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
@@ -1984,7 +1984,7 @@
    "spacex_share": 0.435,
    "window": {
     "from": "2026-04-30",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
    }
   },
   "upcoming": [
@@ -2019,15 +2019,15 @@
     "mission": "Amazon Leo (LF-04)",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-    "net": "2026-12-19T08:53:00Z",
+    "net": "2026-12-19T11:18:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Space Launch Complex 40",
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
     "url": "https://nextspaceflight.com/launches/details/9b9db235-8ffb-4569-b09b-0e852ad231a0",
     "webcast_live": false,
     "webcasts": [
@@ -2073,6 +2073,11 @@
       "official": true,
       "publisher": "Arianespace",
       "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ"
+     },
+     {
+      "official": true,
+      "publisher": "European Space Agency, ESA",
+      "url": "https://www.youtube.com/watch?v=KctsOOi_jis"
      },
      {
       "official": true,
@@ -2277,15 +2282,15 @@
     "mission": "Unknown Payload",
     "mission_type": "Unknown",
     "name": "Long March 4B | Unknown Payload",
-    "net": "2026-12-26T10:00:00Z",
+    "net": "2026-12-26T11:40:00Z",
     "net_precision": "HR",
     "orbit": "N/A",
     "pad": "Launch Area 94 (SLS-2 / 603)",
     "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
     "provider": "China Aerospace Science and Technology Corporation",
     "rocket": "Long March 4B",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/517a5db1-26e7-499c-9b1b-67a81d88e7bd",
     "webcast_live": false,
     "webcasts": []
@@ -2496,5 +2501,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-19T04:19:37.706810+00:00"
+ "fetched_at": "2026-12-19T11:38:01.098492+00:00"
 }
