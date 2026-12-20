@@ -136,35 +136,40 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "Starlink Group 15-21",
+   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+   "lat": 25.99677,
+   "lon": -97.15799,
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
    "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-20T20:59:29Z",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-20T21:01:29Z",
    "net_precision": "SEC",
    "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
+   "pad": "Orbital Launch Pad 2",
+   "pad_location": "SpaceX Starbase, TX, USA",
    "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "rocket": "Starship V3",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "webcast_live": false,
+   "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "webcast_live": true,
    "webcasts": [
     {
      "official": true,
      "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
     },
     {
      "official": false,
      "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
+     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
+    },
+    {
+     "official": false,
+     "publisher": "Spaceflight Now",
+     "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
     }
    ]
   },
@@ -271,7 +276,7 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-20T21:00:00Z",
+    "last_net": "2026-12-20T21:01:29Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
     "lon": -97.15799,
@@ -1984,39 +1989,6 @@
   },
   "upcoming": [
    {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-20T20:59:29Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
-     },
-     {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
-     }
-    ]
-   },
-   {
     "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
     "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
@@ -2025,8 +1997,8 @@
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "mission_type": "Communications",
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-20T21:00:00Z",
-    "net_precision": "MIN",
+    "net": "2026-12-20T21:01:29Z",
+    "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Orbital Launch Pad 2",
     "pad_location": "SpaceX Starbase, TX, USA",
@@ -2035,8 +2007,13 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "webcast_live": false,
+    "webcast_live": true,
     "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+     },
      {
       "official": false,
       "publisher": "SPACE AFFAIRS",
@@ -2046,11 +2023,6 @@
       "official": false,
       "publisher": "Spaceflight Now",
       "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
-     },
-     {
-      "official": false,
-      "publisher": "NASASpaceflight",
-      "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8"
      }
     ]
    },
@@ -2182,13 +2154,13 @@
    },
    {
     "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
     "lat": 34.632,
     "lon": -120.611,
-    "mission": "Starlink Group 15-19",
+    "mission": "Starlink Group 15-21",
     "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
     "net": "2026-12-23T20:02:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
@@ -2198,18 +2170,18 @@
     "rocket": "Falcon 9 Block 5",
     "status": "Go",
     "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "webcast_live": false,
     "webcasts": [
      {
       "official": true,
       "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
+      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
      },
      {
       "official": false,
       "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
+      "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
      }
     ]
    },
@@ -2333,6 +2305,39 @@
     "url": "https://nextspaceflight.com/launches/details/2827cda3-4066-4607-a3f5-2baac564cafd",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-19",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "net": "2026-12-30T18:21:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
+     }
+    ]
    },
    {
     "description": "BlackSky Gen-3 Earth-imaging satellites",
@@ -2490,5 +2495,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T14:09:00.469963+00:00"
+ "fetched_at": "2026-12-20T19:51:04.467137+00:00"
 }
