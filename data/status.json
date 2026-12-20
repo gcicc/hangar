@@ -1,46 +1,46 @@
 {
  "constellation": {
-  "last_attempt": "2026-12-20T07:44:26.088719+00:00",
-  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='celestrak.org', port=443): Max retries exceeded with url: /NORAD/elements/gp.php?GROUP=starlink&FORMAT=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='celestrak.org', port=443) at 0x7fcd529e0b50>, 'Connection to celestrak.org timed out. (connect timeout=60)'))",
+  "last_attempt": "2026-12-20T14:09:32.254410+00:00",
+  "last_error": null,
   "last_error_at": "2026-12-20T07:44:26.088733+00:00",
-  "last_success": "2026-12-19T20:58:27.656719+00:00"
+  "last_success": "2026-12-20T14:09:32.254415+00:00"
  },
  "financials": {
-  "last_attempt": "2026-12-20T07:44:26.636037+00:00",
+  "last_attempt": "2026-12-20T14:09:33.019031+00:00",
   "last_error": null,
-  "last_success": "2026-12-20T07:44:26.636045+00:00"
+  "last_success": "2026-12-20T14:09:33.019035+00:00"
  },
  "fleet": {
-  "last_attempt": "2026-12-20T07:44:26.153475+00:00",
+  "last_attempt": "2026-12-20T14:09:32.323134+00:00",
   "last_error": null,
   "last_error_at": "2026-11-17T00:03:22.754308+00:00",
   "last_success": "2026-12-16T22:05:49.470634+00:00"
  },
  "launches": {
-  "last_attempt": "2026-12-20T07:43:26.015671+00:00",
+  "last_attempt": "2026-12-20T14:09:00.472228+00:00",
   "last_error": null,
   "last_error_at": "2026-12-16T02:00:33.644256+00:00",
-  "last_success": "2026-12-20T07:43:26.015681+00:00"
+  "last_success": "2026-12-20T14:09:00.472236+00:00"
  },
  "news": {
-  "last_attempt": "2026-12-20T07:43:17.127287+00:00",
+  "last_attempt": "2026-12-20T14:08:50.763796+00:00",
   "last_error": null,
-  "last_success": "2026-12-20T07:43:17.127293+00:00"
+  "last_success": "2026-12-20T14:08:50.763801+00:00"
  },
  "orbits": {
-  "last_attempt": "2026-12-20T07:44:26.128465+00:00",
+  "last_attempt": "2026-12-20T14:09:32.297461+00:00",
   "last_error": null,
   "last_error_at": "2026-11-17T00:03:22.503414+00:00",
   "last_success": "2026-12-16T22:05:44.981264+00:00"
  },
  "reentries": {
-  "last_attempt": "2026-12-20T07:44:26.089097+00:00",
+  "last_attempt": "2026-12-20T14:09:32.254879+00:00",
   "last_error": null,
   "last_error_at": "2026-12-19T16:42:14.922231+00:00",
   "last_success": "2026-12-19T20:58:28.807686+00:00"
  },
  "sites": {
-  "last_attempt": "2026-12-20T07:44:26.636850+00:00",
+  "last_attempt": "2026-12-20T14:09:33.020052+00:00",
   "last_error": null,
   "last_success": "2026-12-16T02:00:56.520041+00:00"
  }
