@@ -136,40 +136,30 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-   "lat": 25.99677,
-   "lon": -97.15799,
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+   "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
+   "lat": 19.597275,
+   "lon": 110.930753,
+   "mission": "SatNet LEO Group TBD?",
    "mission_type": "Communications",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-20T21:01:29Z",
-   "net_precision": "SEC",
+   "name": "Long March 8A | SatNet LEO Group TBD?",
+   "net": "2026-12-21T00:40:00Z",
+   "net_precision": "HR",
    "orbit": "LEO",
-   "pad": "Orbital Launch Pad 2",
-   "pad_location": "SpaceX Starbase, TX, USA",
-   "provider": "SpaceX",
-   "rocket": "Starship V3",
+   "pad": "Commercial LC-1",
+   "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "rocket": "Long March 8A",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "webcast_live": true,
+   "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+   "webcast_live": false,
    "webcasts": [
     {
-     "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
-    },
-    {
      "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
-    },
-    {
-     "official": false,
-     "publisher": "Spaceflight Now",
-     "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
+     "publisher": "ThatSpaceDogeGuy",
+     "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
     }
    ]
   },
@@ -276,7 +266,7 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-20T21:01:29Z",
+    "last_net": "2026-12-21T21:00:00Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
     "lon": -97.15799,
@@ -1989,44 +1979,6 @@
   },
   "upcoming": [
    {
-    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-    "lat": 25.99677,
-    "lon": -97.15799,
-    "mission": "Starlink Group 31-3 (Starship Flight 16)",
-    "mission_type": "Communications",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-20T21:01:29Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Orbital Launch Pad 2",
-    "pad_location": "SpaceX Starbase, TX, USA",
-    "provider": "SpaceX",
-    "rocket": "Starship V3",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "webcast_live": true,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
-     },
-     {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
-     }
-    ]
-   },
-   {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
     "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
@@ -2046,7 +1998,13 @@
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": false,
+      "publisher": "ThatSpaceDogeGuy",
+      "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
+     }
+    ]
    },
    {
     "description": "Details TBD.",
@@ -2069,6 +2027,44 @@
     "url": "https://nextspaceflight.com/launches/details/ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
+    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+    "lat": 25.99677,
+    "lon": -97.15799,
+    "mission": "Starlink Group 31-3 (Starship Flight 16)",
+    "mission_type": "Communications",
+    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+    "net": "2026-12-21T21:00:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Orbital Launch Pad 2",
+    "pad_location": "SpaceX Starbase, TX, USA",
+    "provider": "SpaceX",
+    "rocket": "Starship V3",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "X",
+      "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+     },
+     {
+      "official": false,
+      "publisher": "SPACE AFFAIRS",
+      "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
+     },
+     {
+      "official": false,
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
+     }
+    ]
    },
    {
     "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
@@ -2495,5 +2491,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T19:51:04.467137+00:00"
+ "fetched_at": "2026-12-20T23:09:45.319261+00:00"
 }
