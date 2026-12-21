@@ -250,7 +250,7 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-21T21:00:00Z",
+    "last_net": "2026-12-21T21:01:35Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
     "lon": -97.15799,
@@ -2031,8 +2031,8 @@
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "mission_type": "Communications",
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:00:00Z",
-    "net_precision": "MIN",
+    "net": "2026-12-21T21:01:35Z",
+    "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Orbital Launch Pad 2",
     "pad_location": "SpaceX Starbase, TX, USA",
@@ -2046,17 +2046,17 @@
      {
       "official": true,
       "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2MELkbklKBlopK"
+      "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
      },
      {
       "official": false,
       "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI"
+      "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
      },
      {
       "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=kzja17_1Lmc"
+      "publisher": "NASASpaceflight",
+      "url": "https://www.youtube.com/watch?v=Mx-Z-yyhORk"
      }
     ]
    },
@@ -2485,5 +2485,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-21T04:33:21.283766+00:00"
+ "fetched_at": "2026-12-21T14:31:20.564860+00:00"
 }

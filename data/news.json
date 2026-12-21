@@ -1,6 +1,6 @@
 {
  "data": {
-  "corpus_size": 1703,
+  "corpus_size": 1718,
   "labels": {
    "market": "Markets & Filings",
    "spacex": "SpaceX",
@@ -16,9 +16,29 @@
   "sections": {
    "market": [
     {
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeS1yVGNsaU41M29yc3Y4MzRWaUQ3emtRVlNsV0E0cmZGUjVrZnNVSDVOU3ZNNlJGV3VWM3pzcGsxTWVYNHZJUTdheS1OX0pvalozNDF1MG5Gcm5kUHVSSnZyR2swaXhzMjlVYm5nSlBZQmhMTGZ0MzNtb3ZkN0toYld4TkU1SWQxeUJpQVR1WQ?oc=5",
+     "published": "2026-12-21T12:09:07+00:00",
+     "score": 7.474,
+     "source": "SPCX",
+     "title": "The Houston lawyer at the center of SpaceX\u2019s record-breaking IPO - Houston Chronicle",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjllaG9kUVFzOXNLRG5GbTVuUkRCekVuR0IxaHB4M0xrSFdjQ2VzcWIzNWoxc3l3S00yLTdHQ0pESmU1TnA1THNkQVN6eTQ2MW4yeDJqd1ktMk9jd2xvcTRpVElDaEVZSVlLUGJQNlFySU1xOENGZ1RHYUN0Ri0xZHlsdlJrd3lLN1VOVHkzUE45bE1PQW5jWXFQVXZmUnplb0tSSlR3blRSNE9INWkzZnlCQXk?oc=5",
+     "published": "2026-12-21T13:02:42+00:00",
+     "score": 4.796,
+     "source": "SPCX",
+     "title": "\"Elon's Workshop\": Singulus Shares Soared 3,300% on the Back of a Contract with SpaceX - Oninvest",
+     "topics": [
+      "money"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjZHMW96S2c1TDFHeUg0ZnJEQ0o0Zlg2M2ctQS1NNEdNY1ZQWXBVMWtyR3JWTW9HZG9aT3hzb09Gelk2b2lybmpRZ0RXbjRUeV8tdVF2cFVuQ0xoXzF2dEdOWnVReDh5am1BZENac2Z3TmV1MHFlOVVlRDY2bk9SVzdlWTM0c2FVcnV0NW1xck1iX0NnZHl4WmlHWkZ4NnZRd2g1RjBFWG9lZWwwNW9pZndVenUwT3FmcVE?oc=5",
      "published": "2026-12-20T14:52:00+00:00",
-     "score": 3.719,
+     "score": 2.058,
      "source": "TSLA",
      "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits? - 24/7 Wall St.",
      "topics": [
@@ -28,7 +48,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmN5R19naEQ3MHZlaEdpQWNqNFo2clVZU0s5SDdxVGhZeUJrcEhFdnR0a1lvU095d25lQXdrSnpFenlEZTdqODdIdDVZRVRHb0FxYWVNTUU0Rks5UGJrRWZNN0V0eXo3UHgwc3JOcThzNnBRLXFMY0JjQ2ZhTVVyN3lfZW9zekVlcTZRWEROcHI3eGhMRDJSdXBHM25NS05mQVhSRFZyZlpOUFVXZHJRcnh0VE1PSWtteGJwNA?oc=5",
      "published": "2026-12-20T14:18:02+00:00",
-     "score": 3.02,
+     "score": 1.637,
      "source": "SPCX",
      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test. - The Motley Fool",
      "topics": [
@@ -36,141 +56,229 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wZ2hyVDhRaDJMbkdQQVlUSVc2Vy1qVmRnN3Y1ckdIZXNsQkJ6ZXlicW52V2NpYS1UMTA3UVdid25aSWVORjVmUGxVN29xbkZKcDRCakNoU1pUM3ZlYXZxNDN0eEV1RkdiTHAta0RVTDVxeGVHTXpRbjFyVnp6amc?oc=5",
-     "published": "2026-12-21T03:00:00+00:00",
-     "score": 0.957,
-     "source": "TSLA",
-     "title": "Tesla Stock (TSLA) Rises 4.6% as DMV Reviews Driverless Bid (Dec 18) - Gotrade",
-     "topics": [
-      "autonomy",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMzAwUm83S1hFNS0yTS1xZlBzTnQwNThpclZZcF81UE51UEJaT3pzbFpwcmEzdUZhbkRjUXllMkppUGctdnpIeVB4R0NyV0M2UHY1c3luZXRPcmdteUpuVl84c2VseHRybXZPRHZhaUlZWEVYdzBjbmpCR1EyS1JGZA?oc=5",
-     "published": "2026-12-21T03:00:00+00:00",
-     "score": 0.957,
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaUo5YlhFd0M0OTN6ZkY0OURyak9jdWRaZFljVDNwVTlWOVFNR0EtbDBGWHB3UVBZUlJzWDM0MFFQdkVfRk9JUENFTU5aWktrcjdFMWt5OXQ2MG8zdlE5RHlIN0xmeHZvaDg0Tk5PM3ZWMDRzMlo2UnFyd2VuaFNFMVktRlNLNVg5QnZYY0ZEV1dqTV9NVEZhOXBqbzg?oc=5",
+     "published": "2026-12-21T14:22:03+00:00",
+     "score": 0.996,
      "source": "SPCX",
-     "title": "SpaceX Stock (SPCX) Rises 1.0% to $154.00 (Dec 18) - Gotrade",
+     "title": "Wall Street Sees 72% Upside for SpaceX Stock Ahead of 2027 - GuruFocus",
      "topics": [
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFVxOE1YU0MzdG1VeUtxVktxd0l3UWxSeFc4MTktSGFWQUpWNk1CVlVkVFVmWWNFMi1pLTQxMUlNazdPME9rdDAxWW1mcFlqOWRCbm8zMW9pN1R4R0pVRzBLR1lsOG54c2hHWWg1ZWpiVUZUVzUySVlkZmJUaWdsSHphWjdtRVpNSkFaWUg1UHc5a0pleTZjSzJPNjdKZ3JjdHJYSW9rdDhoRmRyMUNxZEVTWjZuMEprZXlfeDVrTmMxQmNuYXlGdDRobGhlUQ?oc=5",
-     "published": "2026-12-21T02:23:00+00:00",
-     "score": 0.94,
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUjlQTE1jMGhqYXN6ODdGRGcyX2h6SUtWYkhrUk9GSHZTaVE3aU5QN2NseWhqS2ozR1BCcjluRnJJc2tyU0k4UWhGYlQ3YVZjWXRfamswMk1HYmVDRG16MkR2YmVCRURrWTZGcVdhLThaQU5oNmQyODF5YlBDUEVZZXhRRnVsbk91M0ZWWG96Uk1yaEhfUFpOMFdKcmkyeWh2NThFLV9vTF91aU1MWE9jODR2RGZrYndqM256bDN2NGozS2x2MS1zR3pmTEdqdkVJbWlBTFZBeHA0UQ?oc=5",
+     "published": "2026-12-21T13:55:01+00:00",
+     "score": 0.983,
+     "source": "SPCX",
+     "title": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It - The Motley Fool",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWFzZlI3VmhBUXE3b3pDOFJEaGtfbDdMSzdwOV9RS2o5eV9PZC1Ha0lYTzI5YmR0clh5RzU2TlM1a0wtZ1d1Z0IxcU9KMEg5bVozVlQ1RFdGeW02X0tSVmdjWXJINEdHczdHS0lrYUtwOGVtVG9HTEJvckVFRFB6UkM0NkJrcW1qTmlUN1NSbFZBN3QtSzhkWE1VY09wMjlCbVowT2d6bw?oc=5",
+     "published": "2026-12-21T13:38:57+00:00",
+     "score": 0.976,
+     "source": "SPCX",
+     "title": "Opinion | Don\u2019t like Elon Musk? Take his SpaceX shares anyway. - The Washington Post",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDN0aTloVFc2Um5mbm92ZTFQcGkzQTNEdkw4ajRVN2FTcGFzTWxoZHFWemFUaXBwaGJYaEtGWVpScWlZc0tWN25xNVhhQmpTRUdnNnFWbTFQa3ExODVBVkdDSkpZWFFBdnJrM1dFNEVGMDlKbzB2WnBZMjZGZG9fVU42SzZzZjlC?oc=5",
+     "published": "2026-12-21T13:25:40+00:00",
+     "score": 0.97,
+     "source": "SPCX",
+     "title": "SpaceX vs Anthropic stock: which do I prefer in 2027? - Yahoo Finance UK",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oWUF6X0o0QlNLR01fLUpWUmVrT2ZnNHpIVUVQUXN4V0F6c2w5Y25XQjgyczFESDlZS0dRNGo4M1VEWm1oQm9tZmZWbDJOeWxrVlFZdjVNNkNROFFCNjNYV3hTdUpqNmlkdEdVY09nRzFnclY1cERlUXBKOTU?oc=5",
+     "published": "2026-12-21T13:10:50+00:00",
+     "score": 0.963,
      "source": "TSLA",
-     "title": "Tom Lee\u2019s Tesla Bet Has Delivered 17-Fold Returns Since 2019 \u2013 And He Sees Another Reason To Own TSLA - Stocktwits",
-     "topics": []
+     "title": "Forget SpaceX\u2014Tesla Stock Is Back Above $400 - Barron's",
+     "topics": [
+      "money"
+     ]
     },
     {
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
-     "published": "2026-12-21T01:51:00+00:00",
-     "score": 0.925,
+     "published": "2026-12-21T13:08:00+00:00",
+     "score": 0.962,
      "source": "TSLA",
-     "title": "Dow Jones Futures Fall After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
+     "title": "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
      "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02eUNmb0hVRHR6UVdjVlBqdGtwOE9Ycm1DQVJfM1FGaGU4Y1A5TWcxRENwMHdWN3dwaUYxTDg1cjlidXd1ZFlkSU4xaEgwQThNSTRQYmpQUHRERW9iaFNvNldzTW0tS0MydU9tbjR3?oc=5",
-     "published": "2026-12-18T17:49:16+00:00",
-     "score": 0.9,
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0pMT3hOUWcxamlGWXhnUTZ5RHBYSTM4ZTBJNl9EZVNLekdrZEQxWHRVblRxZWxFZ0ZQVEFPNHVJU3Jydnh2eEEyYnMtSE81VmJkYzJfMTJnRTJMeGlLZWlHV1hwT3FsMFhJRS1lWmtNQ1lxVTdXV2xkYkFYZkl2Z1Q2Y083d3VPVGU1X3N2M0pHLTdySVJIcUFtNlVMbHFJ?oc=5",
+     "published": "2026-12-21T13:01:02+00:00",
+     "score": 0.958,
      "source": "SPCX",
-     "title": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside - BeInCrypto",
-     "topics": [
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5VlZiNnMyekl4NjVPU1BaOHhOWC1uT2M5aGdRV0hJRHZhUm5BcWlnSkdsQ3ptdENsRU96MFFyUjA2R1Z3MVY1MUFEUQ?oc=5",
-     "published": "2026-12-20T23:35:27+00:00",
-     "score": 0.862,
-     "source": "SPCX",
-     "title": "Musk says will give two SpaceX shares to 'every child in America' - AFP.com",
-     "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzFiYktqVDh4RkxNNDRNSUdNR2I0X21uYWFFTmJYSFRsRUJXZ0gtNGhXWTkyOHBzYzBSWlRhWkFTR1lZbHFlcC0xeldoMGtnMmtLWnBrSU0yUWNsTDZfaG5TdjlYeVZnNGR3YWNhVXBhUElEcWZfYW56bXF3V0ZjWGoyMEVZQXNQVDJnR3RlU29fd2dGOFhCcVJnYzFKb2ZoTDZHejFxeFRsa2t1V3lTVjFISExXMEl4OTY1bnBBV2xVcHJ6TXZuRmdjZ3c1bDEzaHBvWi13?oc=5",
-     "published": "2026-12-20T21:20:05+00:00",
-     "score": 0.799,
-     "source": "Musk",
-     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger - Benzinga",
+     "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
      "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV21xT2lkYzlkdy0wbW9Zb1BBUUtmOE94ME5YWVA1T29jeVA2bnVqYTZINDBWRnhNNGZDenBjNHZHR0pHNnExVEpLWGdGUXcxbklvQV9IaWRmRlp4ZWJQMXVCVTRjZ2hNZ1lwejlRTWgzY0lvRGxhWTNoQjFQVV9fV2RfaDc2RFRIZmdIQnVnTU5BYllDeGozeUpWbVEzUTVfM2xuY2ZYaVc0SmZfZXlMS2NxTGo4OXAtdlVjRENHc3ppNkRvWlhJZWF2c2lEUmNib1cwTUcyOE85Rk9qcFA5ZTJoYlB4ZkpfRE5uWmRHLWYtQkU?oc=5",
-     "published": "2026-12-20T21:00:02+00:00",
-     "score": 0.79,
-     "source": "SPCX",
-     "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls. - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHdOQ0RJMjE4bDZncnNxN2xrQjVqQkJ4ZDY2SjIxMEIxSHF1UWZFN24zUkVDa2ZRTDZnT2tyeTYyRVo2RWpEb0Y2b1J4YllmM1VZb214U0hWU2xqWm4yLUVib3RMRkNYT1RWY1Z4V2lLT0twUzRkVDUwUGVyblNXNg?oc=5",
+     "published": "2026-12-21T12:48:25+00:00",
+     "score": 0.952,
+     "source": "TSLA",
+     "title": "Tesla and Nvidia: shares jump up to 12.6% in Big Tech rally - Opening Bell Daily",
      "topics": [
       "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSG1GXzhnRHplamtyaGM5WHhZdFVKY0tCNXBQRVpTWXJXY0FPUGRnUXUzc0pDUXhPR0dha2JsekRhM2d3bUo2VUhJX1NBZnZHcURsd2pBa3FScmkwczI5ZTh2aHpBZWR1VTBjTEE5TEhhTjNJbWt1T25vcktEemM1U2UxaDFJMHRiaTd5Sk1oYVJLczNBblNV?oc=5",
-     "published": "2026-12-16T09:53:53+00:00",
-     "score": 0.75,
-     "source": "TSLA",
-     "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software - Morningstar",
-     "topics": [
-      "autonomy",
-      "regulatory",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
-     "published": "2026-12-15T11:20:30+00:00",
-     "score": 0.75,
-     "source": "TSLA",
-     "title": "Tesla gets EU approval for assisted driving system - CNBC",
-     "topics": [
-      "regulatory"
      ]
     }
    ],
    "spacex": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmJLR3ZSSDU5UmdzRnppa3prbUMtZ1pfRFhpZEo3enByeDlfTnB1Sm8wMXdVR0lqUVlkTGZMQ1EyYnBuUi1NRmR3Wk5UMzVDdU5HaUgyZk1Pd0dERWZYaEp6MEtUMjR2NkJ2ZDQ3ODdPWEp5akdHemhDblpmS0JDdkxSTmxXVEloSUVkdTVhRnlJS2M5RTVrMldBUzRwU3dsRlEzRWNoS3BXRHE0NmFUSTZBYnJaZWNFQWpB0gHIAUFVX3lxTE5JejhhTzFCSjRnbDBpYzBBMG5ESFB5WWJZTFltY2N3SFhkZGxpUHVRLXUwMENRQWZrbW51eC1CSDh6TEJNLTlrTDFUcGsxSnJwbmpJNDExb21KWmcxUGxxdU4wQzdsMTBNSlZlTDYxT0xCMVFISUdEMl9ya3Y3VVJ5VktKRjVfbVFqRndZYmpHSUItbk1LOVN0QkpZOTJVeXFYNWY5eEljS0pMMWlxS0FqS21DSTRNYXR5S3BiWUgyZFYtajNualls?oc=5",
-     "published": "2026-12-21T01:27:27+00:00",
-     "score": 8.227,
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTFSemFrNHRZeWtpRXcxd0h5WV96akVoRmNWc0dDR2Q2MUF0U2Q3ZlhDbTRqOUFtczBZT1FLalRUcjJVcS1yZThIQlVLVTM3M2xSVjdFUFpXRWxob0R3LXlJd0RrUWVVZ29odW5paHdQMmx2aWwxRlRfeTZwY0gtR3Z3cXBaUVp5eEY5WnhGLXVMX3BJcHlDcWs3cURCT1UtbXZZRkVHcUptN2NM?oc=5",
+     "published": "2026-12-21T13:55:44+00:00",
+     "score": 8.854,
      "source": "Starship",
-     "title": "SpaceX Scrubs Starship Flight 16 Launch After Fuel Leak, Targets Monday Retry - Outlook India",
+     "title": "After scrub, SpaceX retargets Starship launch for Monday from Texas before Florida debut - Orlando Sentinel",
      "topics": [
       "starship",
       "launch"
      ]
     },
     {
-     "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-     "published": "2026-12-20T14:24:25+00:00",
-     "score": 7.893,
-     "source": "Spaceflight Now",
-     "title": "Propellant-system leak causes scrub of Starship Flight 16",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeEdfRkhtb1l6eEhtN2ltNFU3YlhBUWlPVzhLOTVqanFxOUFRT0pzemNrR2FBRlNkXzg5Z1gzRElIYnNVNlRKM2JQb25TU0ZNNzd0ZTFYZEJLZjRuS1JJd1J1RDdoUjM0anh3ZmtUckthOXlqRDQ2NTlpaW1WUFNSX0xSSHA2NDA?oc=5",
+     "published": "2026-12-21T11:25:49+00:00",
+     "score": 8.229,
+     "source": "Starlink",
+     "title": "Diia launches via Starlink Direct to Cell for Kyivstar subscribers - UkrMedia News",
+     "topics": [
+      "starlink",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalBiQTNqQnl2UzJUU1FSME5oQVozR2pKcG1QZ3RteXU0bTV2M09ZNW5zLWNlUTBRaFk3Q1VqSGNQVWo1ZGJMTGFkcnQ0V2hVSy0xX2U5eE15aGdXd2Jta3NHcHd4UURmeDI4Q3ZRejduZXZ0anAtQWw5M0FWbzN2ZlJuZklaTWxIRGtSR1E0a3B2ekkxVkVqN3BiWnczREhJM2xQZmFPX0dyd1MzZ2ZUTjBUM0oyYVJLNGZDc2J5QU8yUQ?oc=5",
+     "published": "2026-12-21T14:07:40+00:00",
+     "score": 7.914,
+     "source": "Starship",
+     "title": "SpaceX prepares for another Starship launch attempt following technical delay - Riviera Radio",
      "topics": [
       "starship",
       "launch"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeG9CNXdHM3RlVWtLcFB4VHB2dzdBZXZVcWFtVURwMUNhQ2l1aDNUOVBBb2xzZmExb3NGWndFaWNFLWxXOVhfeV8tY2RXR0s5dDJHN3hwb2M0dVdxdHBuQVdmRnhMbzdsZV9qTVMzUG1YX3Izdi01NnpEVngxT1U4T3phaU8wci1NMXE1dHZNN0dWcFhWMkE2OXNRUEVyakZXRWE5aEZKU1F4Qm5lckpQbXFHMEh4WTdVd1VicFpVakJsTl9tMkNWY1Y1NmtHRWZhbm56UWFLTVl6VDJTWGd0WXg5Uk9VcU1BU1VXZkNmS0gtQdIB9wFBVV95cUxORFQ0ZGQ5TG1IXzNzRlBWcmQtaXpfQkFNZWhCTmpWVXBqX2NRWW9wcTU1TU9VdFFsbFYwbDRHc2pHWFBrdFo1OFRXdmVuWV9oMUp2c09KRU13dW1QbERqUC1OS09TYmpvUE1uMFFtVkJXb2NLRXdDLVlFNkljS3RBbTNQdGl1VWlseGFSdjdXV1ZPSWN0ZHBNeEFMdXpBeW5FaERNc0dWbFRCS1hkczVjeWVjMDlwcGVZUUFpTzlNa0gzQllHZkw5a2NFcDRXbzNXaFVHMmNTWEN3UTNzeGIyQlJuWHdPa2g2UGNLamFxZEhJN1ZpUWR3?oc=5",
-     "published": "2026-12-20T20:00:23+00:00",
-     "score": 7.627,
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkxQM1RObWNLLVlGb0Zoc1NOZjZMSGFIV3ZDc3FlOXhwX2RHZlZMdzZscEYxZG4xTkYyMFRURWxPT0sxeGZJbnF3VGZ2c1EzU04zWk5qMGVUb0VDbC1qb2VWdXlHbGFKOTNUeHctSjM4b0tGNTRiNFdjbnpxT19BeFMydUFlUUg2ZzJfbXNwM0hXYzByVmdhdQ?oc=5",
+     "published": "2026-12-21T06:51:01+00:00",
+     "score": 7.084,
      "source": "Starship",
-     "title": "Elon Musk's SpaceX aborts Starship Super Heavy launch minutes before liftoff - India Today",
+     "title": "SpaceX scrubs Sunday's Starship launch attempt - igihe",
      "topics": [
       "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUt6X29JOFBnYTFQM2ZzMlFNSDlab3lfZS04TnVOOS0xZTlvWTBhWlVkeThZRnJ0RFpGc2F2ZFRsNVc3ZlBWcVN1a3dWaFV4Tlg1Y3JNb3JwZXA1TVYzdXFiSDJ0cksxbmktNHdrU25UOE1HZ3NGb2piS3BBTkpVQzBudGdYQ204Wnk2S3dmRWZGTWVtSnRtZFhLUkJyYjlib3Yzb2JKc2VZWXdEUW14Uw?oc=5",
+     "published": "2026-12-21T14:17:42+00:00",
+     "score": 5.963,
+     "source": "Falcon",
+     "title": "SpaceX Vandenberg Launch: 2 Falcon 9 Flights Near Christmas - shattered.io",
+     "topics": [
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjNyWnhURU5FR2NvZkFPc2VpNl9tbDhhbWV3VnpnSVFfYXdLVnR5MlVzUTdfSUc1R0syWVpEY3c5QUxPcFYwc2RRMUE2U0FlWnFmbXhaVko0Yjd4bGhlNEZJczdfclFvTmE1YUtlYzZ3bXlQbnBONHB4UDZsX3NrUjByeVBHaVdZUlJkNjA2ZXpWZzJTNFZqaFAzNldsT244dUdDZTJYaVktS0M2V0ZFNkdVenM0RVdYZFVfM3k3MVRzMG1sT0FMMlBnX3JrbWVfQ0d5R0xGeFo3M2Vt?oc=5",
+     "published": "2026-12-21T12:48:32+00:00",
+     "score": 5.716,
+     "source": "Starship",
+     "title": "LIVE: SpaceX Starship Flight 16 launch - Shoreline Media Group",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU013djhIMkpkYXhfeFp5OFJSaDJRSXRRQ09LZmF4OWNWWWlXVU14U2U2Y1dqN29STU1fcHZwYk1wbGV4dUFuUDd1QV82VTZaX1NQRl9DR3JiNTBjMFFYZmpCUjZ5QTc2MGtJOUNxbDRvbHNqMGdMeldBQ3liaGZiZmVKSjdCR1E?oc=5",
+     "published": "2026-12-21T12:31:17+00:00",
+     "score": 5.668,
+     "source": "Starship",
+     "title": "Starship Flight 16 halted by \u2018a significant leak\u2019 on the launch pad - The Next Web",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWU5pS1ByZy1kbkIzc1RXMWZOQUVtM1JqRE5aVzRjNjhKRUUtS3NaREo3aTE0UUN4bUlsZjVDc1pDSDZHbEJHWVJKd3lhd0pFM0FnUDh3V0hVNHY0T1ZHbFJqeW82SHVCS08tblFzLU12SEZsS1Q4aGpwSFJ3RFZNN2tWbGRRcERoVGZwQS1xSm93MUhlZUprTUFxcmZzN3o0ZXlLbndCenNkWVpmQzJLNXVXZmllUkl5MkxMay1UUQ?oc=5",
+     "published": "2026-12-21T12:24:55+00:00",
+     "score": 5.65,
+     "source": "Starship",
+     "title": "SpaceX Delays Starship Flight 16 After Fuel Leak. Monday Launch Attempt Now in Focus - GuruFocus",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2U4bkZGbS1TYjZPWWNYUjB1RG9VUnRfaTlwRUhKQjJJaXRjb1ByQ2Z6NWFGdWlyZDNiMV95aGQtWWRIUVM4Q0hfcjZlRUoyOHgwc080WGluUFJ4M2xLdm5hRE9nMWRxbThXU0tGSjgzLXFnMV8tc3FfZnM2OUs1c1BkbWVkNDJ3Y2F5Rm04MlFGdUhMcmdYSjd1bF8wU2tVTWhv?oc=5",
+     "published": "2026-12-21T10:49:01+00:00",
+     "score": 5.384,
+     "source": "Starship",
+     "title": "SpaceX Resets Starship Launch For Dec. 21 After Fuel Leak - Aviation Week",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzc3TVYwaGxSanpSOXBQZ3dyMk03SkRjcXFadlpLeGxkLW1BVXI3UXQyTE9QOXdxLTZEblNaZlRUcjN1bENvaEtzam5Tejd1S3BpNElpbW9uUlUyN0xXWk5EX0c5dzFWUDE1WEZ3cXJIbFhHamVKZ3VWdXUzUzA1YklBbUxnbXNubEhPZ1ZTMTJqSnliSEQwT1hEYWw4NW1SOWh2YkpCbw?oc=5",
+     "published": "2026-12-21T09:46:30+00:00",
+     "score": 5.21,
+     "source": "Starship",
+     "title": "'Greatest launch pad in the world': SpaceX shares BTS look at Starship ops at Kennedy, Florida - Starlust.org",
+     "topics": [
+      "starship",
+      "launch",
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2hCX1BMTmg4WVplOGVYU0dVZEtBRFROaGxKLWxPNlk0YTZxcU8zemlscnRZWE1Wc1pOX21UWGV6TUFIaHRpVHpybGNqd0tDd2lnd2JxMEYzcEpjRHlJNG9zXzdYX3pYSVRLcHJUWXhNTmE2UzNXWGo4NnFKYWE3UExZTVZqeHphdkU0NnZfVjE0ZDJnZFd5TXdQQTQ?oc=5",
+     "published": "2026-12-21T09:22:00+00:00",
+     "score": 5.142,
+     "source": "Starship",
+     "title": "Elon Musk\u2019s SpaceX to attempt to launch Starship rocket again on Monday - The Independent",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbC13dTRXT3l6Wjk1OEV2ak1PbWdpVEhUSXJCa21rMU5PVE9Ldm5aUFRRWkN4WTJBWENBRW1IVExtRUFFcFZmeTdYMTdQQ2VXTnhZTEF1SXJid2VHTTQxVWo1N19rY1RtM1lkQkwydlFDUnI3Sy1JbGhSMTVQRHBPOXo4cl9zU20zMGp2SHphcmYyV3pWSGFWTERnblpUSnpHZWswQUljZi1WTXBsN1NPOTR1THJFZjNxbFRCWTNB?oc=5",
+     "published": "2026-12-21T09:06:04+00:00",
+     "score": 5.098,
+     "source": "Starship",
+     "title": "SpaceX Calls Off Planned Starship Launch Due to Ground Issue, Weather - marketscreener.com",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmNac0FsWjl3R21TcHhVeWNhUENveEdGMXF6dHF5TjBBWmw1WGhod2dQZDRMSG81cHhXQ3FibFpKQU1PRUk3dkwwWC1weHFTcTcxaUlicXpEU194MFBnYzdsa1FaQlEtcF9HRkNXOVRFVl85QVFiSm1OdVFPdGs5Sy1Fcw?oc=5",
+     "published": "2026-12-21T08:55:42+00:00",
+     "score": 5.069,
+     "source": "Starship",
+     "title": "SpaceX's Biggest Rocket Aborts Historic Launch Attempt After Fuel Leak Halts Countdown - International Business Times UK",
+     "topics": [
       "launch"
      ]
     },
     {
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVo2MFhvN0w0U3QwamVLNkU1ZGJXcGNoOGdGWGlmOHpiQjJNN3RNcDNjaUIzaTBtM0hMSm81ZDJ4aFUySjYtd0VRVnZyclBENERySEJtRk9nc1ZiRHZVVFV4ekdLTElUX1RVeDlrSmFvZG9XZU1uR0x0cHdlMWM4WVRB?oc=5",
      "published": "2026-12-20T22:28:00+00:00",
-     "score": 7.479,
+     "score": 4.988,
      "source": "Starship",
      "title": "SpaceX Scrubs Starship\u2019s Latest Launch - Barron's",
      "topics": [
@@ -181,7 +289,7 @@
     {
      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
      "published": "2026-12-20T21:29:41+00:00",
-     "score": 7.236,
+     "score": 4.745,
      "source": "Space.com",
      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
      "topics": [
@@ -192,7 +300,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1Y4Mkt0cWVfT2I1ajFURmE1VS1LU1R2eTVWbUZwOUFnc0xKVXFEZ05ydEZzUE1XZjY5bGQ1Qmdjb1c3UU5ZOW51a1J6VUdIVGZzWHh0UDljS0pyQjBweXdGOHBpVk1zRDFOWlBHMnlJckhEM3NzR1lmTDYxVmw2alRERDltTmhzYlBSNkZGaXd0NWg4ZFZaSHljVE53V2xpdDhFYXkwbWVfdGxG?oc=5",
      "published": "2026-12-20T21:26:59+00:00",
-     "score": 7.225,
+     "score": 4.734,
      "source": "Falcon",
      "title": "SpaceX scrubs Sunday attempt for 1 more Texas Starship launch before Florida debut - Orlando Sentinel",
      "topics": [
@@ -201,130 +309,22 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOMGVZY1lheWtvemp3QzNyeS1JWHJSQnVvTndRU1hpUVE1R3FUQ0lBWDd2RmxwTF9reDQ2R1F1d3l3MmRRcDk2NlV0bmhHcE0wdTlVY2hpWkJRQ25fbC0wejY0dmtQbkZJYTBEdjRfOXN5Rl9yQko2cFRDdVl2QURzeDlxZmF0ZzRmOW5IRmhOXzAtUDM0MFFrc1RJOU5QSGdiQ3BRRHVvdFJMaXdsblk4cGZOT2pnelBpaS1McVBEdGtITEtuNWxWWXJ3ZEtlaU40TXE1YUpkYlF2QWZTYmM2SmxzdjcyU0NQaGNBV1BnMUNvdjdaRXBKUU5pUVhBZjFyaFhqTDRQMlZGb1d6c0tJbzVQOW5yWXN0bEJ30gGgAkFVX3lxTFByTEFtYUtwMlAzdHJVNkdINkNxaWVUemhvRXRQVng2ZnZvS0ticHN6UkhFV2VjRllqcUt3d0dFLUR5Xy10aGpQZk54VUVxem8yc3VXc1g2NGxQLWVBS0FfdjQ5WUxpOHl5dnM3WGhmQl91UWF6M0lwU2hXeWdVTUV5bTdlV3hwY3RDMWFaeGlwV3lUaEZBLXdORzFoelNJamlNRUhNX2VZWEVZelcxTlFNZlBVNFJ4RDZaSThnY2QzbnFFQl9nbXF5Tkk1SXhoQlphVnNBZDBkNHhrY3IzbzlSRG1nS1F1U1pNa3lybm9sS3NUbUF1cVpHZ1hmdTNHOWVFOGlTQW05VGcxZEMyZTVmbzRhVzA2bzBmTWlJbWVQXw?oc=5",
-     "published": "2026-12-20T23:49:15+00:00",
-     "score": 6.949,
-     "source": "Starship",
-     "title": "SpaceX starship flight 16 launch postponed: Check next date, reason behind delay and why is rocket importa - The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUVuQUVmd0dtVXFGVS1XdFgzZHpaeTN2MFJnd3dGdEZPTkh3dUNNRG81V2JFOHBkaEZMcGVmNVpCaTRmT2JWS1EtNDNXaVhLdGdTRzdLSklkMTZQV1B4eVYxcXp4S0l3Zmo1blJmaERDak9jaUpFM0VPUUs4dF9sckNmTHVBdVpyejdpaDdwNXBvZFhRdjdaNWpnSW1GWnRVUzcxU3lwWlR2UWt0MkFJ?oc=5",
+     "published": "2026-12-21T06:47:54+00:00",
+     "score": 4.714,
+     "source": "Starlink",
+     "title": "Pillay R Group partners with SpaceX to launch Starlink kits in Seychelles - Seychelles Nation",
      "topics": [
-      "starship",
+      "starlink",
       "launch"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOXzQ2Q2V6LVBCUktfTXViejNodmJHbmRVNEJHMkNjX1hSWHgwVHZrd2h2eWJ3dTZ5UDJELVpBT0Q3NDVQeURoZE9PdFBjUkoyTWtEa29ibWhCY2VyOWJBYmNIMU9UQVd2V1lGNWdvNVVkbzgtVi1peVNfTVhjZE9lejF3YV85OFFlb3lOcmRVZXR6d0k4Nl9JNS14a3RERzY5aEtVeXFnMA?oc=5",
-     "published": "2026-12-21T04:26:00+00:00",
-     "score": 5.98,
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacS1YRXhvVUdPWFVGT0QtYlpZby0zZlg2N0NWTG4wM0FVWDhDT1A0YmpxVW9MY0pEUFlzdnlyaF8zdVVXclJBeHg4NnBPRlZsbVpyRDdrWGVQLUlsMjBVdEh2YUM2b2FPcWoxNm9qUUhkekdKLWdmS1p1cw?oc=5",
+     "published": "2026-12-21T06:09:00+00:00",
+     "score": 4.606,
      "source": "Starship",
-     "title": "SpaceX Starship Flight 16 Launch Delayed With Two Chances Left in 2026 - Newsweek",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaUNLemhFNlE2X1BLMll3YnA4bzE0MTFpekp1bmt3MlBwR3NidjdCRmhpNHJQUUFLV3dlMzhzbVgtelhib09hcm4yTkdOVGQ2TTlLYThYeksydDBvSFF5X0lUaG1BMFBGcHVwSHlLRkltc1RpNlFGTzNGZWJLY3hnYl8tV21VR0ZZUFpRWHVXVFF6azFIcEVSMi1DTy1aalphRHZFT1Y0VWV1Y0Rlb0JRamEzLUMtUk1uN0VSalhXeWlnRTJVeXlEc2hxbkFzZTJKNlB3RDJvTldqSjNxSTBxNVRFRE54UGMwcV9CbTVESWd2UQ?oc=5",
-     "published": "2026-12-21T03:22:30+00:00",
-     "score": 5.804,
-     "source": "Starship",
-     "title": "Fuel leak halts launch countdown for SpaceX's super-sized Starship - Oskaloosa Herald",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUQ2SU1HYm1OaTRKNHkwX2V5cXpwWG4yUE83WUhhekZVRjZjNkFjQjV2aVIxem8zZnpjN1ctaGtlV1p2OGlUTjE1dVh5MVRwT2EzdXFYdzFSUkU1b0gtVjlTVzJHeW0tZFhtY3pudHNiUTIyblVmeFY5YTVjR0dyLVFaM2QwVVJfR2xBS2xhLVVIbFhla25GY25uUXZscmpX?oc=5",
-     "published": "2026-12-21T02:33:07+00:00",
-     "score": 5.667,
-     "source": "Starship",
-     "title": "SpaceX postpones Starship Flight 16 due to \u2018several issues,\u2019 says Elon Musk, launch now set for December 21 - Starlust.org",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSkQ4bG1VRlM3YUdrc2FpTGhqQWQ1TzhrX0xGMU94Y3NMVjNPbG8tMXA3YnExOWhfbExBRjlITWtsWEFpOHl3RnFiVzg5WnNGNjZ0d0RKV0lfNkVkVUdBemNJZjZDeUJEdlczVktlNUlhT0hiRzRTQ0RwWTVRUmduTnZlYUNFWVdhbDJ4MF9oc1Nzc2dOclVIaTczRnB3SmxoYnRwc1FzS0VqZmVIZ0xiV0JZdnNuYlhLVFVIVnAtaFFOWVNUdXVyOHdYOXhDbXVxVmVSZU1NbUtjMG1TdmpJM0NMMkZ4Y3c5djNZ0gHwAUFVX3lxTE1YYU9VZEl1Rm5yaElqRDIyUnpOWnBBcWlvY3VyX044bFpQUVhjLVdKQ1lYV2VodkdPZGdzSlBKTkVSSlVDRDM5cUlDUDY1SjA4UWZhQnc3dlYwN1pQWDkzS1NaOGVTay1iZzlOMDZEYXZOUmVia1duZHdnMElVT0x5XzQ4X3htRUpWMjEwcDJ3aVdPZzZObkY3RDJ5SzIzaFJzZ0g1UDV5TFlndzRhMWk5RHVQTXE4blVLY092cDNObFNSbHphc2pMbW9UbTRXNmw3b0dVZUhBQnZPQWU1YjMyaWVvUGtlNlZrY3FJNE1IMg?oc=5",
-     "published": "2026-12-21T02:24:47+00:00",
-     "score": 5.644,
-     "source": "Starship",
-     "title": "SpaceX's Starship launch aborted after fuel leak, fresh attempt on Monday - The Economic Times",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3lwUkhaNEI1SUlEcDBhaTZDRFVFTDc1dXFNNUNZTVlEa0M1Z3lHSWY4dHo3UVB4bnQ5alBkVVdkSUgwaF9zSFJ5XzNRdzQtekM0ckE4dUgzdmZKUTFSZ0FhRnV4T19NRmtCUkdmSHB0MkxEcFRuaVVmY1g2WDd4WXAxV1RKd0pBLVlkWGZIRVMwVFV0SzFHSS1oc0RTRGlO0gGmAUFVX3lxTE9UVEVxOEx5aWFLeFFncUhLdWJUYl9PaWtmeGNONUxPWEZxeDJDQnlMMHlGZ3F3bU1jZmZGR2lxTDlHNDl2LTUyRU45cTlCMUlmcWVSaXZJZlZ5RURhQktIWXBRRnpmTWFHNkxwUUJqX1c2czR6WktXZWY5RTdJN01aa3A1SFRlY1FqZE12eDM1b0xkbW90UGNnTm92SERNdFlKWWxQMkE?oc=5",
-     "published": "2026-12-21T02:14:49+00:00",
-     "score": 5.616,
-     "source": "Starship",
-     "title": "\u2018Significant\u2019 leak delays Starship launch as SpaceX\u2019s 2026 deadline nears - LiveNOW from FOX",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0lXLUpYbldUbHJXc3FQT19jdnJCNFZzbmkwQVJkZU01OS1WRzNnbk1QaDZGRDFoS2FUYTVVTks1NWVwQ3RNY2pFN0VUZ2pMSE03VURQZDZOZ2VqYVU2aXdySmZ0WEE3S2lYMGwzWE5CZ2N3bldZWUhyTlVIOHFiWlgyb2hYWGFXWFNrMXUyX0Nrb0U?oc=5",
-     "published": "2026-12-21T00:05:00+00:00",
-     "score": 5.255,
-     "source": "Starship",
-     "title": "SpaceX Starship Flight 16 launch targets historic double catch - Beinsure",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEtTUFB3RzF0RHFnUEs3SHllZzhIN0t6SEw3bklXcDlsOHRQcFZLa0FocjRPLUZyYTl0RnZEXy1EOUUwQWVBSC1mMTQxT2Fia1k3YklfXzJhUlExMEhJbHFnWFgxaEszUllUaGJYNEZwNm50eDBFTG1ObnBGMVlhTXBRV2JiWjdnMldNXzVORlRZNTZGOHl2dVRvd0RXbllSNC1uZXRYT3lVUHpyOFZqQU9nQ0V1Yjh4ekE?oc=5",
-     "published": "2026-12-20T23:46:57+00:00",
-     "score": 5.205,
-     "source": "Starship",
-     "title": "SpaceX Starship Launch - Idaho State Journal",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa0hNSjBLdmo0WTFTV3FxQWxTeTZlNTd3SVBGcTYzcnRVUnFRYkgza3NwVlRzbnFLNWpGX21IQ0haT25IckdxenVqVXpNUVJSTlBPSFFUU1VwT3lyaGdkOXFfVFR0NGtIaUdLRE01WXJuRUFJSGxYWWZiaUZEWmdMQlNPdkREa2lqNmZnM2tfalJIUVcwTTBIZnRFVXI2bnhFby1YVU84NnNuMEpsMGxkRTZOdUgtQVF3b1Z6NHJGS1NtbVd0NXRz0gHGAUFVX3lxTE14Mm9QVkFXblFHMmRUckJWakpiY0xlQlJjbGJEWVVkbktUOWFLUDkzbEFIdE9aYm42endJWl9FYUJRUklmUTNVcWYxdVl6RWtpWVhLX203ZDh3RTIxRVl3a0lmckdpczlKQzRGRG1fYVo1dWRac0k5eHR3dVZ4YXJ4ODFYLWNpUmpXcjFMbEhfU0tIYTJONmZKQ3J2d2phbWN5RUNFUW5TZkxQY0tjN0JZVkVNaHctcjdISnlLN0Yydnh5NU1MZw?oc=5",
-     "published": "2026-12-20T22:37:20+00:00",
-     "score": 5.012,
-     "source": "Starship",
-     "title": "SpaceX postponed the launch of Starship, during which the company plans to conduct an important experiment - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-     "topics": [
-      "starship",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3NhaFhKZGZmZk5KSDhuX1Foc256TDdqUnVlMXN4QVZWSGhlVUNqT2djNHFJZmg2MXZFREJ1UnMxaHM5Z0xSLU1RbTRERkxKa3hCX1BfZmlkSmpCSS1pSjdudnR2bjVEclB1NkNqbU5fZXNpQTJraDZWZVJ5bXVCdG5lSWZXdkF2aFpScTZhWUpPcU0yalNKM0RMdS1ENndkLTQzcnhTUFFpWEZtaV9BcGZxamZZamIzeFE?oc=5",
-     "published": "2026-12-20T22:30:27+00:00",
-     "score": 4.993,
-     "source": "Starship",
-     "title": "Fuel leak halts launch countdown for SpaceX\u2019s supersized rocket - Los Angeles Times",
-     "topics": [
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZZXhpclY1TGJ5MklZXzU5eDM1S0pVQTVROW5yWm5WaW4zNTcxSjduNFQxRzFzbGpBZlJ5dWxnbmtxOUZKTTZQSWlzUU52TDMxYTlKZkFaSmpUbmxsckQ5VWNUcnJZVWtrRk5XSkR1OGl5RUlxbm1XREhqTQ?oc=5",
-     "published": "2026-12-20T22:28:16+00:00",
-     "score": 4.987,
-     "source": "Falcon",
-     "title": "\u201cGreatest launch pad on Earth\u201d: SpaceX offers rare views of LC 39A at Kennedy Space Center - Starlust.org",
-     "topics": [
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1Vpd0VkM1pQdW5ZY1RTbEt2QUZPcGxVUi1yR3RFa1pIMC1DQklFTmM1VW14MXY2bUtURzg0SkFGLXNsSllZXzF2VVhLWWstd0FiWm9QV2RjZjhacVB6Vmt6b2kzeVpxcC14cmNISnZoXzMzMk10cnA4d1ZDeWpqc09lSzN3V2h2WTlBdUp0MVZtUGhYbGZaN1V2ZXV3anhLY2VRanBuNGgwSUwzNmYzTVBmTGwtQkpI?oc=5",
-     "published": "2026-12-20T21:41:43+00:00",
-     "score": 4.857,
-     "source": "Starship",
-     "title": "APTOPIX SpaceX Starship Launch - timesdaily.com",
+     "title": "SpaceX: Flight 16 Of Starship To Launch On Monday - Nasdaq",
      "topics": [
       "starship",
       "launch"
@@ -333,21 +333,21 @@
    ],
    "tesla": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqTjdiMktVUnM2WFc5bWxZLTZmaDhkeWRsQ01Hd3N0c2NMV1d3THFoWXcwZ18wMDl2NHA1VTdxV1p4Q2hXWHZFRVFUUmdmYTQ4SExJbUNrQUtYUQ?oc=5",
-     "published": "2026-12-20T20:28:31+00:00",
-     "score": 4.654,
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHhIRWsxQ3Exb0w1cC12WnVzTEVNUU8yN1l5ZkY1SjJWS3pKb1VPN3FnVk1mVUYyb19jeWJzdDFBSGI0Ykg0U1BsTUdvbHZ6czdGeFFKY21pVHJ1Q0xzU2s2UUhmRWNJUEV0Y25vUWVTazlZc1pldFBnV0s1ZmJOV2xoeE42ZEFiQ0JKV0FWWWJsU3FNV2V2cGNDUmtZNTRTdk9CZnN5bjYydw?oc=5",
+     "published": "2026-12-21T10:57:00+00:00",
+     "score": 5.406,
      "source": "Autonomy",
-     "title": "Tesla launches Cybercab robotaxi service in Miami - Mashable",
+     "title": "Tesla Starts FSD Rollout in Switzerland as EU Waits for January Launch - Electric Vehicles",
      "topics": [
       "autonomy"
      ]
     },
     {
-     "link": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
-     "published": "2026-12-20T16:30:00+00:00",
-     "score": 3.991,
-     "source": "Not a Tesla App",
-     "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEd3RGdzRS13am5GTmZXNWw5a1VzNWt3Sml2WDhUVTdqMnZjZ2Y2RDJvTWlIU0p5YXJPZUE1Wkk2b292eWJfY05YUVdkTVFISVkzZk5GWk5hZ1YxbUhnMENNMUM3NjBuanRTWTR1WlVIdVdWbGN3a2J3d1dGWWd6aVcxYXpqbS13bjEyZW8tZ0drSG9GVjNMQmVQWE5ab3g3V2pRVTB5RUxocUY5cVVPckhn?oc=5",
+     "published": "2026-12-21T03:48:05+00:00",
+     "score": 2.809,
+     "source": "Production",
+     "title": "Tesla\u2019s 2027 Expansion Plans: Cybercab Production, 20,000 Piles and Major Recruitment Drive - Tekedia",
      "topics": [
       "autonomy",
       "production"
@@ -356,7 +356,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmx6YXJUSmx4MndET0o1WEV3dEM5UWVGWGlUVkJaRDVjVTU5M2N6WjhXdkw1ZFlTRmYtYVFHeXVQUWlWRFNQWFQ5eHh6X3hId2ZuUy1HUVZjM0hZVGZ5U084TWN4UHRIbGxpSVM1c3lTdnVBUjdYbjFFTGhPcV96ZnhXU1pRVDExM215UVM5MkpRbkU3UzBSMDFhbV9nVVlHR3c?oc=5",
      "published": "2026-12-21T01:02:27+00:00",
-     "score": 3.61,
+     "score": 2.503,
      "source": "Production",
      "title": "Used Cybertruck Prices Overtake New Cars After Tesla Ends Production - Seoul Economic Daily",
      "topics": [
@@ -364,9 +364,20 @@
      ]
     },
     {
+     "link": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+     "published": "2026-12-20T16:30:00+00:00",
+     "score": 2.331,
+     "source": "Not a Tesla App",
+     "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
+     "topics": [
+      "autonomy",
+      "production"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdlhqRFE5NlhIR2dBX2ZqcHpDc0xxSzFTSnpVdFlfanlqV0VmRWM3Yncyc2NQM3pQN3JLX0tKNjgwUmlGSW5QUm1LTC12SHpYZ0hmdUdnTnpPcXJaMk8zYXBMTHp2cmM1WHpkWGlQd194S0RrWTM3Tw?oc=5",
      "published": "2026-12-20T22:30:00+00:00",
-     "score": 3.328,
+     "score": 2.22,
      "source": "Production",
      "title": "Tesla's Cybertruck Is Winding Down In Production But Gearing Up In The Used Market - Engadget",
      "topics": [
@@ -374,43 +385,32 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZFpaSXFTc2dGcHlWVFk3TE5jTWIxVnh2RHNjcVNUb0RnWGt4TTVneXBCYWtGZmlrNGE4VjF3R0ZIMDFxRF9fOVhWanRaS3ZGX1lkcFVJU0EyNHJ5R1NyS2VGS2ZrYzVmTU0xQ0NCRHFXVnVmS0dIYnZn?oc=5",
+     "published": "2026-12-21T11:24:19+00:00",
+     "score": 2.193,
+     "source": "Production",
+     "title": "Tesla Giga Berlin Could Need Thousands More Workers for 2029 Cybercab Production as EU Backs \u20ac99 Software - International Business Times UK",
+     "topics": [
+      "autonomy",
+      "production"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTk1IZDE1VWdsdV9tU2c4TEczQ1RxUnNhQ3R5MmxvRk1lSkFONTJjbUJOakY3d3pFOHZtREFrbGJVTE9KdDAyVTVLWURvNG9kcnFHZWtfSjNxSXFkWUJTdF9yOExHTjFpNGljTDdxTWR1M2U5bndWQ1NleTN5MWlTMjlLTjNCdDcxejVhcWctcTY2Qk9QenNzTmNycFlTaVRHRmFXejYwRmZkOVhPR2RaZ3VmLU54T2I2dVdLblRFcTBzMFR5MkEwNWctUlZ2WHRTYk94WnZJZWlnQzg?oc=5",
+     "published": "2026-12-21T07:10:06+00:00",
+     "score": 1.91,
+     "source": "Autonomy",
+     "title": "Tesla Cybertruck Reportedly Scales Back Production Despite Strong Demand in Used Car Market - Tech Times",
+     "topics": [
+      "production"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUNjSHRtb2RLb3pyLUpMTVBGUlg2Nlh5OEg1cjlZX0x1MkxHV0ZjRkY0RDUyb0JGYlhTcFRHMm9nVlR5amFZQjRwODJjeTBSTEoycHBzNm03cTJSb3Nsa0ZZdENwNzlDZzE2dFBoYWVVUlVQckxFZ1NULWFMd0o4RWk1ZTR1RDA?oc=5",
      "published": "2026-12-20T16:19:00+00:00",
-     "score": 2.641,
+     "score": 1.533,
      "source": "Production",
      "title": "Tesla plans thousands of additional Giga Berlin hires for Cybercab production - Drive Tesla Canada",
-     "topics": [
-      "autonomy",
-      "production"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MU2oyRWRSNTM2VzVCSXo2T1RHYm1wT3RoTS1Sc0JXblg2TWtRYmhSNzdfOVMyTzY3YU9wYmw2NGtmWEg5RE80aTVUREdJZWNHX3J4WEt1NnUxejc4QXRHMU1YWHNSNVdCbWxCNw?oc=5",
-     "published": "2026-12-20T12:35:14+00:00",
-     "score": 2.226,
-     "source": "Production",
-     "title": "10 Reasons to Buy Tesla\u2019s Cybertruck Before Production Ends - International Business Times",
-     "topics": [
-      "production"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFM0TzI0SUJWNzVKbTJzQmhFR00yWUVyR0tzaDN6eDJxZ2JaUlhMMWhyeTY1MU9TWk1OaWV6cVkyWEhoNThFakxGRVFqXy1uUXV3bll0dko5N3pBeXRpcm5OSlhMTExOTnB1b2lrcnBKLW56MW9vNGZzRmVWNGlsNWMzUmhQakVZRVk1eXg4YnNMRTF3aWY4TGNZQjhFX1pRUndDbzRIN0hhdmtJ?oc=5",
-     "published": "2026-12-20T12:08:00+00:00",
-     "score": 2.176,
-     "source": "Autonomy",
-     "title": "Tesla to Add Thousands of Workers at Giga Berlin for Cybercab Production - Electric Vehicles",
-     "topics": [
-      "autonomy",
-      "production"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE5pYlRITERZUTY5empreDk0YUtVQ0o0NnhRam41MGpSQ2cwclpab2RxQ1Y2LXpBcTljemd3SzRMd3V2cWItazE2NFJ2V3RvM2pvaDM1Q1VTSzNCdXozcWVCeHFBa2dVWWhya3NuUUdZa2c1d3pocVMtaWZHMno4Q0d1Ym9sRHA2ajJxdEtmLXVtbHdXVGt0VGJwY3pKTFlIUTdJ?oc=5",
-     "published": "2026-12-20T09:14:34+00:00",
-     "score": 1.855,
-     "source": "Autonomy",
-     "title": "Tesla To Hire Thousands As Berlin Factory Expands Robotaxi Production - Sarawak Tribune",
      "topics": [
       "autonomy",
       "production"
@@ -439,85 +439,86 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTZJTTYybVhKbVpNYXlscEszSlBYRGR5RGFHRWxCQkhnaE5OQ0pRS0R5a21aM0RQMGdzMkVIa19VbTM2SGZDWHZyNGdYWV9uNjVHdXBhWjh6VEdSSDhoX3ZPQ3lUWGpNZmlBWmwyQmxaYjJVV1htYUtHQ1YydFNhYUgtUnM2RW1ldFJReG9NWDZCb0NONVBlVnlubHliRk0xXy1TY2VSbTBVZEdUeVV5U2pTY9IBrwFBVV95cUxNWWhDN2JIOXN5cXJXTVJwclVqU0hrd2w3YlBWSldIQ0pZMWRBM1NjMlRyeXZoSkR3QWRRWl9ueXhUSWs3WFcxaXlCQUg5aml4X1VHaGtXdktKbERJcnU3cDgwV3YxMDFiU0dOZ3Btdkh2Yl81dXJHM19XaWpuZHRUY2xrSkN4eHVlQmxkcVUyNjJ2bkF2RllzMnltTEE1bW9mNWdxNXhtTzdZTGVoX2M0?oc=5",
-     "published": "2026-12-20T18:53:00+00:00",
-     "score": 1.317,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MU2oyRWRSNTM2VzVCSXo2T1RHYm1wT3RoTS1Sc0JXblg2TWtRYmhSNzdfOVMyTzY3YU9wYmw2NGtmWEg5RE80aTVUREdJZWNHX3J4WEt1NnUxejc4QXRHMU1YWHNSNVdCbWxCNw?oc=5",
+     "published": "2026-12-20T12:35:14+00:00",
+     "score": 1.119,
+     "source": "Production",
+     "title": "10 Reasons to Buy Tesla\u2019s Cybertruck Before Production Ends - International Business Times",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFM0TzI0SUJWNzVKbTJzQmhFR00yWUVyR0tzaDN6eDJxZ2JaUlhMMWhyeTY1MU9TWk1OaWV6cVkyWEhoNThFakxGRVFqXy1uUXV3bll0dko5N3pBeXRpcm5OSlhMTExOTnB1b2lrcnBKLW56MW9vNGZzRmVWNGlsNWMzUmhQakVZRVk1eXg4YnNMRTF3aWY4TGNZQjhFX1pRUndDbzRIN0hhdmtJ?oc=5",
+     "published": "2026-12-20T12:08:00+00:00",
+     "score": 1.069,
      "source": "Autonomy",
-     "title": "Tesla app update adds Cybercab support ahead of deliveries: what to know - The News International",
+     "title": "Tesla to Add Thousands of Workers at Giga Berlin for Cybercab Production - Electric Vehicles",
      "topics": [
       "autonomy",
       "production"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVRQZ1k2cEltUTJJY2M0TkZmOXl1QW80U0FVOTFUSnlULVFFcEE1cE9fWFp0RnE0QkNGbzJNdDNYZVVvRDB2bGlkSExjMHl5MUlVX3Q4T1dNUG5EWjRDazZKdGJ0aUFYVG5qaWtNMlNmQll2OUNYOW9wT2VVdnI3a1pVcHpJYlgtQVpmeWRHbWUyUE1pNmR3cERUVW1xSEE?oc=5",
-     "published": "2026-12-21T04:17:45+00:00",
-     "score": 0.993,
-     "source": "Autonomy",
-     "title": "Tesla app Cybercab Banish drop off flow - Teslarati",
-     "topics": [
-      "autonomy"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWFaV2hnYmtuYWFWdXNMTFNLVk5KNjZDUXJna3ZrcXlscElvZDhQVG9OYnBvcmRTc2VjbExkXzVRUXo4MlBKMF9hVFJoTDFmblllZnZFQ19KZG9vSVRGdWozc0hxSVZMb1VIaDRPWkM1WHZjTkUxZG1TeXNGN2N1Mm5mMWdTWkFmLXBiMnRFZjRfQ2FkYkk5S3U0V3ZNY1JSTkg4V2xfR0s5RXdfNkYycE5Eck5WdlB2NUN3?oc=5",
-     "published": "2026-12-21T01:12:00+00:00",
-     "score": 0.907,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWVBMcVp1MENIQVBsXzU1UGNlWjQzZ0FlQzJyVFYzaHU3R0dzMmJOMVhaZTBwTkI1Y2FHbmFvY3U1aV82RVZEdGVTSzlDRUh6MUFRcHJJZHkzUThjUG1sN2ZzUm1kdWhHTk16N2U0czdBOTJXcEQtQlJyZWdMUGFIODRvTzhUTDJPRHdOV1dST0I?oc=5",
+     "published": "2026-12-20T11:49:28+00:00",
+     "score": 1.034,
      "source": "Production",
-     "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5. - Nasdaq",
+     "title": "10 Reasons To Buy Tesla's Cybertruck Before It Disappears As Production Winds Down And Only Cyberbeast Remains - International Business Times Australia",
      "topics": [
-      "production",
-      "money"
+      "production"
      ]
     },
     {
-     "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-     "published": "2026-12-18T19:00:00+00:00",
-     "score": 0.9,
-     "source": "Electrek",
-     "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-     "topics": []
-    },
-    {
-     "link": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-     "published": "2026-12-17T19:00:00+00:00",
-     "score": 0.9,
-     "source": "Electrek",
-     "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-     "topics": []
-    },
-    {
-     "link": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
-     "published": "2026-12-15T19:00:00+00:00",
-     "score": 0.9,
-     "source": "Electrek",
-     "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
-     "topics": []
-    },
-    {
-     "link": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/",
-     "published": "2026-12-08T19:00:00+00:00",
-     "score": 0.9,
-     "source": "Electrek",
-     "title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
-     "topics": []
-    },
-    {
-     "link": "https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/",
-     "published": "2026-12-08T13:56:00+00:00",
-     "score": 0.9,
-     "source": "Electrek",
-     "title": "Tesla flirts with Airstream on an electric RV, but don\u2019t hold your breath",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KOVlVa1ZJNVZhSXZ1SXdGcExEajdnLUZBRElFd05IN3psaE51dEJFczVpd1NseFhBNU5sYmFFeTJZZkMzaTYtVkZORm93bU01RmxxUkNpQVZ0YndzTlYxNXE4XzF2X001aFdzSkp3T09sMUpqbGtfWA?oc=5",
+     "published": "2026-12-21T14:20:00+00:00",
+     "score": 0.995,
+     "source": "Autonomy",
+     "title": "Tesla plans improvements to full-screen maps in FSD v15 - Drive Tesla Canada",
      "topics": [
       "autonomy"
      ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yMGdrMG9tdUlsMUNTcHh5ZmtMLWdUWlRQRk96Vi1zVFg2Ti12cmZuaTlxMVAteGRUQmNGVVpRWFdWdnZ3YlBudGl6d1Y1TlhDQ01hRzUyZ0F5cTJkVGZpTG8yczlQSGFvV29OVzNCOHVGVHV5bmVV?oc=5",
+     "published": "2026-12-21T13:38:00+00:00",
+     "score": 0.975,
+     "source": "Production",
+     "title": "Tesla Cybertruck Prices Jump 21% in U.S. Used Vehicle Market - Drive Tesla Canada",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHo0ZThXWWhJYjlRTC1qekY2WHVXMlZxM1ZIVksyc1JBQ3A3eHlRSC1FeDBudzhSUDB1NWVxUkhudlNDcXFZM1RXRGw0OHR3R0hxTU53RzZjOG5CdjFrcVRnNm5oa0dxZmhscEplUGpCbnAyX0JybW9wRHZVLTR3TWQyYVpGLVk3Qzk3T3Rqdy1YUXNkMFNGMG41SHYtSTM4RVhSUlFaRDRPbEdvYnhSY210WUx3VWFHbkdudE9rRjZwM3V5?oc=5",
+     "published": "2026-12-21T13:20:39+00:00",
+     "score": 0.967,
+     "source": "Production",
+     "title": "Man Pays $121,985 for New Tesla Cyberbeast, Drives 25,900 Miles, Puts It Up for Sale - autoevolution",
+     "topics": []
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80Z0FJRXp0OF95UDNLWllfa2lISjB1NWdQWUhfQUppajVNSkdfeVh1ZEhQb0ZTNWt4NmR0NWJQMUFBZktyRExvTUdfMnNFU2M?oc=5",
+     "published": "2026-12-21T13:07:21+00:00",
+     "score": 0.961,
+     "source": "Tesla",
+     "title": "- Tesla",
+     "topics": []
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85ajdkd0dTa0NOYUs2OW1Ia0t0Tk5DV3kyRVpabDZpdXFpUlZYcEJFZ3BLVEtNa2JfekFYVDc1TFBvNzlLTk9CakVia09iMDhIZXF1YjlJVW1DdkN1T3JZSTZaaW9OUnVhTm5STFZ1Wi01OGtKQ3A4?oc=5",
+     "published": "2026-12-21T11:45:01+00:00",
+     "score": 0.923,
+     "source": "Production",
+     "title": "Tesla Says It Has More Than 25,000 Texas Workers, $25 Billion Spent Since 2020 - The EV Report",
+     "topics": []
     }
    ],
    "ventures": [
     {
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWliSWt0THM2eEVBTXdZTl9kenZEdEk3b255dWRnZ1NoMDdkMVdiWERzVmM3eWFqdW1Fc0lpOXlSX3BZNElUS21ROWNnbkdrdEdweEFaU245STdnUHVObG42ZUNUcDhJSnozSEpIMGgwMVVsVGpUaHI1Tkc5UEFVcFRuaW85X2FXcU5kbWgyRXRPS2JyZ0RzWXBocVVJYjROaGNCMk52Q1d6dEEtLXlTb0U4a3dhYXVKMUHSAcIBQVVfeXFMTzlzdlNfdldnSXZwNUk3Z0w4QzhHbDA4SGVBdThKV0R1bFFjTHJqMVB4dktlMlJmTi0wZ0lLcFd0RXlITXBVZUkxSS1qZmxRcTlVVDNLYjJjeGUwNXhTWDhlWWxBSUU0XzAtclJZUU9iWHZuUFY5NGh3OEpEdVRGY1E1SjhxejRVMUNOSWxhd1U1LWdSUG95M0dNS3piZDNqT0g1RHRjLUVETkZUNDlST2QzYVluWVhGWVdtbVR2RnQtdXc?oc=5",
      "published": "2026-12-20T12:52:34+00:00",
-     "score": 3.952,
+     "score": 2.014,
      "source": "xAI",
      "title": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims - NDTV",
      "topics": [
@@ -548,31 +549,41 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45Y2RFaDRWWWRDSFFsWDVsbndiSV9obTg1UUdLTVVXZXROUlRqc0FaTzkzcXRiT2h2dzFtQjI0aDVQNFJsX21ySmY4OUJUNzBEU09SYURDUmw5M0pTVGR6OUJLTlpqSmttWGJtVXhiOGlUWGpoMHdFZg?oc=5",
-     "published": "2026-12-21T02:58:27+00:00",
-     "score": 0.956,
-     "source": "Grok",
-     "title": "Grok Bot Can Hand Off a Live Call to Another Bot on iPhone - Tesla North",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrT0VHU25kRmxldFZSeUppM09TNERkYV9jVElyN1Z0ODZDemVJVmVlR09zT1ZUV0pKZTBlRXdFeFNIbjNlSmx2T1MzNlBoN0NNaGFKcnNybWVlMktxMXhWUWdic2p4OXFDT2kwYXVfREpFUTg?oc=5",
-     "published": "2026-12-21T02:06:18+00:00",
-     "score": 0.932,
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdktEazFNQ0JJbG9FdFZPNWFqR0hOeVlYN2k4aW13MmZEZjEtckFmWkJJRk5YVjVpeUFPMzhXUE1BR2VhYVZZejhrY29hd3FUa0s0R3J0aTFYd2hUQlVLRE5nR1ZCT3pHYndBVVNZRDdaaXpZSEh1QnNNVzV3X2gySXZac3FwbWRxU2FUcVl3STlZbUhGcmNpNm5IMTQ0YzJOdVNPOTc3aGRMYVR1bTFrLWJISDBSZXNxUFJIRFZmZ0tYMVhxQzJqX1BpOS1BWmRrSHFaaVV3?oc=5",
+     "published": "2026-12-21T14:05:00+00:00",
+     "score": 0.988,
      "source": "Boring",
-     "title": "1 BTC to TBC - Bitcoin to The Boring Company Live Exchange Rate - Bleap",
+     "title": "Boring Co. receives occupancy certificate for Vegas Loop Paradise line - Las Vegas Review-Journal",
      "topics": [
       "tunnels"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOamExbENVU0pHM1lWMnpwUld5NEJfSkdjZXZRTVFMMm10MHc2LUJxY0hjcWxzTTA1ZDJsaE95QUQyb3R5dkdCZi1mem9rTWdlNVpTeHBMYUpGRGVLNlJSYVBLS2FhcHBRY1R4RlN2cUI4TWtwd0dYc1NTd3lXaHhMOVZPdnNvSWdrRFRDZFJubUVTaExjNUZwWkw5YzBJNmctRVE?oc=5",
-     "published": "2026-11-30T08:00:00+00:00",
-     "score": 0.9,
-     "source": "xAI",
-     "title": "xAI Launches Official Website Covering Its Full Grok Product Line - BASENOR",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbU1RWmN3RG41ZHBTMVBRWkNwNE9WN05pNm1YSGVVMFVKcTNONzVQVDJ3SWtsUUIzU2hfVWlUb18ySUhsemhUYldCbWppNS0wUUtfUnZ3ZXRUaGgxWGtkZ25Ba05HTGpvVDZyYXJzU1dsTmJydW5NdXpDNWVGYkt1bkg4VTk0UUZFdzZMZ2ZzeFByVkxseERpU0ozLU40RUtoNlNXZjgzdVMzSWdvZVM4aDh4Vzl4OE5OMkRONDFvU01wemFsRi14Mkw3OU5YdnR4Z3lwTTRtU3psa2NN?oc=5",
+     "published": "2026-12-21T13:07:59+00:00",
+     "score": 0.962,
+     "source": "Grok",
+     "title": "Elon Musk Accused Apple of Relentlessly Promoting OpenAI, Then an X User Asked Grok About Trump - Thought Catalog",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPLTh0X1dOZzhIVkVIZDRZb1EtYXJYMjAyd3BDMGhvcWZUOWxZa1QyMzZhRXFPNEd6Z3VuOHp6ZzZKTm92Ml8xNkNNeFBkYjRSSWFfQ1ByUDBkY19maFVuTE9CdTZSeUkwMnZGZlltbENIVW1VcWNGbEpMLUtrS0FDWFZRc3ZXbW9SN1NTWFJUUE04cW5YUFQwSTk4NVJoQ241dG9SeEVDdXVMd0J2dHpnVENKMjR3MWlpbGJYU25xNGNQb0ZVZXRYMUd2NzF3LXhNcGlRdVlocDVocjE3ZVhlemtGUHJSOUluU0hzVkJYYnRlczZLSUNpYl9ER2tUQ2hSSjhpdG9HSThYamY4QVVfZm1oOFN0amZ2M3AxMk9ocldFNzRobEE?oc=5",
+     "published": "2026-12-21T13:09:08+00:00",
+     "score": 0.962,
+     "source": "Neuralink",
+     "title": "2 Years Before Elon Musk Founded Neuralink, This Indian Engineer Was Building a Mind-Controlled Wheelchair; Now He Trains Professionals in Agentic AI - ANI News",
+     "topics": [
+      "neurotech"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zd2l0dVp0aUxEeDFfNnIzckllTnRoX3FZc1Z6a1hZbDlCWExOTUZXNUJETXoyblJCVHRISHNaNGxvZw?oc=5",
+     "published": "2026-12-21T12:21:02+00:00",
+     "score": 0.94,
+     "source": "Grok",
+     "title": "Musk says Grok Bot needs its blooper reel, not more easy wins - Digg",
      "topics": [
       "ai"
      ]
@@ -588,50 +599,34 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3QlRoNF9JdWhzWVZmemlBcGItZjAyYkNDZnFZZ2FWOHR4cG5jSV9PeWZ0WExDc2xuQXl1aWpYdTk4LVg2Vzd0cW5jSTlXWEpONERR?oc=5",
-     "published": "2026-12-21T00:22:59+00:00",
-     "score": 0.884,
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZXBKclNhQ3BPcFFaUzYxM2EtWVZha3FWM1hMRC0yWkVneGhCRjBOOXlHSEkwYUZvSDUtQTlQSDZCR3N4dW9jMjhpOXRkRnBqOXgtQndrSlRxLTI1ekJsd3VOQUNMVHdncHlEZlBoXzRhSVRmbDNiam4xZFdiWnJ6MXo4RGthZjRhQW93R0M4Rk1MOWs3aHozWndfV0FsQUNMRTRQNW9IV3dWaGFab09GWFFuQllWWXhVcDhvODNyc3BtaXV3eFE4Z3AzYU5RNmQ5OW56bHhIckVjMWp6LWY40gHkAUFVX3lxTE9saHBpRjZ3SWJIR3VQUlJ6ci1jNGU5RlBOT2FLWmJuNmE4aXY5YnpYVVRoemZsZHdqR3gxT2pfb3dlNWdFWEtzZDU2ejZubmNORHE1SW52X0t3VjFQeEhsZy1Kck43NmxMWGZ3bzd4MzVwTGFsTjdENG1zVngtcTByS1VCWjVfSlY2ZUdpTUZxZTJ0Y2NxQVRYcGlFZjJpdmVCSGIwRTktQng0QU55RGV5TXB1X0tyRDR3dlNZeEtydzBWUjFlNFJxYnZtek9iVVRSOFJNVGhvS2tUbnhDYXhBQjg3Vg?oc=5",
+     "published": "2026-12-21T10:31:59+00:00",
+     "score": 0.889,
      "source": "Grok",
-     "title": "Elon Musk acquired Cursor for 60 billion USD, yet programmers turned around and flocked to Claude. - 36Kr",
-     "topics": []
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSUtiS00tU25mS1dDa1ZqRXFwNFRIcE5yN3BSX3NJMVNEMzRKWjJ6V2R6VXVnUTRfMllaU1RuZFl2RUVjaWRpR1hISXVCOFF3ZXY1dDFEMEVjcXM2TmZxTmQ5VzFaOWY2R000YUNUOEgxZGt1eWUtZFhBNnZ3OWRWNDNPNEh2cElqSXlmNGpVOE5NaXlWMUZXSHpYQlZzM3VfV2Q0b3dHU05ZUmdqVDNSTTVLeG1kREFDNXBxRzQxdkg3Zw?oc=5",
-     "published": "2026-12-20T23:23:26+00:00",
-     "score": 0.857,
-     "source": "Grok",
-     "title": "Musk: \u201cAll Signs Suggest\u201d Grok 4.9 \u201cWill Be Strong,\u201d Due in About a Month. Anthropic Should Watch January - TIKR.com",
+     "title": "\u2018Losing money and not being able to\u2026\u2019:Elon Musk sets new condition for Grok users - Business Today",
      "topics": [
       "ai"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iMnBlbzNUc3FjQmg4MUp5VUtVM1FNT2ZpUG9hcW02NlI1SGNWZ3QycXZyRG1lQWRfRXQtS01tc3JhaHh6RE1TdU9lM3FRbzJVUTZCRy15cWg1RmFOYmpVM05KbjlqaklsOU5vek1ROGJTYWVOYlE?oc=5",
-     "published": "2026-12-20T22:19:44+00:00",
-     "score": 0.827,
-     "source": "Grok",
-     "title": "How to Reset Your Grok Bot Usage in One Step - Tesla North",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUJxUDdRbWlxWHdOUElRbEtZQ1BkTHk5dDI0di1rakFNUXJEbW5jTUlxYWg4b2RudkNJS3FnWnBaZ25NRDBIMDhDZVBDc3hQU3hDc1psa0RMeHl1MERkN2ZCWkF3eUVMVUktRTlrTHRudDc5akdyXzZwbl9kdkVndEVJZFFBY0gxWG1nMVplaHQ?oc=5",
+     "published": "2026-12-21T09:06:03+00:00",
+     "score": 0.85,
+     "source": "xAI",
+     "title": "xAI Engineer Claims He Was Fired After Warning Elon Musk\u2019s Team About Grok\u2019s Dangers - www.techtimes.co.uk",
      "topics": [
       "ai"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQldIM3l0d0ZmMXZpSDZTSmhCSEtpT2YwdndfREQ2NVpTSFJtRVBwemxycVpWYzNqQUpSeXUxak1RTFpEQnBiTlJya1g2ZWY3U3VUVGZjQ1hnWGVUcHdNR0h5MGlibi1xZWEtaVE3ZDNrSzNScGJKNWFfaDV3SGxVbUNpZw?oc=5",
-     "published": "2026-12-20T21:48:11+00:00",
-     "score": 0.813,
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZUJGT0s5Q3AtYjVOYkw4TFVSbzFVd3RlRG5KMHdpS3JZR0o2RHVieEhiQzl3aHc4VXVoZVdUY1VwTmlQUUNwQXV3NUt3VDV2aXA5LTFoNnhkdlhabzJIU19ZT20welNNdU4zNjdEWEVuNW1uWG84SDB6RlJBT3U0dE1mN2ZYQWp6bndDYmVEbTJpMVZMcDRqdHpjUEhzMTVjYzVSMDBacXQ5MWY0cjBaSGlvVXVVQW9OZDlJdnZsQlJGYXFMVkRsVDFoeUZ1cm1fN0pF0gHYAUFVX3lxTE8yT05JNTJKVW5wejFvV1hEcmZ1WkZVVGo2blBjNzhDMjRkRjVQdVBTUXBwZm51Zi1CTzRVdExuY0VSallVR0t6MS1jUjRQSEg0d0ZlV3lVdy1aOFFPRWpyejduQkJfVndwVTF1SGlZMlFrdnNYa1dTbnpzc1NXNHFBZzNielYyRXZjaVBkM3ZudnpudmlReHVkVjFoOXVJMno1QkNpZGlBaXdic0hDelkyRHY0TlRhc2I2MGNscnBjaEh1dlJkVE5jVlp5blVaTjJDWF9oUU04Vg?oc=5",
+     "published": "2026-12-21T06:50:42+00:00",
+     "score": 0.787,
      "source": "Grok",
-     "title": "Elon Musk sued after family blames Grok AI over father's death - AffPapa",
+     "title": "Musk, SpaceX sued over claims Grok AI encouraged gambling, suicide | NewsNation Prime - NewsNation",
      "topics": [
       "ai"
      ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xazF4aUZaMExFbjJscmVwR1MwaC12U3FjanVSd3lVQ2VqTGNSUmV1bDJ5NkZoR0lpcnNtMXFLam5meGtWS0lxZlFQTC1XM3dQSUNXOXliRW15SVFobXk4VnhkZ25FQ2J5Y29fSFJsc3IyajYyTlE?oc=5",
-     "published": "2026-12-20T19:35:56+00:00",
-     "score": 0.751,
-     "source": "X",
-     "title": "X Money Opens to All U.S. Users With 6% APY, Challenging PayPal and Banks - BigGo Finance",
-     "topics": []
     },
     {
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmRJRmk3VnpENnEycTNyLXJkaGdLNV9tVTBpNTdsWDdhT3FJMXh2bVpUOWxiU1VWME5ockZ0bHZUWXluT2luR0tEVWhqQmVxYXFuWUdlc1g4ZDdCX0dpUWFocGZMNzM3U05GTE5jOHFaekRKQ3ZGeW1VTTlNVWpOWUZKX3VFZmEzejhLZ185WWM3RkV2ZHd6NFhQTFJxSmhETTZFYU92bmZrWkFmLTJJMw?oc=5",
@@ -642,28 +637,6 @@
      "topics": [
       "ai",
       "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PajZ2Nms4eWw0eTVzSElFblRHM1NZWWFBN2drWVV2UWtDX3gzOE9rYURPRGN2ZzdCQUxScFoxLXdULUlmaXBqckk5N2pfZDMwNVpPYm5BdGJsaEJnMXhrNHhOLUNWWWM?oc=5",
-     "published": "2026-12-18T14:39:06+00:00",
-     "score": 0.75,
-     "source": "Grok",
-     "title": "Elon Musk and SpaceX Sued Over Claims Grok Gave Man Betting and Suicide Guidance - International Business Times",
-     "topics": [
-      "ai",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBMFNsdk95MzdrZ0dRalJKVVJQVnJKWmQxZVBJOGJlNG1KRVNVVHl5OV9kMVZsaE9TVHVKUlVpY3hrSm9FNjlSZWItNGVCaFZsRUVLR2dfZWFjbHdaTUJ6TVhMVDNTOGxyT1RjUXktQUNhMzE5U2c?oc=5",
-     "published": "2026-12-17T21:25:00+00:00",
-     "score": 0.75,
-     "source": "Grok",
-     "title": "Elon Musk and SpaceX Sued: Grok Accused of Encouraging Gambling That Led to Mounting Debt and Providing Suicide Guidance - BigGo Finance",
-     "topics": [
-      "ai",
-      "money"
      ]
     },
     {
@@ -697,9 +670,41 @@
      "topics": [
       "neurotech"
      ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
+     "published": "2026-12-07T08:00:00+00:00",
+     "score": 0.75,
+     "source": "Neuralink",
+     "title": "FDA Approves Pivotal Clinical Trial for Neuralink\u2019s Brain-Computer Interface - SingularityHub",
+     "topics": [
+      "neurotech",
+      "regulatory"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFNvSHFoWWEzZ2lPUTNZRjl5V1dzb0NaeU9xQ1Y3SWhPeUIyU0FTZk1yQ3JablZxd2M2QkxkeGdiazRvZGw0ZTNNSnVORGw3OGRjWDFCOEZkTl9lRWVrS01WSlZURGc1azl6ekpocjJ4SmxubjBMQ2FYSkVIWUxxdUhMZ3V1MEFiaU8wUlpaMjlERGlocEhxaUlWN1ZVVjRuRjZUVVdkRQ?oc=5",
+     "published": "2026-12-10T08:00:00+00:00",
+     "score": 0.75,
+     "source": "Neuralink",
+     "title": "Neuralink Awarded $5.8 Million Texas Semiconductor Innovation Fund Grant - Texas Border Business",
+     "topics": [
+      "neurotech"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUnlQQjhaeTlRRkUyeUNtUnVEQ25lc3h3VDlpZEdiUTVwY0VzNUZGS19PZG9rNU9qVEJYTEpCNHJXWXhHRGs2RmIyMHRhMWtJR2lHRTNYZHNfLWVnTzhEdWpOWUJlVFJVckt3QzlGSVl5UEltcWItMTU1WndHWlJabDAtN0gxRkczUzhRYmFGTFMwMm9ibUoweVVCLURvb0RSMUpJejRWekJQanRRU09QMUViY29YOTI5VldjME12dDh5ZW1vTDEyOVpSak1HQllBdGV5ZW1DVGMtblE1aTZPZ1JqRThuX01UMTNZVU1hUUN3ZkRFV3lB?oc=5",
+     "published": "2026-12-02T08:00:00+00:00",
+     "score": 0.75,
+     "source": "Neuralink",
+     "title": "Elon Musk\u2019s Empire Expands as Neuralink Receives a Key FDA Approval for a Brain Implant Trial. What It Means for Investors. - Barchart.com",
+     "topics": [
+      "neurotech",
+      "regulatory"
+     ]
     }
    ]
   }
  },
- "fetched_at": "2026-12-21T04:33:10.986747+00:00"
+ "fetched_at": "2026-12-21T14:31:02.516428+00:00"
 }
