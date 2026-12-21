@@ -111,7 +111,7 @@
     19,
     10,
     19,
-    11
+    12
    ],
    "partial": [
     false,
@@ -136,32 +136,26 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-   "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
-   "lat": 19.597275,
-   "lon": 110.930753,
-   "mission": "SatNet LEO Group TBD?",
-   "mission_type": "Communications",
-   "name": "Long March 8A | SatNet LEO Group TBD?",
-   "net": "2026-12-21T00:40:00Z",
+   "description": "Details TBD.",
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_thumbnail_20240520155835.jpeg",
+   "lat": 40.969117,
+   "lon": 100.343333,
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "net": "2026-12-21T18:35:00Z",
    "net_precision": "HR",
-   "orbit": "LEO",
-   "pad": "Commercial LC-1",
-   "pad_location": "Wenchang Space Launch Site, People's Republic of China",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "rocket": "Long March 8A",
+   "orbit": "N/A",
+   "pad": "Launch Area 95A",
+   "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "provider": "ExPace",
+   "rocket": "Kuaizhou 11",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+   "url": "https://nextspaceflight.com/launches/details/ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": false,
-     "publisher": "ThatSpaceDogeGuy",
-     "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
@@ -186,6 +180,16 @@
    },
    {
     "count": 9,
+    "last_net": "2026-12-21T00:46:00Z",
+    "lat": 19.597275,
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "lon": 110.930753,
+    "name": "Commercial LC-1",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 9,
     "last_net": "2026-12-18T17:12:00Z",
     "lat": 38.8583,
     "location": "Taiyuan Satellite Launch Center, People's Republic of China",
@@ -201,16 +205,6 @@
     "location": "Wenchang Space Launch Site, People's Republic of China",
     "lon": 110.936481,
     "name": "Commercial LC-2",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 8,
-    "last_net": "2026-12-21T00:40:00Z",
-    "lat": 19.597275,
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "lon": 110.930753,
-    "name": "Commercial LC-1",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
@@ -256,16 +250,6 @@
    },
    {
     "count": 5,
-    "last_net": "2026-12-22T00:36:00Z",
-    "lat": 5.256319,
-    "location": "Guiana Space Centre, French Guiana",
-    "lon": -52.786838,
-    "name": "Ariane Launch Area 4",
-    "spacex": false,
-    "top_provider": "Arianespace"
-   },
-   {
-    "count": 5,
     "last_net": "2026-12-21T21:00:00Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
@@ -303,6 +287,16 @@
     "name": "Launch Complex 3 (LC-3/LA-1)",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 4,
+    "last_net": "2026-12-22T00:36:00Z",
+    "lat": 5.256319,
+    "location": "Guiana Space Centre, French Guiana",
+    "lon": -52.786838,
+    "name": "Ariane Launch Area 4",
+    "spacex": false,
+    "top_provider": "Arianespace"
    },
    {
     "count": 4,
@@ -646,6 +640,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
+    "lat": 19.597275,
+    "lon": 110.930753,
+    "mission": "SatNet LEO Group 32",
+    "mission_type": "Communications",
+    "name": "Long March 8A | SatNet LEO Group 32",
+    "net": "2026-12-21T00:46:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Commercial LC-1",
+    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "rocket": "Long March 8A",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
     "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -1943,28 +1959,6 @@
     "url": "https://nextspaceflight.com/launches/details/bf2c3027-a314-403e-a416-2bfd5d165ad1",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "97c6f5e1-299e-4652-b72d-9618ac047076",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-25",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-25",
-    "net": "2026-10-13T00:28:11Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/97c6f5e1-299e-4652-b72d-9618ac047076",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
@@ -1974,7 +1968,7 @@
    "spacex_share": 0.435,
    "window": {
     "from": "2026-04-30",
-    "to": "2026-12-19"
+    "to": "2026-12-21"
    }
   },
   "upcoming": [
@@ -1984,18 +1978,18 @@
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
     "lat": 19.597275,
     "lon": 110.930753,
-    "mission": "SatNet LEO Group TBD?",
+    "mission": "SatNet LEO Group 32",
     "mission_type": "Communications",
-    "name": "Long March 8A | SatNet LEO Group TBD?",
-    "net": "2026-12-21T00:40:00Z",
-    "net_precision": "HR",
+    "name": "Long March 8A | SatNet LEO Group 32",
+    "net": "2026-12-21T00:46:00Z",
+    "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Commercial LC-1",
     "pad_location": "Wenchang Space Launch Site, People's Republic of China",
     "provider": "China Aerospace Science and Technology Corporation",
     "rocket": "Long March 8A",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
     "webcast_live": false,
     "webcasts": [
@@ -2113,7 +2107,7 @@
     "mission": "LOX'd & Loaded (LOXSAT 1)",
     "mission_type": "Technology",
     "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-    "net": "2026-12-22T01:45:00Z",
+    "net": "2026-12-23T01:45:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Unknown Pad",
@@ -2491,5 +2485,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-20T23:09:45.319261+00:00"
+ "fetched_at": "2026-12-21T04:33:21.283766+00:00"
 }
