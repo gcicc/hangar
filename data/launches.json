@@ -181,8 +181,8 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 27,
-    "last_net": "2026-12-19T11:18:00Z",
+    "count": 28,
+    "last_net": "2027-01-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
     "lon": -80.57735736,
@@ -192,21 +192,21 @@
    },
    {
     "count": 9,
-    "last_net": "2026-12-21T00:46:00Z",
-    "lat": 19.597275,
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "lon": 110.930753,
-    "name": "Commercial LC-1",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 9,
     "last_net": "2026-12-18T17:12:00Z",
     "lat": 38.8583,
     "location": "Taiyuan Satellite Launch Center, People's Republic of China",
     "lon": 111.5802,
     "name": "Launch Complex 9A",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 8,
+    "last_net": "2026-12-21T00:46:00Z",
+    "lat": 19.597275,
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "lon": 110.930753,
+    "name": "Commercial LC-1",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
    },
@@ -242,7 +242,7 @@
    },
    {
     "count": 6,
-    "last_net": "2026-12-21T21:13:56Z",
+    "last_net": "2026-12-21T21:13:57Z",
     "lat": 25.99677,
     "location": "SpaceX Starbase, TX, USA",
     "lon": -97.15799,
@@ -432,16 +432,6 @@
    },
    {
     "count": 2,
-    "last_net": "2026-12-27T00:00:00Z",
-    "lat": 35.391667,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 119.598667,
-    "name": "Rizhao offshore launch location",
-    "spacex": false,
-    "top_provider": "Galactic Energy"
-   },
-   {
-    "count": 2,
     "last_net": "2026-10-02T03:54:00Z",
     "lat": 28.60822681,
     "location": "Kennedy Space Center, FL, USA",
@@ -459,6 +449,16 @@
     "name": "Yellow Sea (launch location 5)",
     "spacex": false,
     "top_provider": "Orienspace Technology"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-27T00:50:00Z",
+    "lat": 36.631333,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 121.198361,
+    "name": "Haiyang offshore launch location",
+    "spacex": false,
+    "top_provider": "China Rocket Co. Ltd."
    },
    {
     "count": 2,
@@ -542,6 +542,16 @@
    },
    {
     "count": 1,
+    "last_net": "2026-10-21T03:39:00Z",
+    "lat": 35.391667,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 119.598667,
+    "name": "Rizhao offshore launch location",
+    "spacex": false,
+    "top_provider": "Galactic Energy"
+   },
+   {
+    "count": 1,
     "last_net": "2026-10-07T03:25:00Z",
     "lat": 34.431867,
     "location": "Naro Space Center, South Korea",
@@ -579,16 +589,6 @@
     "name": "Launch Area 96B",
     "spacex": false,
     "top_provider": "LandSpace"
-   },
-   {
-    "count": 1,
-    "last_net": "2026-08-05T02:38:00Z",
-    "lat": 36.631333,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 121.198361,
-    "name": "Haiyang offshore launch location",
-    "spacex": false,
-    "top_provider": "China Rocket Co. Ltd."
    },
    {
     "count": 1,
@@ -651,7 +651,7 @@
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "mission_type": "Communications",
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:13:56Z",
+    "net": "2026-12-21T21:13:57Z",
     "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Orbital Launch Pad 2",
@@ -1975,34 +1975,6 @@
   },
   "upcoming": [
    {
-    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_thumbnail_20251206093108.jpeg",
-    "lat": 19.597275,
-    "lon": 110.930753,
-    "mission": "SatNet LEO Group 32",
-    "mission_type": "Communications",
-    "name": "Long March 8A | SatNet LEO Group 32",
-    "net": "2026-12-21T00:46:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Commercial LC-1",
-    "pad_location": "Wenchang Space Launch Site, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 8A",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": false,
-      "publisher": "ThatSpaceDogeGuy",
-      "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ"
-     }
-    ]
-   },
-   {
     "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
     "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_1a_lau_image_thumbnail_20251206092920.jpeg",
@@ -2033,7 +2005,7 @@
     "mission": "Starlink Group 31-3 (Starship Flight 16)",
     "mission_type": "Communications",
     "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:13:56Z",
+    "net": "2026-12-21T21:13:57Z",
     "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Orbital Launch Pad 2",
@@ -2178,6 +2150,28 @@
     "webcasts": []
    },
    {
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "BlackSky Gen-3 7",
+    "mission_type": "Earth Science",
+    "name": "Electron | BlackSky Gen-3 7",
+    "net": "2026-12-26T05:15:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "TBC",
+    "status_name": "To Be Confirmed",
+    "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
     "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
@@ -2222,23 +2216,23 @@
     "webcasts": []
    },
    {
-    "description": "Details TBD.",
+    "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
     "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
-    "lat": 35.391667,
-    "lon": 119.598667,
-    "mission": "Unknown Payload",
-    "mission_type": "Unknown",
-    "name": "Smart Dragon 3 | Unknown Payload",
-    "net": "2026-12-27T00:00:00Z",
+    "lat": 36.631333,
+    "lon": 121.198361,
+    "mission": "Geely Constellation Group 07?",
+    "mission_type": "Communications",
+    "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+    "net": "2026-12-27T00:50:00Z",
     "net_precision": "HR",
-    "orbit": "N/A",
-    "pad": "Rizhao offshore launch location",
+    "orbit": "LEO",
+    "pad": "Haiyang offshore launch location",
     "pad_location": "Haiyang Oriental Spaceport",
     "provider": "China Rocket Co. Ltd.",
     "rocket": "Smart Dragon 3",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/fa12ae06-9a43-447b-836b-977e5a3fdc97",
     "webcast_live": false,
     "webcasts": []
@@ -2330,28 +2324,6 @@
       "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
      }
     ]
-   },
-   {
-    "description": "BlackSky Gen-3 Earth-imaging satellites",
-    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "BlackSky Gen-3 7",
-    "mission_type": "Earth Science",
-    "name": "Electron | BlackSky Gen-3 7",
-    "net": "2026-12-31T00:00:00Z",
-    "net_precision": "Q4",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "webcast_live": false,
-    "webcasts": []
    },
    {
     "description": "Second test launch of CASC/SAST\u2019s Long March 12A rocket. Payload identities are TBD.",
@@ -2484,8 +2456,30 @@
     "url": "https://nextspaceflight.com/launches/details/0d6ad64c-3aed-4041-b095-e1d951bc6d29",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 28.56194122,
+    "lon": -80.57735736,
+    "mission": "Amazon Leo (LF-05)",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    "net": "2027-01-31T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 40",
+    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-21T22:52:18.010045+00:00"
+ "fetched_at": "2026-12-22T05:53:29.429761+00:00"
 }

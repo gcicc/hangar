@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 123,
+  "last_seen": "2026-12-22",
+  "times_seen": 124,
   "outlets": [
    "Autonomy",
    "Production"
@@ -35,8 +35,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 73,
+  "last_seen": "2026-12-22",
+  "times_seen": 74,
   "outlets": [
    "Autonomy",
    "Production"
@@ -56,8 +56,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 198,
+  "last_seen": "2026-12-22",
+  "times_seen": 199,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -78,8 +78,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 204,
+  "last_seen": "2026-12-22",
+  "times_seen": 205,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -100,8 +100,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 177,
+  "last_seen": "2026-12-22",
+  "times_seen": 178,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 121,
+  "last_seen": "2026-12-22",
+  "times_seen": 122,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -142,10 +142,135 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 105,
+  "last_seen": "2026-12-22",
+  "times_seen": 106,
   "outlets": [
    "Optimus"
+  ]
+ },
+ {
+  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+  "first_seen": "2026-12-05",
+  "topics": [
+   "autonomy",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 44,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
+  "entity": "Tesla",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
+  "first_seen": "2026-09-06",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 273,
+  "outlets": [
+   "Optimus",
+   "Optimus Features"
+  ]
+ },
+ {
+  "statement": "Tesla will phase out Cybertruck production next year, Musk says - Los Angeles Times",
+  "entity": "Tesla",
+  "horizon_phrase": "next year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Production",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3MwNzZJT3k1V09xNUxodERwTXlmcGlKNWFJSzV5T1BlZGxkb1drTjVIZnNRY0RxU001cjBnZ0hTXzJoMlZnSlA3Mm8xQVBhWEliX0NabW5FOVAyR0ROckJVX2YzV2diLWV6bFVKMWFsVC1xM2N4SWU5bUtmYnFMbTNyYXFxNjRWaDhrYjBXQ1Q2YzBZUnpxVGhCc2g0LUtQNUxUUmdjR3FBUHo5eDI2aFlR?oc=5",
+  "first_seen": "2026-11-06",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 37,
+  "outlets": [
+   "Production"
+  ]
+ },
+ {
+  "statement": "Musk Backs Forecast of Optimus Robots Cleaning Tesla Cybercabs Next Year - Electric Vehicles",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmNmTG5la3FLWVViVFJRNHF6SThscERuSzdsTUl3MDVfSjJpaWJzZEY4b1RTaTlxTGpyTkd0OWFFNmpsdHFCY0pjMzRnTHlsUndfa3hSSkt0TnZoSjE1Vi1EeHVhMzVkTGp0amJOOTdiRTZsT2RLRmJhak5aNVBhSHdvVnA4TEVGZlRzSkJUNlpkdHh6UHYzaDMyNE1UV2lNaDJFVkE2V3AzUUlv?oc=5",
+  "first_seen": "2026-12-16",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 23,
+  "outlets": [
+   "Autonomy",
+   "Optimus"
+  ]
+ },
+ {
+  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
+  "entity": "Starlink",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
+  "first_seen": "2026-11-13",
+  "topics": [
+   "starlink",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 39,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 11,
+  "outlets": [
+   "TSLA"
   ]
  },
  {
@@ -168,27 +293,6 @@
    "Humanoids",
    "Optimus",
    "TSLA"
-  ]
- },
- {
-  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-  "first_seen": "2026-12-05",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 43,
-  "outlets": [
-   "Autonomy"
   ]
  },
  {
@@ -234,69 +338,6 @@
   ]
  },
  {
-  "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
-  "entity": "Tesla",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHpreThLR3FVa1J6bWtuNmg3MXNHVUFqT1BaSzJMdTJvVTlPdHVKTHBpOUtKUklMTlA2ak9YbklTaTZRZUZ6NDdCS3llSlN2MWNXWmgtbmY2Yy1ydmlVRVRRWmxXWlhrbVNaUzF3TjUyTGZMVmprQVctbzlLZl9XY0JIZWdvUQ?oc=5",
-  "first_seen": "2026-09-06",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 272,
-  "outlets": [
-   "Optimus",
-   "Optimus Features"
-  ]
- },
- {
-  "statement": "Tesla will phase out Cybertruck production next year, Musk says - Los Angeles Times",
-  "entity": "Tesla",
-  "horizon_phrase": "next year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3MwNzZJT3k1V09xNUxodERwTXlmcGlKNWFJSzV5T1BlZGxkb1drTjVIZnNRY0RxU001cjBnZ0hTXzJoMlZnSlA3Mm8xQVBhWEliX0NabW5FOVAyR0ROckJVX2YzV2diLWV6bFVKMWFsVC1xM2N4SWU5bUtmYnFMbTNyYXFxNjRWaDhrYjBXQ1Q2YzBZUnpxVGhCc2g0LUtQNUxUUmdjR3FBUHo5eDI2aFlR?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 36,
-  "outlets": [
-   "Production"
-  ]
- },
- {
-  "statement": "Musk Backs Forecast of Optimus Robots Cleaning Tesla Cybercabs Next Year - Electric Vehicles",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmNmTG5la3FLWVViVFJRNHF6SThscERuSzdsTUl3MDVfSjJpaWJzZEY4b1RTaTlxTGpyTkd0OWFFNmpsdHFCY0pjMzRnTHlsUndfa3hSSkt0TnZoSjE1Vi1EeHVhMzVkTGp0amJOOTdiRTZsT2RLRmJhak5aNVBhSHdvVnA4TEVGZlRzSkJUNlpkdHh6UHYzaDMyNE1UV2lNaDJFVkE2V3AzUUlv?oc=5",
-  "first_seen": "2026-12-16",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 22,
-  "outlets": [
-   "Autonomy",
-   "Optimus"
-  ]
- },
- {
   "statement": "Elon Musk Pledges One SpaceX Share To Every U.S. Child In 2027 - Forbes",
   "entity": "Musk",
   "horizon_phrase": "In 2027",
@@ -332,27 +373,6 @@
   "primary": false,
   "last_seen": "2026-12-21",
   "times_seen": 14,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
-  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
-  "entity": "Starlink",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
-  "first_seen": "2026-11-13",
-  "topics": [
-   "starlink",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 38,
   "outlets": [
    "Starlink"
   ]
@@ -398,26 +418,6 @@
   "times_seen": 1,
   "outlets": [
    "Starlink"
-  ]
- },
- {
-  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 10,
-  "outlets": [
-   "TSLA"
   ]
  },
  {
