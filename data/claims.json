@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 124,
+  "times_seen": 125,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 74,
+  "times_seen": 75,
   "outlets": [
    "Autonomy",
    "Production"
@@ -57,7 +57,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 199,
+  "times_seen": 200,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 205,
+  "times_seen": 206,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 178,
+  "times_seen": 179,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 122,
+  "times_seen": 123,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -143,7 +143,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 106,
+  "times_seen": 107,
   "outlets": [
    "Optimus"
   ]
@@ -185,7 +185,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 273,
+  "times_seen": 274,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -206,7 +206,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 37,
+  "times_seen": 38,
   "outlets": [
    "Production"
   ]
@@ -226,7 +226,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 23,
+  "times_seen": 24,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -248,7 +248,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 39,
+  "times_seen": 40,
   "outlets": [
    "Starlink"
   ]
@@ -268,7 +268,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 11,
+  "times_seen": 12,
   "outlets": [
    "TSLA"
   ]
@@ -287,12 +287,55 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 101,
+  "last_seen": "2026-12-22",
+  "times_seen": 102,
   "outlets": [
    "Humanoids",
    "Optimus",
    "TSLA"
+  ]
+ },
+ {
+  "statement": "Elon Musk Pledges One SpaceX Share To Every U.S. Child In 2027 - Forbes",
+  "entity": "Musk",
+  "horizon_phrase": "In 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Musk",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczNhSE5XRGplLWhrSVNCYlo4WjJkQks0cEg0NWNubjNUaHNlZUpabFZJUlBVY2NlWXhQU0otczBGUFV2bVRwUEM5R1FadnZnWENSWXlmMDdIX2c4Z0FtWXlseDZVZ0xPTExsT2N6UVhfSVlXOWdZY3JIekctc2l5MlFIYkNaWlRDTENOUGtjY2o4Si1vYXpVRjdEZzd0dDBnSWVmSkFHbUoyOFItcUpGX1JxVFlHSFhqZThCbFphN3VJZjdmMnln?oc=5",
+  "first_seen": "2026-12-17",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 21,
+  "outlets": [
+   "Musk"
+  ]
+ },
+ {
+  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
+  "entity": "Tesla",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 18,
+  "outlets": [
+   "Autonomy",
+   "Optimus",
+   "Humanoids"
   ]
  },
  {
@@ -338,26 +381,6 @@
   ]
  },
  {
-  "statement": "Elon Musk Pledges One SpaceX Share To Every U.S. Child In 2027 - Forbes",
-  "entity": "Musk",
-  "horizon_phrase": "In 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Musk",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczNhSE5XRGplLWhrSVNCYlo4WjJkQks0cEg0NWNubjNUaHNlZUpabFZJUlBVY2NlWXhQU0otczBGUFV2bVRwUEM5R1FadnZnWENSWXlmMDdIX2c4Z0FtWXlseDZVZ0xPTExsT2N6UVhfSVlXOWdZY3JIekctc2l5MlFIYkNaWlRDTENOUGtjY2o4Si1vYXpVRjdEZzd0dDBnSWVmSkFHbUoyOFItcUpGX1JxVFlHSFhqZThCbFphN3VJZjdmMnln?oc=5",
-  "first_seen": "2026-12-17",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 20,
-  "outlets": [
-   "Musk"
-  ]
- },
- {
   "statement": "Ukraine plans to use Starlink alternative provided by Europe next year - Gwara Media",
   "entity": "Starlink",
   "horizon_phrase": "next year",
@@ -375,29 +398,6 @@
   "times_seen": 14,
   "outlets": [
    "Starlink"
-  ]
- },
- {
-  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
-  "entity": "Tesla",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
-  "first_seen": "2026-12-04",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 17,
-  "outlets": [
-   "Autonomy",
-   "Optimus",
-   "Humanoids"
   ]
  },
  {
