@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 125,
+  "times_seen": 126,
   "outlets": [
    "Autonomy",
    "Production"
@@ -57,7 +57,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 200,
+  "times_seen": 201,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 206,
+  "times_seen": 207,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 179,
+  "times_seen": 180,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 123,
+  "times_seen": 124,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -143,7 +143,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 107,
+  "times_seen": 108,
   "outlets": [
    "Optimus"
   ]
@@ -164,7 +164,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 44,
+  "times_seen": 45,
   "outlets": [
    "Autonomy"
   ]
@@ -185,7 +185,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 274,
+  "times_seen": 275,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -226,7 +226,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 24,
+  "times_seen": 25,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -248,7 +248,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 40,
+  "times_seen": 41,
   "outlets": [
    "Starlink"
   ]
@@ -268,7 +268,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 12,
+  "times_seen": 13,
   "outlets": [
    "TSLA"
   ]
@@ -288,7 +288,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 102,
+  "times_seen": 103,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -310,7 +310,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 21,
+  "times_seen": 22,
   "outlets": [
    "Musk"
   ]
@@ -331,11 +331,32 @@
   ],
   "primary": false,
   "last_seen": "2026-12-22",
-  "times_seen": 18,
+  "times_seen": 19,
   "outlets": [
    "Autonomy",
    "Optimus",
    "Humanoids"
+  ]
+ },
+ {
+  "statement": "SpaceX Targets Near-Gigabit Starlink Speeds in 2027 Following Starship V3 Deployments - SatNews Publishers",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlU5NE9xT1NHVHNoWWJjUS1lWTY0SGxKeS14a2lCSS1hWmRpN1JqMU9rUGMzdVFlWHIwbTBUTTNNVWJxd3ZUTHdGSmdQRHkwNVItajNxUUF4TWpvMW5UNW5SWlI4WU1qcmtyYk9oTXdjWEpxT0UzcEhhUVljWEl0RURaM1VWZlpWZUkxLUJZSE9POWhmZHh1U25yWElBS1BURmpjSzBWRkJqQ2YyUVFpOWwzSDdTTHJW?oc=5",
+  "first_seen": "2026-12-22",
+  "topics": [
+   "starship",
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-22",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
   ]
  },
  {
@@ -2428,27 +2449,6 @@
   "times_seen": 16,
   "outlets": [
    "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla Ships First Mass-Production Optimus Robots; Musk Says External Supply by Late 2027 - BigGo Finance",
-  "entity": "Tesla",
-  "horizon_phrase": "by Late 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBONTBoTHF1azRPWGtTMXNmeGZrMTlRMEh5YUU5NkVDRTdwZUk4Yko4NUtRWXdJRDRTVlZZU3o4cUNxZ2ZPTkl2YWE3dGNqNHFyZXo2LXlQTS1jeTlORDFYNncxSmtacWV6bGlDMFhUb2s2eE03THc?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-25",
-  "times_seen": 18,
-  "outlets": [
-   "Optimus"
   ]
  }
 ]
