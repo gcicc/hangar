@@ -140,7 +140,7 @@
    "mission": "Starlink Group 15-21",
    "mission_type": "Communications",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T22:49:25Z",
+   "net": "2026-12-23T23:08:47Z",
    "net_precision": "SEC",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
@@ -2021,7 +2021,7 @@
     "mission": "Starlink Group 15-21",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-23T22:49:25Z",
+    "net": "2026-12-23T23:08:47Z",
     "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
@@ -2073,28 +2073,6 @@
     "webcasts": []
    },
    {
-    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.260881,
-    "lon": 177.865826,
-    "mission": "BlackSky Gen-3 7",
-    "mission_type": "Earth Science",
-    "name": "Electron | BlackSky Gen-3 7",
-    "net": "2026-12-26T05:15:00Z",
-    "net_precision": "HR",
-    "orbit": "LEO",
-    "pad": "Unknown Pad",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
-    "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-    "webcast_live": false,
-    "webcasts": []
-   },
-   {
     "description": "Details TBD.",
     "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
@@ -2113,6 +2091,28 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "BlackSky Gen-3 7",
+    "mission_type": "Earth Science",
+    "name": "Electron | BlackSky Gen-3 7",
+    "net": "2026-12-26T12:45:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2492,5 +2492,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T17:04:38.711369+00:00"
+ "fetched_at": "2026-12-23T22:39:46.930878+00:00"
 }
