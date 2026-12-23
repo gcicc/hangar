@@ -109,7 +109,7 @@
     19,
     10,
     19,
-    13
+    14
    ],
    "partial": [
     false,
@@ -132,30 +132,36 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
-   "lat": 62.925556,
-   "lon": 40.577778,
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "mission_type": "Government/Top Secret",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "net_precision": "DAY",
-   "orbit": "Elliptical",
-   "pad": "Unknown Pad",
-   "pad_location": "Plesetsk Cosmodrome, Russian Federation",
-   "provider": "Russian Space Forces",
-   "rocket": "Soyuz 2.1b Fregat",
+   "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+   "lat": -39.262833,
+   "lon": 177.864469,
+   "mission": "LOX'd & Loaded (LOXSAT 1)",
+   "mission_type": "Technology",
+   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+   "net": "2026-12-23T04:45:00Z",
+   "net_precision": "MIN",
+   "orbit": "LEO",
+   "pad": "Rocket Lab Launch Complex 1B",
+   "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/82949491-5117-4e7c-8d48-10304d2868ca",
+   "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "Rocket Lab",
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+    }
+   ]
   },
   "pads": [
    {
-    "count": 57,
+    "count": 56,
     "last_net": "2027-01-03T08:50:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -165,7 +171,7 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 28,
+    "count": 29,
     "last_net": "2027-01-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -206,7 +212,7 @@
    },
    {
     "count": 8,
-    "last_net": "2026-12-23T01:45:00Z",
+    "last_net": "2026-12-23T04:45:00Z",
     "lat": -39.262833,
     "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "lon": 177.864469,
@@ -226,16 +232,6 @@
    },
    {
     "count": 6,
-    "last_net": "2026-12-21T21:13:57Z",
-    "lat": 25.99677,
-    "location": "SpaceX Starbase, TX, USA",
-    "lon": -97.15799,
-    "name": "Orbital Launch Pad 2",
-    "spacex": true,
-    "top_provider": "SpaceX"
-   },
-   {
-    "count": 6,
     "last_net": "2026-12-26T11:40:00Z",
     "lat": 40.960482,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -243,6 +239,16 @@
     "name": "Launch Area 94 (SLS-2 / 603)",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 5,
+    "last_net": "2026-12-21T21:13:57Z",
+    "lat": 25.99677,
+    "location": "SpaceX Starbase, TX, USA",
+    "lon": -97.15799,
+    "name": "Orbital Launch Pad 2",
+    "spacex": true,
+    "top_provider": "SpaceX"
    },
    {
     "count": 5,
@@ -363,6 +369,16 @@
     "name": "Ariane Launch Area 1 (ELV)",
     "spacex": false,
     "top_provider": "Avio S.p.A"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-22T21:00:00Z",
+    "lat": 62.925556,
+    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "lon": 40.577778,
+    "name": "Unknown Pad",
+    "spacex": false,
+    "top_provider": "Russian Space Forces"
    },
    {
     "count": 2,
@@ -606,16 +622,6 @@
    },
    {
     "count": 1,
-    "last_net": "2026-12-22T21:00:00Z",
-    "lat": 62.925556,
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "lon": 40.577778,
-    "name": "Unknown Pad",
-    "spacex": false,
-    "top_provider": "Russian Space Forces"
-   },
-   {
-    "count": 1,
     "last_net": "2027-01-22T06:00:00Z",
     "lat": 33.544224,
     "location": "Spaceport Kii, Japan",
@@ -636,6 +642,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
+    "lat": 62.925556,
+    "lon": 40.577778,
+    "mission": "Kosmos (EKS 7/Tundra 7?)",
+    "mission_type": "Government/Top Secret",
+    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+    "net": "2026-12-22T21:00:00Z",
+    "net_precision": "DAY",
+    "orbit": "Elliptical",
+    "pad": "Unknown Pad",
+    "pad_location": "Plesetsk Cosmodrome, Russian Federation",
+    "provider": "Russian Space Forces",
+    "rocket": "Soyuz 2.1b Fregat",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/82949491-5117-4e7c-8d48-10304d2868ca",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
     "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -1933,79 +1961,19 @@
     "url": "https://nextspaceflight.com/launches/details/69ebbcd2-b257-4070-9ef9-21e7d1f8a883",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne pl",
-    "id": "df88cfbf-f504-4e11-8370-e33dd6280b5b",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "USSF-481",
-    "mission_type": "Government/Top Secret",
-    "name": "Falcon 9 Block 5 | USSF-481",
-    "net": "2026-10-16T00:01:05Z",
-    "net_precision": "SEC",
-    "orbit": "PO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/df88cfbf-f504-4e11-8370-e33dd6280b5b",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 87,
-   "spacex_share": 0.435,
+   "spacex_sampled": 86,
+   "spacex_share": 0.43,
    "window": {
-    "from": "2026-05-03",
-    "to": "2026-12-21"
+    "from": "2026-05-06",
+    "to": "2026-12-22"
    }
   },
   "upcoming": [
-   {
-    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately",
-    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-    "lat": 25.99677,
-    "lon": -97.15799,
-    "mission": "Starlink Group 31-3 (Starship Flight 16)",
-    "mission_type": "Communications",
-    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-    "net": "2026-12-21T21:13:57Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Orbital Launch Pad 2",
-    "pad_location": "SpaceX Starbase, TX, USA",
-    "provider": "SpaceX",
-    "rocket": "Starship V3",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/82873f6f-dc68-46bd-a3cb-456a3871ed27",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
-     },
-     {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=7A95TdC6PCg"
-     }
-    ]
-   },
    {
     "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
     "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -2037,7 +2005,7 @@
     "mission": "LOX'd & Loaded (LOXSAT 1)",
     "mission_type": "Technology",
     "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-    "net": "2026-12-23T01:45:00Z",
+    "net": "2026-12-23T04:45:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Rocket Lab Launch Complex 1B",
@@ -2048,7 +2016,13 @@
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "Rocket Lab",
+      "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+     }
+    ]
    },
    {
     "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
@@ -2472,8 +2446,30 @@
     "url": "https://nextspaceflight.com/launches/details/c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+    "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 28.56194122,
+    "lon": -80.57735736,
+    "mission": "Amazon Leo (LF-06)",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+    "net": "2027-01-31T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 40",
+    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/602dd99f-c8da-43cb-b984-424ce57a50de",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-22T20:16:00.419212+00:00"
+ "fetched_at": "2026-12-23T01:59:17.844747+00:00"
 }
