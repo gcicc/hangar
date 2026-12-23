@@ -242,72 +242,72 @@
   "superchargers": {
    "by_status": {
     "CLOSED_PERM": 361,
-    "CLOSED_TEMP": 41,
-    "CONSTRUCTION": 335,
-    "EXPANDING": 25,
-    "OPEN": 9263,
-    "PERMIT": 176,
-    "PLAN": 1235,
+    "CLOSED_TEMP": 47,
+    "CONSTRUCTION": 303,
+    "EXPANDING": 24,
+    "OPEN": 9318,
+    "PERMIT": 179,
+    "PLAN": 1248,
     "VOTING": 151
    },
    "clusters": [
     {
-     "lat": 30.64,
-     "lon": 120.616,
+     "lat": 30.641,
+     "lon": 120.612,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 877,
-     "stalls": 4536
+     "sites": 879,
+     "stalls": 4543
     },
     {
-     "lat": 40.204,
-     "lon": -75.127,
+     "lat": 40.206,
+     "lon": -75.126,
      "regions": [
       "North America"
      ],
-     "sites": 449,
-     "stalls": 4872
+     "sites": 451,
+     "stalls": 4896
     },
     {
-     "lat": 35.118,
-     "lon": -119.344,
+     "lat": 35.114,
+     "lon": -119.342,
      "regions": [
       "North America"
      ],
-     "sites": 357,
-     "stalls": 6440
+     "sites": 358,
+     "stalls": 6448
     },
     {
-     "lat": 23.136,
-     "lon": 113.833,
+     "lat": 23.146,
+     "lon": 113.837,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 280,
-     "stalls": 1613
+     "sites": 281,
+     "stalls": 1616
     },
     {
-     "lat": 39.45,
-     "lon": 116.024,
+     "lat": 39.441,
+     "lon": 116.027,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 246,
-     "stalls": 1466
+     "sites": 249,
+     "stalls": 1475
     },
     {
-     "lat": 38.506,
-     "lon": -121.457,
+     "lat": 38.499,
+     "lon": -121.444,
      "regions": [
       "North America"
      ],
-     "sites": 229,
-     "stalls": 3169
+     "sites": 231,
+     "stalls": 3197
     },
     {
-     "lat": 49.693,
-     "lon": 9.805,
+     "lat": 49.686,
+     "lon": 9.799,
      "regions": [
       "Europe"
      ],
@@ -315,13 +315,13 @@
      "stalls": 2756
     },
     {
-     "lat": 24.641,
-     "lon": 119.904,
+     "lat": 24.631,
+     "lon": 119.914,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 214,
-     "stalls": 1138
+     "sites": 217,
+     "stalls": 1159
     },
     {
      "lat": 30.082,
@@ -333,6 +333,15 @@
      "stalls": 936
     },
     {
+     "lat": 30.009,
+     "lon": 114.781,
+     "regions": [
+      "Asia Pacific"
+     ],
+     "sites": 185,
+     "stalls": 803
+    },
+    {
      "lat": 34.314,
      "lon": -116.059,
      "regions": [
@@ -342,49 +351,40 @@
      "stalls": 3318
     },
     {
-     "lat": 30.007,
-     "lon": 114.794,
-     "regions": [
-      "Asia Pacific"
-     ],
-     "sites": 183,
-     "stalls": 797
-    },
-    {
-     "lat": 50.743,
-     "lon": 0.107,
+     "lat": 50.754,
+     "lon": 0.097,
      "regions": [
       "Europe"
      ],
-     "sites": 164,
-     "stalls": 1976
+     "sites": 166,
+     "stalls": 2026
     },
     {
-     "lat": 50.627,
-     "lon": 5.305,
+     "lat": 50.612,
+     "lon": 5.316,
      "regions": [
       "Europe"
      ],
-     "sites": 152,
-     "stalls": 2371
+     "sites": 153,
+     "stalls": 2379
     },
     {
-     "lat": 34.559,
-     "lon": -84.94,
+     "lat": 34.578,
+     "lon": -84.926,
      "regions": [
       "North America"
      ],
-     "sites": 146,
-     "stalls": 1950
+     "sites": 148,
+     "stalls": 1966
     },
     {
-     "lat": 35.287,
-     "lon": -80.054,
+     "lat": 35.299,
+     "lon": -80.041,
      "regions": [
       "North America"
      ],
-     "sites": 145,
-     "stalls": 1734
+     "sites": 144,
+     "stalls": 1726
     },
     {
      "lat": 35.01,
@@ -396,22 +396,22 @@
      "stalls": 576
     },
     {
-     "lat": 29.184,
-     "lon": -81.55,
-     "regions": [
-      "North America"
-     ],
-     "sites": 129,
-     "stalls": 1455
-    },
-    {
-     "lat": 35.352,
-     "lon": 119.433,
+     "lat": 35.349,
+     "lon": 119.412,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 128,
-     "stalls": 513
+     "sites": 131,
+     "stalls": 522
+    },
+    {
+     "lat": 29.166,
+     "lon": -81.56,
+     "regions": [
+      "North America"
+     ],
+     "sites": 131,
+     "stalls": 1487
     },
     {
      "lat": 39.908,
@@ -423,22 +423,22 @@
      "stalls": 1113
     },
     {
-     "lat": 22.311,
-     "lon": 113.968,
+     "lat": 22.312,
+     "lon": 113.958,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 122,
-     "stalls": 643
+     "sites": 117,
+     "stalls": 631
     },
     {
-     "lat": 45.705,
-     "lon": 9.817,
+     "lat": 45.685,
+     "lon": 9.83,
      "regions": [
       "Europe"
      ],
-     "sites": 113,
-     "stalls": 1357
+     "sites": 114,
+     "stalls": 1365
     },
     {
      "lat": 40.449,
@@ -450,13 +450,13 @@
      "stalls": 1222
     },
     {
-     "lat": 45.202,
-     "lon": 5.261,
+     "lat": 45.219,
+     "lon": 5.277,
      "regions": [
       "Europe"
      ],
-     "sites": 112,
-     "stalls": 1753
+     "sites": 113,
+     "stalls": 1785
     },
     {
      "lat": 40.772,
@@ -468,6 +468,15 @@
      "stalls": 1261
     },
     {
+     "lat": 34.032,
+     "lon": -96.25,
+     "regions": [
+      "North America"
+     ],
+     "sites": 104,
+     "stalls": 1163
+    },
+    {
      "lat": 26.284,
      "lon": -80.596,
      "regions": [
@@ -477,31 +486,22 @@
      "stalls": 1352
     },
     {
-     "lat": 34.056,
-     "lon": -96.242,
-     "regions": [
-      "North America"
-     ],
-     "sites": 102,
-     "stalls": 1127
-    },
-    {
-     "lat": 59.972,
-     "lon": 10.074,
+     "lat": 59.926,
+     "lon": 10.108,
      "regions": [
       "Europe"
      ],
-     "sites": 95,
+     "sites": 96,
      "stalls": 1786
     },
     {
-     "lat": 30.432,
-     "lon": -95.794,
+     "lat": 30.425,
+     "lon": -95.793,
      "regions": [
       "North America"
      ],
-     "sites": 92,
-     "stalls": 1304
+     "sites": 93,
+     "stalls": 1320
     },
     {
      "lat": 34.463,
@@ -513,6 +513,15 @@
      "stalls": 390
     },
     {
+     "lat": 54.857,
+     "lon": 10.203,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 84,
+     "stalls": 1328
+    },
+    {
      "lat": 35.686,
      "lon": 139.475,
      "regions": [
@@ -522,13 +531,13 @@
      "stalls": 419
     },
     {
-     "lat": 54.854,
-     "lon": 10.202,
+     "lat": 43.811,
+     "lon": -79.663,
      "regions": [
-      "Europe"
+      "North America"
      ],
-     "sites": 83,
-     "stalls": 1316
+     "sites": 81,
+     "stalls": 1046
     },
     {
      "lat": 36.802,
@@ -538,15 +547,6 @@
      ],
      "sites": 81,
      "stalls": 559
-    },
-    {
-     "lat": 43.815,
-     "lon": -79.663,
-     "regions": [
-      "North America"
-     ],
-     "sites": 80,
-     "stalls": 1026
     },
     {
      "lat": 44.444,
@@ -576,13 +576,13 @@
      "stalls": 768
     },
     {
-     "lat": 44.128,
-     "lon": -70.796,
+     "lat": 44.116,
+     "lon": -70.806,
      "regions": [
       "North America"
      ],
-     "sites": 72,
-     "stalls": 700
+     "sites": 73,
+     "stalls": 708
     },
     {
      "lat": 45.247,
@@ -612,13 +612,22 @@
      "stalls": 857
     },
     {
-     "lat": 30.081,
-     "lon": -84.039,
+     "lat": 30.087,
+     "lon": -84.086,
      "regions": [
       "North America"
      ],
+     "sites": 68,
+     "stalls": 740
+    },
+    {
+     "lat": 49.602,
+     "lon": 14.668,
+     "regions": [
+      "Europe"
+     ],
      "sites": 67,
-     "stalls": 736
+     "stalls": 714
     },
     {
      "lat": 25.365,
@@ -630,31 +639,22 @@
      "stalls": 264
     },
     {
-     "lat": 49.6,
-     "lon": 14.688,
+     "lat": 53.631,
+     "lon": -1.446,
      "regions": [
       "Europe"
      ],
-     "sites": 66,
-     "stalls": 708
+     "sites": 64,
+     "stalls": 659
     },
     {
-     "lat": 53.637,
-     "lon": -1.416,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 62,
-     "stalls": 603
-    },
-    {
-     "lat": 39.801,
-     "lon": -105.122,
+     "lat": 39.798,
+     "lon": -105.151,
      "regions": [
       "North America"
      ],
-     "sites": 61,
-     "stalls": 615
+     "sites": 62,
+     "stalls": 619
     },
     {
      "lat": 41.977,
@@ -684,22 +684,22 @@
      "stalls": 629
     },
     {
-     "lat": 45.794,
-     "lon": 14.757,
+     "lat": 45.808,
+     "lon": 14.741,
      "regions": [
       "Europe"
      ],
-     "sites": 54,
-     "stalls": 533
+     "sites": 55,
+     "stalls": 541
     },
     {
-     "lat": 23.95,
-     "lon": 109.564,
+     "lat": 23.928,
+     "lon": 109.543,
      "regions": [
       "Asia Pacific"
      ],
-     "sites": 53,
-     "stalls": 215
+     "sites": 54,
+     "stalls": 218
     },
     {
      "lat": 39.556,
@@ -756,22 +756,22 @@
      "stalls": 246
     },
     {
-     "lat": 39.989,
-     "lon": -110.881,
-     "regions": [
-      "North America"
-     ],
-     "sites": 47,
-     "stalls": 465
-    },
-    {
-     "lat": -34.323,
-     "lon": 150.415,
+     "lat": -34.36,
+     "lon": 150.43,
      "regions": [
       "Asia Pacific"
      ],
      "sites": 45,
-     "stalls": 378
+     "stalls": 389
+    },
+    {
+     "lat": 39.933,
+     "lon": -110.838,
+     "regions": [
+      "North America"
+     ],
+     "sites": 45,
+     "stalls": 453
     },
     {
      "lat": 20.607,
@@ -783,13 +783,13 @@
      "stalls": 210
     },
     {
-     "lat": 43.845,
-     "lon": -89.455,
+     "lat": 43.816,
+     "lon": -89.42,
      "regions": [
       "North America"
      ],
-     "sites": 42,
-     "stalls": 375
+     "sites": 43,
+     "stalls": 383
     },
     {
      "lat": 45.037,
@@ -810,6 +810,15 @@
      "stalls": 229
     },
     {
+     "lat": 59.854,
+     "lon": 15.105,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 40,
+     "stalls": 658
+    },
+    {
      "lat": 60.405,
      "lon": 6.239,
      "regions": [
@@ -828,13 +837,13 @@
      "stalls": 374
     },
     {
-     "lat": 59.846,
-     "lon": 15.164,
+     "lat": 40.083,
+     "lon": -4.458,
      "regions": [
       "Europe"
      ],
      "sites": 38,
-     "stalls": 634
+     "stalls": 430
     },
     {
      "lat": 39.555,
@@ -846,15 +855,6 @@
      "stalls": 432
     },
     {
-     "lat": 40.078,
-     "lon": -4.479,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 37,
-     "stalls": 410
-    },
-    {
      "lat": 44.414,
      "lon": 125.507,
      "regions": [
@@ -862,6 +862,24 @@
      ],
      "sites": 35,
      "stalls": 132
+    },
+    {
+     "lat": 55.026,
+     "lon": 13.927,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 35,
+     "stalls": 544
+    },
+    {
+     "lat": 40.22,
+     "lon": -0.212,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 34,
+     "stalls": 404
     },
     {
      "lat": 36.589,
@@ -873,15 +891,6 @@
      "stalls": 322
     },
     {
-     "lat": 55.053,
-     "lon": 13.951,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 34,
-     "stalls": 536
-    },
-    {
      "lat": 35.22,
      "lon": 104.736,
      "regions": [
@@ -891,22 +900,13 @@
      "stalls": 115
     },
     {
-     "lat": 40.209,
-     "lon": -0.084,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 31,
-     "stalls": 372
-    },
-    {
-     "lat": 34.764,
-     "lon": -99.243,
+     "lat": 34.786,
+     "lon": -99.192,
      "regions": [
       "North America"
      ],
-     "sites": 31,
-     "stalls": 268
+     "sites": 32,
+     "stalls": 272
     },
     {
      "lat": 43.981,
@@ -936,6 +936,15 @@
      "stalls": 330
     },
     {
+     "lat": 35.297,
+     "lon": -89.655,
+     "regions": [
+      "North America"
+     ],
+     "sites": 29,
+     "stalls": 307
+    },
+    {
      "lat": 60.816,
      "lon": 24.719,
      "regions": [
@@ -945,22 +954,22 @@
      "stalls": 261
     },
     {
-     "lat": 35.334,
-     "lon": -89.7,
-     "regions": [
-      "North America"
-     ],
-     "sites": 28,
-     "stalls": 299
-    },
-    {
-     "lat": -37.965,
-     "lon": 144.848,
+     "lat": -37.975,
+     "lon": 144.904,
      "regions": [
       "Asia Pacific"
      ],
+     "sites": 28,
+     "stalls": 196
+    },
+    {
+     "lat": 49.547,
+     "lon": 19.866,
+     "regions": [
+      "Europe"
+     ],
      "sites": 27,
-     "stalls": 188
+     "stalls": 260
     },
     {
      "lat": 30.813,
@@ -972,13 +981,13 @@
      "stalls": 321
     },
     {
-     "lat": 49.613,
-     "lon": 19.817,
+     "lat": 1.356,
+     "lon": 103.826,
      "regions": [
-      "Europe"
+      "Asia Pacific"
      ],
      "sites": 26,
-     "stalls": 244
+     "stalls": 94
     },
     {
      "lat": 40.003,
@@ -1008,15 +1017,6 @@
      "stalls": 210
     },
     {
-     "lat": 1.355,
-     "lon": 103.825,
-     "regions": [
-      "Asia Pacific"
-     ],
-     "sites": 25,
-     "stalls": 90
-    },
-    {
      "lat": 31.471,
      "lon": 35.018,
      "regions": [
@@ -1026,6 +1026,15 @@
      "stalls": 202
     },
     {
+     "lat": 63.452,
+     "lon": 10.377,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 24,
+     "stalls": 335
+    },
+    {
      "lat": 44.632,
      "lon": -114.896,
      "regions": [
@@ -1033,15 +1042,6 @@
      ],
      "sites": 24,
      "stalls": 192
-    },
-    {
-     "lat": 63.451,
-     "lon": 10.354,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 23,
-     "stalls": 319
     },
     {
      "lat": 39.839,
@@ -1080,13 +1080,13 @@
      "stalls": 171
     },
     {
-     "lat": 35.51,
-     "lon": -105.712,
+     "lat": -29.073,
+     "lon": 153.238,
      "regions": [
-      "North America"
+      "Asia Pacific"
      ],
-     "sites": 18,
-     "stalls": 167
+     "sites": 19,
+     "stalls": 187
     },
     {
      "lat": 40.693,
@@ -1123,6 +1123,15 @@
      ],
      "sites": 17,
      "stalls": 76
+    },
+    {
+     "lat": 35.533,
+     "lon": -105.659,
+     "regions": [
+      "North America"
+     ],
+     "sites": 17,
+     "stalls": 161
     },
     {
      "lat": 38.455,
@@ -1177,15 +1186,6 @@
      ],
      "sites": 15,
      "stalls": 135
-    },
-    {
-     "lat": -28.929,
-     "lon": 153.24,
-     "regions": [
-      "Asia Pacific"
-     ],
-     "sites": 15,
-     "stalls": 125
     },
     {
      "lat": 52.943,
@@ -1278,6 +1278,15 @@
      "stalls": 132
     },
     {
+     "lat": -26.926,
+     "lon": 152.958,
+     "regions": [
+      "Asia Pacific"
+     ],
+     "sites": 11,
+     "stalls": 70
+    },
+    {
      "lat": 45.159,
      "lon": 129.775,
      "regions": [
@@ -1302,7 +1311,16 @@
       "Asia Pacific"
      ],
      "sites": 11,
-     "stalls": 60
+     "stalls": 64
+    },
+    {
+     "lat": 40.404,
+     "lon": -8.372,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 11,
+     "stalls": 211
     },
     {
      "lat": 59.792,
@@ -1312,24 +1330,6 @@
      ],
      "sites": 10,
      "stalls": 136
-    },
-    {
-     "lat": -26.873,
-     "lon": 152.952,
-     "regions": [
-      "Asia Pacific"
-     ],
-     "sites": 10,
-     "stalls": 64
-    },
-    {
-     "lat": 40.327,
-     "lon": -8.352,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 10,
-     "stalls": 196
     },
     {
      "lat": 39.138,
@@ -1503,6 +1503,15 @@
      "stalls": 42
     },
     {
+     "lat": 63.885,
+     "lon": 28.468,
+     "regions": [
+      "Europe"
+     ],
+     "sites": 6,
+     "stalls": 52
+    },
+    {
      "lat": 45.136,
      "lon": 85.513,
      "regions": [
@@ -1582,15 +1591,6 @@
      ],
      "sites": 5,
      "stalls": 20
-    },
-    {
-     "lat": 63.685,
-     "lon": 28.379,
-     "regions": [
-      "Europe"
-     ],
-     "sites": 5,
-     "stalls": 44
     },
     {
      "lat": 18.364,
@@ -1863,6 +1863,15 @@
      "stalls": 9
     },
     {
+     "lat": -37.699,
+     "lon": 148.414,
+     "regions": [
+      "Asia Pacific"
+     ],
+     "sites": 3,
+     "stalls": 14
+    },
+    {
      "lat": 39.508,
      "lon": 95.301,
      "regions": [
@@ -2113,15 +2122,6 @@
      ],
      "sites": 2,
      "stalls": 10
-    },
-    {
-     "lat": -37.695,
-     "lon": 148.392,
-     "regions": [
-      "Asia Pacific"
-     ],
-     "sites": 2,
-     "stalls": 6
     },
     {
      "lat": 31.866,
@@ -2380,54 +2380,54 @@
     "added": [
      7,
      53,
-     198,
      199,
-     174,
-     320,
+     197,
+     175,
+     318,
      279,
      318,
-     349,
+     347,
      1028,
-     1459,
-     1304,
+     1460,
+     1303,
      1095,
-     1317,
-     1163
+     1318,
+     1221
     ],
     "caveat": "Sites open today, by the year each opened. A site that has since closed is not counted, so earlier years are slightly understated.",
     "cumulative": [
      7,
      60,
-     258,
-     457,
+     259,
+     456,
      631,
-     951,
-     1230,
-     1548,
-     1897,
-     2925,
-     4384,
-     5688,
-     6783,
-     8100,
-     9263
+     949,
+     1228,
+     1546,
+     1893,
+     2921,
+     4381,
+     5684,
+     6779,
+     8097,
+     9318
     ],
     "cumulative_stalls": [
      82,
      649,
-     2734,
-     4635,
-     6281,
-     9627,
-     12895,
-     16443,
-     20369,
-     29699,
-     42466,
-     54915,
-     65540,
-     77777,
-     87050
+     2742,
+     4629,
+     6283,
+     9625,
+     12901,
+     16449,
+     20368,
+     29702,
+     42499,
+     54953,
+     65582,
+     77847,
+     87708
     ],
     "years": [
      "2012",
@@ -2448,9 +2448,9 @@
     ]
    },
    "note": "Open sites only, aggregated into ~5-degree cells for the map. Counts are exact; circle positions are the mean of the sites in a cell.",
-   "open_sites": 9263,
-   "total_stalls": 87050
+   "open_sites": 9318,
+   "total_stalls": 87708
   }
  },
- "fetched_at": "2026-12-16T02:00:56.517327+00:00"
+ "fetched_at": "2026-12-23T08:40:28.148836+00:00"
 }

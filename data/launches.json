@@ -109,7 +109,7 @@
     19,
     10,
     19,
-    14
+    15
    ],
    "partial": [
     false,
@@ -132,36 +132,41 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "lat": -39.262833,
-   "lon": 177.864469,
-   "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "mission_type": "Technology",
-   "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00Z",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "lat": 34.632,
+   "lon": -120.611,
+   "mission": "Starlink Group 15-21",
+   "mission_type": "Communications",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-23T20:02:00Z",
    "net_precision": "MIN",
    "orbit": "LEO",
-   "pad": "Rocket Lab Launch Complex 1B",
-   "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
+   "pad": "Space Launch Complex 4E",
+   "pad_location": "Vandenberg SFB, CA, USA",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "webcast_live": false,
    "webcasts": [
     {
      "official": true,
-     "publisher": "Rocket Lab",
-     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+     "publisher": "SpaceX",
+     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
+    },
+    {
+     "official": false,
+     "publisher": "SPACE AFFAIRS",
+     "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
     }
    ]
   },
   "pads": [
    {
-    "count": 56,
+    "count": 55,
     "last_net": "2027-01-03T08:50:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -179,6 +184,16 @@
     "name": "Space Launch Complex 40",
     "spacex": true,
     "top_provider": "SpaceX"
+   },
+   {
+    "count": 9,
+    "last_net": "2026-12-23T05:16:00Z",
+    "lat": -39.262833,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.864469,
+    "name": "Rocket Lab Launch Complex 1B",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
    },
    {
     "count": 9,
@@ -209,16 +224,6 @@
     "name": "Commercial LC-2",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 8,
-    "last_net": "2026-12-23T04:45:00Z",
-    "lat": -39.262833,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.864469,
-    "name": "Rocket Lab Launch Complex 1B",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
    },
    {
     "count": 7,
@@ -642,6 +647,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
+    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.262833,
+    "lon": 177.864469,
+    "mission": "LOX'd & Loaded (LOXSAT 1)",
+    "mission_type": "Technology",
+    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
+    "net": "2026-12-23T05:16:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Rocket Lab Launch Complex 1B",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Success",
+    "status_name": "Launch Successful",
+    "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
     "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -1939,38 +1966,16 @@
     "url": "https://nextspaceflight.com/launches/details/3b430f81-0ff1-4d85-8a1a-cef0de326198",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "MMX is a Japanese scientific mission to land on Phobos, one of the two moons of Mars, to collect samples before bringing them back to Earth.\r\n\r\nThe mission includes a small French/German rover to explore the surface of Phobos.",
-    "id": "69ebbcd2-b257-4070-9ef9-21e7d1f8a883",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-24_liftoff__image_thumbnail_20251028184029.jpeg",
-    "lat": 30.400938,
-    "lon": 130.97564,
-    "mission": "Martian Moons eXploration (MMX)",
-    "mission_type": "Planetary Science",
-    "name": "H3-24 | Martian Moons eXploration (MMX)",
-    "net": "2026-10-19T19:41:03Z",
-    "net_precision": "SEC",
-    "orbit": "Mars",
-    "pad": "Yoshinobu Launch Complex LP-2",
-    "pad_location": "Tanegashima Space Center, Japan",
-    "provider": "Mitsubishi Heavy Industries",
-    "rocket": "H3-24",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/69ebbcd2-b257-4070-9ef9-21e7d1f8a883",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 86,
-   "spacex_share": 0.43,
+   "spacex_sampled": 85,
+   "spacex_share": 0.425,
    "window": {
-    "from": "2026-05-06",
-    "to": "2026-12-22"
+    "from": "2026-05-11",
+    "to": "2026-12-23"
    }
   },
   "upcoming": [
@@ -2005,15 +2010,15 @@
     "mission": "LOX'd & Loaded (LOXSAT 1)",
     "mission_type": "Technology",
     "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-    "net": "2026-12-23T04:45:00Z",
+    "net": "2026-12-23T05:16:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Rocket Lab Launch Complex 1B",
     "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
     "provider": "Rocket Lab",
     "rocket": "Electron",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
     "webcast_live": false,
     "webcasts": [
@@ -2471,5 +2476,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T01:59:17.844747+00:00"
+ "fetched_at": "2026-12-23T08:40:22.188757+00:00"
 }
