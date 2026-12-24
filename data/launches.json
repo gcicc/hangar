@@ -176,16 +176,6 @@
    },
    {
     "count": 9,
-    "last_net": "2026-12-23T05:16:00Z",
-    "lat": -39.262833,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.864469,
-    "name": "Rocket Lab Launch Complex 1B",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
-   },
-   {
-    "count": 9,
     "last_net": "2026-12-18T17:12:00Z",
     "lat": 38.8583,
     "location": "Taiyuan Satellite Launch Center, People's Republic of China",
@@ -193,6 +183,16 @@
     "name": "Launch Complex 9A",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 8,
+    "last_net": "2026-12-23T05:16:00Z",
+    "lat": -39.262833,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.864469,
+    "name": "Rocket Lab Launch Complex 1B",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
    },
    {
     "count": 8,
@@ -623,6 +623,16 @@
     "name": "Space One Launch Pad",
     "spacex": false,
     "top_provider": "Space One"
+   },
+   {
+    "count": 1,
+    "last_net": "2027-01-31T00:00:00Z",
+    "lat": 28.458,
+    "location": "Cape Canaveral SFS, FL, USA",
+    "lon": -80.528,
+    "name": "Unknown Pad",
+    "spacex": true,
+    "top_provider": "SpaceX"
    }
   ],
   "passengers": [
@@ -1969,34 +1979,6 @@
   },
   "upcoming": [
    {
-    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta ",
-    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.262833,
-    "lon": 177.864469,
-    "mission": "LOX'd & Loaded (LOXSAT 1)",
-    "mission_type": "Technology",
-    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-    "net": "2026-12-23T05:16:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Rocket Lab Launch Complex 1B",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/599ba2df-7483-4b2f-a083-2b5ddc06e069",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "Rocket Lab",
-      "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
-     }
-    ]
-   },
-   {
     "description": "Details TBD.",
     "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
@@ -2457,8 +2439,30 @@
     "url": "https://nextspaceflight.com/launches/details/de3d5d91-f115-4a86-b923-203a91a08735",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+    "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+    "lat": 28.458,
+    "lon": -80.528,
+    "mission": "SDA Tranche 2 Transport Layer C",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
+    "net": "2027-01-31T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "PO",
+    "pad": "Unknown Pad",
+    "pad_location": "Cape Canaveral SFS, FL, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/542a51bb-2351-48b9-98c5-9db130fb4c29",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-24T05:16:52.394412+00:00"
+ "fetched_at": "2026-12-24T13:27:07.515049+00:00"
 }

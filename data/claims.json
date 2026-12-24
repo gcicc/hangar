@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 212,
+  "times_seen": 213,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 185,
+  "times_seen": 186,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 129,
+  "times_seen": 130,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 113,
+  "times_seen": 114,
   "outlets": [
    "Optimus"
   ]
@@ -143,7 +143,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 50,
+  "times_seen": 51,
   "outlets": [
    "Autonomy"
   ]
@@ -164,7 +164,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 280,
+  "times_seen": 281,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -185,7 +185,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 30,
+  "times_seen": 31,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -207,7 +207,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 46,
+  "times_seen": 47,
   "outlets": [
    "Starlink"
   ]
@@ -225,7 +225,7 @@
   "topics": [],
   "primary": false,
   "last_seen": "2026-12-24",
-  "times_seen": 3,
+  "times_seen": 4,
   "outlets": [
    "TSLA"
   ]
@@ -244,10 +244,33 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 17,
+  "last_seen": "2026-12-24",
+  "times_seen": 18,
   "outlets": [
    "TSLA"
+  ]
+ },
+ {
+  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
+  "entity": "Tesla",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-24",
+  "times_seen": 23,
+  "outlets": [
+   "Autonomy",
+   "Optimus",
+   "Humanoids"
   ]
  },
  {
@@ -268,29 +291,6 @@
   "times_seen": 25,
   "outlets": [
    "Musk"
-  ]
- },
- {
-  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
-  "entity": "Tesla",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
-  "first_seen": "2026-12-04",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 22,
-  "outlets": [
-   "Autonomy",
-   "Optimus",
-   "Humanoids"
   ]
  },
  {
