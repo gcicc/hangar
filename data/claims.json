@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 130,
+  "last_seen": "2026-12-24",
+  "times_seen": 131,
   "outlets": [
    "Autonomy",
    "Production"
@@ -35,8 +35,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 205,
+  "last_seen": "2026-12-24",
+  "times_seen": 206,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -57,8 +57,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 211,
+  "last_seen": "2026-12-24",
+  "times_seen": 212,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -79,8 +79,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 184,
+  "last_seen": "2026-12-24",
+  "times_seen": 185,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -100,8 +100,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 128,
+  "last_seen": "2026-12-24",
+  "times_seen": 129,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 112,
+  "last_seen": "2026-12-24",
+  "times_seen": 113,
   "outlets": [
    "Optimus"
   ]
@@ -142,8 +142,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 49,
+  "last_seen": "2026-12-24",
+  "times_seen": 50,
   "outlets": [
    "Autonomy"
   ]
@@ -163,8 +163,8 @@
    "autonomy"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 279,
+  "last_seen": "2026-12-24",
+  "times_seen": 280,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -184,8 +184,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 29,
+  "last_seen": "2026-12-24",
+  "times_seen": 30,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -206,10 +206,28 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 45,
+  "last_seen": "2026-12-24",
+  "times_seen": 46,
   "outlets": [
    "Starlink"
+  ]
+ },
+ {
+  "statement": "'Tesla Went From Zero to 2M Cars/Year,' Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year - 24/7 Wall St.",
+  "entity": "Tesla",
+  "horizon_phrase": "This Year",
+  "horizon": "2026-12-31",
+  "horizon_precision": "year",
+  "quantity": "2M Cars",
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0dHNWlzZlFLTDJMN2Qxb2NhLXI0UklhZWZ6aEtqejdQSDhub3V2X2ltMlJLSjJGYmJ4aTBGaWdzRFc4TGJfNnRGMXF5T29JeUVHTU0tMHRKaGdkbEtkX2wxTW5pS1NJTjRzOVJCM2I2NEMxRG5SVHR4dW0yd1ROR2s1SEx5a0JRRWNHRTc4VmxKNTFmcEdFRlJvOFFWRzB4VXJENTNVY0VTdG1KQzhGaVg1Y09UenRtV3pmT1I0cENsMlFra3NoTXhDSTBmeE5HYkQ3ZXZYMU51X3RtRTFHWDdBUDFfR1lzTjl3Sg?oc=5",
+  "first_seen": "2026-12-23",
+  "topics": [],
+  "primary": false,
+  "last_seen": "2026-12-24",
+  "times_seen": 3,
+  "outlets": [
+   "TSLA"
   ]
  },
  {
@@ -352,24 +370,6 @@
   "times_seen": 1,
   "outlets": [
    "Production"
-  ]
- },
- {
-  "statement": "'Tesla Went From Zero to 2M Cars/Year,' Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year - 24/7 Wall St.",
-  "entity": "Tesla",
-  "horizon_phrase": "This Year",
-  "horizon": "2026-12-31",
-  "horizon_precision": "year",
-  "quantity": "2M Cars",
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN0dHNWlzZlFLTDJMN2Qxb2NhLXI0UklhZWZ6aEtqejdQSDhub3V2X2ltMlJLSjJGYmJ4aTBGaWdzRFc4TGJfNnRGMXF5T29JeUVHTU0tMHRKaGdkbEtkX2wxTW5pS1NJTjRzOVJCM2I2NEMxRG5SVHR4dW0yd1ROR2s1SEx5a0JRRWNHRTc4VmxKNTFmcEdFRlJvOFFWRzB4VXJENTNVY0VTdG1KQzhGaVg1Y09UenRtV3pmT1I0cENsMlFra3NoTXhDSTBmeE5HYkQ3ZXZYMU51X3RtRTFHWDdBUDFfR1lzTjl3Sg?oc=5",
-  "first_seen": "2026-12-23",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 2,
-  "outlets": [
-   "TSLA"
   ]
  },
  {

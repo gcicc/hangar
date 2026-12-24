@@ -132,42 +132,26 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "Starlink Group 15-21",
-   "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-23T23:08:47Z",
-   "net_precision": "SEC",
-   "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "description": "Details TBD.",
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
+   "lat": 28.247059,
+   "lon": 102.029008,
+   "mission": "Unknown Payload",
+   "mission_type": "Unknown",
+   "name": "Long March 2C | Unknown Payload",
+   "net": "2026-12-24T14:25:00Z",
+   "net_precision": "HR",
+   "orbit": "N/A",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "pad_location": "Xichang Satellite Launch Center, People's Republic of China",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "rocket": "Long March 2C",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "url": "https://nextspaceflight.com/launches/details/113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": true,
-     "publisher": "SpaceX",
-     "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
-    },
-    {
-     "official": false,
-     "publisher": "SPACE AFFAIRS",
-     "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
-    },
-    {
-     "official": false,
-     "publisher": "Spaceflight Now",
-     "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
@@ -2013,44 +1997,6 @@
     ]
    },
    {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-23T23:08:47Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "SpaceX",
-      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP"
-     },
-     {
-      "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=z9uME3O2xHk"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=tPTZZkW_K4Y"
-     }
-    ]
-   },
-   {
     "description": "Details TBD.",
     "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193713.jpeg",
@@ -2113,6 +2059,28 @@
     "status": "Go",
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "net": "2026-12-26T19:18:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "webcast_live": false,
     "webcasts": []
    },
@@ -2492,5 +2460,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-23T22:39:46.930878+00:00"
+ "fetched_at": "2026-12-24T05:16:52.394412+00:00"
 }
