@@ -1,6 +1,6 @@
 {
  "data": {
-  "corpus_size": 1502,
+  "corpus_size": 1675,
   "labels": {
    "market": "Markets & Filings",
    "spacex": "SpaceX",
@@ -16,22 +16,13 @@
   "sections": {
    "market": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
-     "published": "2026-12-24T17:43:00+00:00",
-     "score": 5.34,
-     "source": "SPCX",
-     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFlqenZTTFpGeUR0VUxYa2hwMHdtOXdZWk9GYWhPWmFrdmIwcmtsZXRORm5lNXRXc1IzX2lZS1ZFdmhpWXJCYUZOMF9zN2FvWng5c1pkV3BuUGlzWlBPTWd0c055eDIzbFRwSURZZjBEZ2NWZEYtWUY4WFFvSDZscWl4YzU0UU82alNZTjNqYWE5eXphd3Q4ekNCUWY4RjVRRkFYLW5rNTBzRWhjaEdNZHNmb1BxckdULWF1dzQ2bExTOHFZb1HSAcsBQVVfeXFMTXVaeWNNdGRNNGZWNGtHMExtZkQzLU1OR2xiWnlsUTBHb2RkdXB1T0c1Ykc3alYwTWk5cHd2aVNZQnNLOEFiUEZRRGhIY09DeXhnUXh6NHNxU2tpSmc1aERSYllZMHk4V3laVGpYT3ZHbHhFMzZnVTNHa094UDRZNUJRS3poeTRFeTgxcm1BUXRkNk56M3RJd3ZYUmxTYi1kSTJTamNTY2NVUGZDMVFMTGRRTjFWUTJYRkdEV29qRHpwM0x3NEdyQ29Wa1E?oc=5",
+     "published": "2026-12-25T12:12:02+00:00",
+     "score": 2.912,
+     "source": "TSLA",
+     "title": "Tesla (TSLA) Stock May Look Overvalued After Record Delivery Forecast - Simply Wall St",
      "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFRVbGRkVDVLWGVLZGY0VldydE1ONlNiZ2x1R3ZCaDJ0SWRfVVVqQzd2NDNuWURNX2JFdXRaZkZpcnlldE1Rbm9UbUI1bkN5WjZwQkhUNUZfWXdvWGNtU25INXd2TWZUdVhsNEF6ekRpLUJmYUc3NVBpcHJuc0RUWEhqdUJqenhBWFRzcmNmSGRRTzRY?oc=5",
-     "published": "2026-12-24T11:54:01+00:00",
-     "score": 2.024,
-     "source": "SPCX",
-     "title": "SpaceX Stock: Dan Ives Just Raised His Price Target to $250. The AI Boom Is Only Getting Started - Yahoo Finance",
-     "topics": [
+      "production",
       "money"
      ]
     },
@@ -50,20 +41,44 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRm83TzFCT0tLMmtuVUltQXFsYzdSMnRUbnkza1Fjd2x5Y0d2MndKN1psRHZrNmgwRm9WWE1uMFdqbXR3dVQ0VTE0OWQ1dVRMaERXVlRMMkxzc2tfbjJuS2p6OFRTZmtQcFl5Unh2ZnpBZkpJb1Z0YVc3XzA5eVB3Z0dPa0c4WHRXX2c?oc=5",
-     "published": "2026-12-25T01:33:32+00:00",
-     "score": 0.885,
-     "source": "Musk",
-     "title": "Musk Backs Huang as SpaceX Eyes $250B Nvidia Chip Bill - shattered.io",
-     "topics": []
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFRVbGRkVDVLWGVLZGY0VldydE1ONlNiZ2x1R3ZCaDJ0SWRfVVVqQzd2NDNuWURNX2JFdXRaZkZpcnlldE1Rbm9UbUI1bkN5WjZwQkhUNUZfWXdvWGNtU25INXd2TWZUdVhsNEF6ekRpLUJmYUc3NVBpcHJuc0RUWEhqdUJqenhBWFRzcmNmSGRRTzRY?oc=5",
+     "published": "2026-12-24T11:54:01+00:00",
+     "score": 1.182,
+     "source": "SPCX",
+     "title": "SpaceX Stock: Dan Ives Just Raised His Price Target to $250. The AI Boom Is Only Getting Started - Yahoo Finance",
+     "topics": [
+      "money"
+     ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnRKemdXQ09LX0lXWDkxNE9lcnlBNFF5c2N6ejdjUjJ3bGxnWHhOaWp0NjVCUEh6OHdHNGlJWm91TjlIeExPV0RoUzZXNV9TeXVaOGg1S1UxcmhRZzRxQ2VhM3k1NXJka3VsVWttVDR6VmRmamhGSTZiUHBpRi1NenJOR0VUOWNlS2pTUWxjdWVvQXJ2Z004bm9ucUsyYWtNMlE?oc=5",
-     "published": "2026-12-24T21:05:02+00:00",
-     "score": 0.761,
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGdWamhMbUhnRTJVRDZ0NWJwM3RjQlE1Q3U0OTFXUTNXOXFIYkZKWk0waWt5OTVhNWlRQ01MOHB5TlVhRzZrT3J1bnNxeGU0R29zUWRYVDFQYUFiZ0d5WFhkRTNDSEMxcEQtYXhHZXdHcUNlVW85SVAxRk1ySzR0cVc4UkFnVVdkbnY4elE1aWhhUGxTaHU4ekx1X08xWFdp?oc=5",
+     "published": "2026-12-25T12:07:00+00:00",
+     "score": 0.968,
      "source": "SPCX",
-     "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity - Yahoo Finance",
-     "topics": []
+     "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone - TheStreet",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlZaQmZoaEltN1VKTndFUzZRUVpEd045MmxDMUQya0pudXFCRXRELU1kcnlTUXNSSkFDR3kxc2d0MXdVRi1sdWNsRzBYOFRuc0EzLUlNQS1RaFE3Q2E4WEdUdmp5OFNWNjdIU090MjdKTnJxUWpuUWN0TEczcFZWbTR3?oc=5",
+     "published": "2026-12-25T11:03:00+00:00",
+     "score": 0.939,
+     "source": "SPCX",
+     "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? - Nasdaq",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kNEw4R3h4YzU2aC1IckdDM21BR2txUlhpOEV2RzkxNjNqalZoMU9QandQdGJGUUg2OUVPQXE1andCbU8xNlBsMWlFUG1GenNyN3d0OVRPZ1BQYThvY3YzRktDSVBIZXg5ZWF0X2QtYWVPMWxwbEE?oc=5",
+     "published": "2026-12-25T08:35:00+00:00",
+     "score": 0.87,
+     "source": "TSLA",
+     "title": "Piper Sandler Lifts Tesla Target to $490 as Shares Hold $392.76 Support - BigGo Finance",
+     "topics": [
+      "money"
+     ]
     },
     {
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWk1wOWFDOXBNMERDZHRIc2g4MTc3dENEMng2YTBSYWRFWF9idDFxblUxOE9wdlNzWlNlbThYcVByaTNJV0dtd2VuUU5veGVQbDY0UUZqb3pzWXJXaDE2M20xTHliY01iem53Nk5OM0F1VF9QZUxHTTk5WTVCUS1WbDZIQVc4NzRYVWd5VElCcWdxNUJMbnBGa2pZM1JrNldDSEtv?oc=5",
@@ -88,6 +103,16 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9tdWpZMjVYbW5CejFaRDV1c2wydWF6VHIwaVlFVEh6MEFWaURSTlNOTWg4c1NoMkc5Qi1hOUh3QzU0RjV5UXpoUk5fandFX2Q1bEMtNl9ZOWNOTWc2eU1nTTVCSzJ4YTlQSTlMbGtoRTlUeXdtMDJfdG0wMFROcGNmR2taY1V4OVpnT2NpQkpmcW9RWGc?oc=5",
+     "published": "2026-12-06T08:00:00+00:00",
+     "score": 0.75,
+     "source": "SPCX",
+     "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy. - Yahoo Finance",
+     "topics": [
+      "money"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55SGdMSDlvRG8wa1Mzdk1FeG9Udzh0NGlWdWxrOWxXdXI4UGxva2xnMHlWTXZaVG5fNy1rSjJMQUdtbG5LZllrVWJVdFlBTDE3Z1h3emlEdzFYaUw0NElUQi13?oc=5",
      "published": "2026-12-23T21:55:34+00:00",
      "score": 0.75,
@@ -98,54 +123,40 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS2VNZWxUTmwtd05kcnd2Q1BST0hLUHU3TEd0a1BadEduVGY5QzNqT1pVNVRFTGVvVktGVWpQZzJqc1V5N1FWSDZ0SHFSb3pUOWdqb05XRHhUWUV5dkVpVUU1UHk1dlJOcHhVTFFudEZGQzlHX05JU1FXVlh6Mlh4VTN2cFJMU3pIeTFKMWFPekUzOElndDcxWVcybGVwQWdzNlhMQnF3X19lQzNILVE?oc=5",
-     "published": "2026-12-24T18:37:00+00:00",
-     "score": 0.692,
-     "source": "SPCX",
-     "title": "Is it too late to claim SpaceX shares for your child? - The Coloradoan",
-     "topics": [
-      "money"
-     ]
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRm83TzFCT0tLMmtuVUltQXFsYzdSMnRUbnkza1Fjd2x5Y0d2MndKN1psRHZrNmgwRm9WWE1uMFdqbXR3dVQ0VTE0OWQ1dVRMaERXVlRMMkxzc2tfbjJuS2p6OFRTZmtQcFl5Unh2ZnpBZkpJb1Z0YVc3XzA5eVB3Z0dPa0c4WHRXX2c?oc=5",
+     "published": "2026-12-25T01:33:32+00:00",
+     "score": 0.675,
+     "source": "Musk",
+     "title": "Musk Backs Huang as SpaceX Eyes $250B Nvidia Chip Bill - shattered.io",
+     "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pdWxsQm5hck91aXZsTzVyNlFsWTV3VzlOTmhMcHBzSnh3OVkwU2lJaWk0SWl6T2c0SnppNWMzc2ZHNnFHSVBIa2lMYkRjeXQ3bm9tRzl2UTlXUjViaUx2b3hjNnVPMjR3RnhObFZYVlVkd1BCVGc?oc=5",
-     "published": "2026-12-24T18:16:00+00:00",
-     "score": 0.683,
-     "source": "SPCX",
-     "title": "Starship Captures Succeed Two Days Running; SpaceX Stock Soars, Musk's Fortune Nears $1 Trillion - BigGo Finance",
-     "topics": [
-      "starship",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmJ1bEJkRWNFb0JVaF9QZWZWZ3pDbEJzTmpLMjRQdWlldU1SV0F4VDMzV3FxcUpXLWhmeUlyeFQ2dzdydzBvTWpGcFlwVXBhSElQZFVNTHVibWpJQzd1elI4R0tHNVZDX3VfaVJjRmNVcnRISkhpZ0xwS0ZoOFZUSGhDTjlMMm5HNkllT04yNzVzVUhPdUFKVnVTeFhtYWpE?oc=5",
-     "published": "2026-12-24T18:14:57+00:00",
-     "score": 0.682,
-     "source": "SPCX",
-     "title": "SpaceX Stock: Inside Elon Musk\u2019s Huge Bet on Nvidia Chips - Barchart.com",
-     "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZEVHMmVQREN5TWprWWxNOVRtX2hIcUN3bzNiSVh3amt6ajRWSklnZWVxQlFmMTJQMTBMaVFUZk9MQWVqelJIMWVGM3pZelllcHB3ejE3SzNrOTNwM3FBNFVuUGZkTFBRQVFodHhRQ0dPZmlGdzhtVVYtaUkxYm1Rd2ZCRzMtbE51RzFmUk1IUloyZnpiZUZVY0lSMG5mZlRfS0ZmVmFYN2kzYkdF?oc=5",
-     "published": "2026-12-24T17:18:00+00:00",
-     "score": 0.656,
-     "source": "SPCX",
-     "title": "How to claim SpaceX shares in your Trump Account and who gets them - USA Today",
-     "topics": [
-      "money"
-     ]
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmt0bmVveFg4Vkl3cjczVS1mTk84RTY5SDg5Tjk4bm1Vejk3VC02ZGpQVDNtSWd5eWpqckpLbGxHa2d6NUJVSWJYb0FNVHNYWlluM051Q1YxSnYyemYtRU1UcmprTlJWVjV4dDd2RXRvdkgxYURuMnNNc2czVmViVzc4V0M1bUhyMFJQcEhkXzlILThzUlRxb1h2NTZoRlVQTlZpcUJvNzE0WWRHNzllZGNQRjdXbmNEZ0ktaVFB?oc=5",
+     "published": "2026-12-21T23:20:49+00:00",
+     "score": 0.6,
+     "source": "Musk",
+     "title": "$20 billion new pledge: Elon Musk and SpaceX give children a stake in the stars - Lifestyles Magazine",
+     "topics": []
     }
    ],
    "spacex": [
     {
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZW5nS2V3RVg0Q1FUbFVPVlhCNTB4R2J4TVpvLUl4MTFrU0NjaHRQRG5hS1BoUHVpSllsY1A1aDBsRWJNZzR5TXpnSHFBS2JQX29WSVkzbUEtNVNsTkNkZ3VkcGJxVWdtcWp2UzBSUjNUYkp0ckhpRU5CZ0pSSnZvalFTaklUYWpfekYwbF92c1ZXaFQya2kwTDVaRHpTN0FQWlVXS3JRQUdsS0NKS2phd0dTX2E?oc=5",
+     "published": "2026-12-25T08:37:30+00:00",
+     "score": 5.228,
+     "source": "Starlink",
+     "title": "\u2018Fair and Non-Discriminatory\u2019: India Defends Satellite Rules as Elon Musk\u2019s SpaceX Awaits Starlink Launch Clearance - Benzinga",
+     "topics": [
+      "starlink",
+      "launch"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXdSYWZqVFFwT00xdnozWE5ac3pyQnYydUdSVE1CQnNCV1dqdmk1YmU0WklrOUcwZjRQc3dqWk0xb0o0TUdWaGZ5WmJQV20xZl9wdEd4MHY2V3htaDdUa2I4SjFLSm1CN2xpZzI4MW8zSDExRTJTZno0ajl6aDd4Vmx5QWlTaEE0RFBaT3RpZVpiWTJuN3lpWg?oc=5",
      "published": "2026-12-25T05:32:22+00:00",
-     "score": 5.976,
+     "score": 4.714,
      "source": "Starlink",
-     "title": "Starlink India: 3 Licences, No Spectrum, No Launch Date - shattered.io",
+     "title": "Starlink India: 3 Licences, 0 Spectrum, 0 Launch Date - shattered.io",
      "topics": [
       "starlink",
       "launch"
@@ -154,7 +165,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPenBqSXptVFpKSGkzNzdlMFJoNzZFT0pYemE1WU55RkJlalc3Y2lqU2JQWU5UeHlUaG11YkFQVHVvN2UwbVkwaEUtWjFaTWlDdERfZG1aVUVWY09LRUxqSmo3WklodkFMcDd1TEo2SURYb1luRmdVclJTMHdkNWlOaEphUGFpYmlQblpnU1pnSjRwUk5HZ3BmSWxpYzkxRFNxM2t0bm9laUp6Zy1USm5qRy1mNE5wdG5hc3B4dTBQM2NDQVdRbDNmeWZYdW1TS1V3cFHSAdcBQVVfeXFMT2EwNlAxcXJXSE45bDBnWVBGZUdyQTEzYXFJWVp5WnVja1FSQ214SW0xbjNRNURGNWZ1bktZUjJTSVhpdFkwM041bjhXOXZqLXhZYmk0VktObFBYZFgtVjhmZm9XNXNHUmJlVDBjNlZPMzdGRTI1ZFo0WVdyRkh4Nm9IY2dQS1ZtZFIwc3ZpM3JFbDAzZWV2cWdGV0Vya2N3eXVMSHdQMVZUTlBpbU9tS0RXeDA3OG1KTGV2cFJIdUFDM0NreWFwV0RJamVNVXBPcE5SeGFjVU0?oc=5",
      "published": "2026-12-25T05:11:23+00:00",
-     "score": 5.917,
+     "score": 4.655,
      "source": "Starlink",
      "title": "India Confirms Starlink Meets Satellite Security Requirements, Commercial Launch Still Pending - ETV Bharat",
      "topics": [
@@ -163,20 +174,19 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUVuVkdWRVEycWVDSGswb1I3MWJrS1NpNnNDbGlmRWVFSzNSYUpXaERUQUd4TDdPdGh1TUZJSGlieGJMTmtyeW1sVExKVmlySGJLcEhkeXRmRkJLOTZ5T0htanU5NHU5N1psckZVYjkzb1VKb3lEUTdtVE45Zk5iNjFNM0NqUjB5MGc?oc=5",
-     "published": "2026-12-25T00:05:00+00:00",
-     "score": 5.066,
-     "source": "Starship",
-     "title": "Starship\u2019s First Florida Launch Penciled In for January 27 - Tesla North",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXMnVFeE0yV2xSREZ2bzVTVVNKQ0d6N2w4Z3ZUZEl5VzdDbWdYN1hKZ29aMTI2amlueEpQVFZLZG44RXk0Z3N5NldBeTZlVEltQzF3cXV2LUcyQUJRT0NLZ1hpUm9peGlKSWFPUnZMUHBIU1pfbUE?oc=5",
+     "published": "2026-12-25T07:35:00+00:00",
+     "score": 3.369,
+     "source": "Starlink",
+     "title": "ANA to Equip Boeing 787s with Starlink, Offering Free High-Speed Wi-Fi in All Classes from 2028 - BigGo Finance",
      "topics": [
-      "starship",
-      "launch"
+      "starlink"
      ]
     },
     {
      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaDY1a3pJUmRVME1keGxDeWJSTTgwaVdCOHJ2VjlkQ2R1YzhMSjVra3NuUDlWRy1COEtjbkxFYVJ6aWZvOEFLcGdoY2pYZlNLN3ZCRTNDWWlRRDJkem83YkxZSkQ4amVCeWVTeU9qNTRJYy1fcnFsYjkyMXhlY2Zvb0c4d19FVXJ3Vk9GanRqRTZpYzBzME1zZHJEYzRJU0NNc1NoUDA1RkdjYmtrMXpKYzROUDZ2RUxKU1ppcmhBNEhmbm5VNThOUGFheHZmcm9raTRLQUM0eFB3YU9ReXdXYVh6SlhGR09vNHc3QjZzQnVHUV9ySlE?oc=5",
      "published": "2026-12-24T20:11:34+00:00",
-     "score": 4.418,
+     "score": 3.156,
      "source": "Falcon",
      "title": "SpaceX Targets Falcon 9 Launch Of USSF-494 Mission On Dec 27 From Vandenberg Space Force Base - TradingView",
      "topics": [
@@ -184,20 +194,9 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82bVp4QWdTWENaZm9kSEhIM3J4RTJPREdDWVB0aHlVVWctUUh4Y3RRZDhCQXRVVHg4LW9tWVBTeXBBSGl0ZWhoai1EZE9mVmg3Rkc2My02YTR2Zjh4T1IyZTc0V1l6RFJleENTZHh3?oc=5",
-     "published": "2026-12-24T16:03:00+00:00",
-     "score": 3.728,
-     "source": "Falcon",
-     "title": "SpaceX Stock: Can Falcon 9 Launch Lift Shares to $175? - Markets.com",
-     "topics": [
-      "launch",
-      "money"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5",
      "published": "2026-12-24T17:51:04+00:00",
-     "score": 3.356,
+     "score": 2.305,
      "source": "Starlink",
      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? - Al Jazeera",
      "topics": [
@@ -207,7 +206,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnlRQTJ4cGIzUGxIS3hSempKYUMyZ2RRZXZ2eEx1cWpvRmNmTFB6RGhURzc3azd1dk5aX0xkb1dpWTlYMmw4WGVZcEdZNllYZHdNc2dlVElXOGZuc3pNaXMtLWRzVm5xelVjUk1sNjZXdnBCa2tHTE96Q1pFbWtGX0lMMDFScU1Hd3V2YUhROVRTcldjelNlbWJsUk55LURWNXFEemtLeHJ5ZzVrSGtJXzUwQ3pmN3QxZTNqWnpLdmR0dXVGT0Fj0gHMAUFVX3lxTE5zdzUwempqVmRmazRjRUQ2RGd0SlVMM1NrRlF6eDJhX281d1p0MnFuVmlZRkVnLWZmU0pjSkwxaTQ0d0lmdlVJQVB4eG5wUFZLbFhlYXlZVExmd19xQ0JZRDlqdHZleGtndEtfMHMwSV9wdFlUOVk2ZVVQbFNCbnhuYUNCYkF1NXFCYU9lNlY0OGtUMUVWWncxeFRVUm9jOGFIRU5oMUNHZ0xtYXZ0RkhjLXBXbmZuVDBwbldzUVRwTC1FMmhOaWprNTFnZw?oc=5",
      "published": "2026-12-24T15:58:44+00:00",
-     "score": 3.096,
+     "score": 2.045,
      "source": "Starlink",
      "title": "Ukraine rejects SpaceX's allegations: use of Starlink for drones was provided for in contract - Ukranews",
      "topics": [
@@ -215,33 +214,13 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcHlNZU1vdWdHQjFBMHg2YnV6VUJ0RGEtbV8ycjA5dXpJc0FpTHc4SjJkWG52MkpROUdBU2tOakR5Z2lQd1dfRXlqeDkyV2lsWWRmOFE2Yk41UzFQQ1lrUXFmMzVzaEJyMDR0cG5FSjA2YVgzb1ktZ0VZNnF4SzdoVHF5NEg5X0k5UzlRc0h4dFlrUmFqVzg5VEpQaG5UeW9JNHozOHlDczNpMEhxUGM1OC1aS0I3bzJfblpWTUJ6U0lwVFFQWkt3bEI3bmZ4VURfOTIwX01uaDhpYVXSAeIBQVVfeXFMUFAxQXR6VXFhaDIyanFQNl9RQmNNRWk4OC1ZSnVHWnBjSm95aC1hb1ZreGdWUkdYZ3EteEIxSGEzb0JUVnBPRlNiM2NOUDNad2xQdHpkSjVqRjdZVWpsSjI1T2ZmWDlkNW81Yl8wWGE4a2xTQU9DamN0VGdNQWdyYjl6eENzSXlhWEZyeWUyZGJ5dlRSeUVFemRzVmVBcHh1RnZ0M1g4bWZuU00xejJTdHY5NmFEUnlsa2txQ3hBUGozVlhNOWNEQ3gxdExvT1ZCckRzY2NPc0NVZS03azJkLTliUQ?oc=5",
-     "published": "2026-12-24T14:16:38+00:00",
-     "score": 2.288,
-     "source": "Starlink",
-     "title": "Starlink India entry: Government says satellite communication licensing framework is fair - BusinessLine",
-     "topics": [
-      "starlink"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakh3ajNrS3NEeVVlMW5tOGJkaWwzQ3dIbGNsMkVNN3V2emFkWWd6aUZ1T0NCQ2laQWJtM0VLSEVqd2J0QUlSUkpwSTE3TTJHd21NdU1uZVZTbjRxWDQ4TjZjSTJaUFZFZnhGZE03a25Nc29pdkdFTFdtOElqSHZTTWZBQ1VSeXdncHhZV2VSbGpIOHF5dld4dlhrbHpLX00?oc=5",
      "published": "2026-12-23T23:05:14+00:00",
-     "score": 1.951,
+     "score": 1.95,
      "source": "Starlink",
      "title": "SpaceX Scrubs Vandenberg Starlink Launch 30 Seconds Before Liftoff - BASENOR",
      "topics": [
       "starlink",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMy1qdGJySjdLOGtPWVAzUU1XMlk3M1hLWHJmV0FzTUpsR25fZFczX3JxVXgyeUwxQlE2OWZLMkR0Sl85N0F1clpST3Vsa21yYUdvVmpQY3JPVnFmeG5UY1NiWFBjeGxjRncwaUxqR2Z5X0xuM3FabTNLNWNwQmIxOVQwWFpNWjFuZ203WF9vMzBjMVlDdFZCV3JoQ0prejRyREJLd2ZqMGtfMmYzVFE?oc=5",
-     "published": "2026-12-24T02:48:00+00:00",
-     "score": 1.519,
-     "source": "Falcon",
-     "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed - Los Angeles Times",
-     "topics": [
       "launch"
      ]
     },
@@ -278,14 +257,13 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSG5ydXpKS2FhTlNMajlzLU9IY2g5Z3FZWktVQjdtSzZqeGZ5NGk4SVVqcmxmcGpNMWFld2Y3V0N5QjVCWVI2eVkybjhyY3RNbkJ4a2tpVElTbm1ldFpXSnNDTndxT0hjZS05c0NDOGJuZ09sU1Jkb3BlN2VQV1ZYZXR0dzFNRDdMSmhLeURaMXNKZ2xqb3Q1eWFKXy03dVZIekh1TmdZZjZ6RFEwdVotY1lwN0h6TklzUlhzaHZ3bFlaWFg0R19GdEZlb1pvZmM3dG1VR3ByTjI4cTNoZjRmamJCUDJJYi1MS25FZVFrS1k1VndiSHdzS20tWFd2akNvdWtfLTVoWmVqYkZqYUE?oc=5",
-     "published": "2026-12-04T08:00:00+00:00",
-     "score": 1.5,
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcHlNZU1vdWdHQjFBMHg2YnV6VUJ0RGEtbV8ycjA5dXpJc0FpTHc4SjJkWG52MkpROUdBU2tOakR5Z2lQd1dfRXlqeDkyV2lsWWRmOFE2Yk41UzFQQ1lrUXFmMzVzaEJyMDR0cG5FSjA2YVgzb1ktZ0VZNnF4SzdoVHF5NEg5X0k5UzlRc0h4dFlrUmFqVzg5VEpQaG5UeW9JNHozOHlDczNpMEhxUGM1OC1aS0I3bzJfblpWTUJ6U0lwVFFQWkt3bEI3bmZ4VURfOTIwX01uaDhpYVXSAeIBQVVfeXFMUFAxQXR6VXFhaDIyanFQNl9RQmNNRWk4OC1ZSnVHWnBjSm95aC1hb1ZreGdWUkdYZ3EteEIxSGEzb0JUVnBPRlNiM2NOUDNad2xQdHpkSjVqRjdZVWpsSjI1T2ZmWDlkNW81Yl8wWGE4a2xTQU9DamN0VGdNQWdyYjl6eENzSXlhWEZyeWUyZGJ5dlRSeUVFemRzVmVBcHh1RnZ0M1g4bWZuU00xejJTdHY5NmFEUnlsa2txQ3hBUGozVlhNOWNEQ3gxdExvT1ZCckRzY2NPc0NVZS03azJkLTliUQ?oc=5",
+     "published": "2026-12-24T14:16:38+00:00",
+     "score": 1.447,
      "source": "Starlink",
-     "title": "Government Approves SpaceX's Plan to Launch One Million Satellites to Support Space-Based Data Centers\u2014and Scientists Are Worried - Smithsonian Magazine",
+     "title": "Starlink India entry: Government says satellite communication licensing framework is fair - BusinessLine",
      "topics": [
-      "launch",
-      "regulatory"
+      "starlink"
      ]
     },
     {
@@ -321,19 +299,63 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWERRR0w4QUxOVEdONm1YZUp0bWJDTXVFMk1BZFFlNUx0SlZ4UzNHSWdlUEhXUjdMNHlhZHVYbUtUdzNIMkd0Z1lOaGFWeGlSa1JERERHWnFrUlg4Sl9wQXBhdVM5WDFJRjBJTzdydzQxcXBVQk1jOUY0SEdQS2VFNm5WSEMxV1FtMjZlVUh2WFJMZVB6Rk40NHZ3?oc=5",
-     "published": "2026-12-25T04:13:33+00:00",
-     "score": 0.959,
-     "source": "Falcon",
-     "title": "Falcon 9 Targets Dec. 27 for USSF-494: 4-Hour Window - shattered.io",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZ3U0VEdfMUJmcWY5OUwxeGRVZ2pvMjNzVWFSRDRCc01jd2xMZDYyZHpDTTVVM05PUkoyRUVZUEVkZ2I0ZmVOMElZNVBwaHhOT1ppQTRIUWN2dGR4VmE5V0lBa1hEWXU5VkdPMkk4Uk1XdzFWVW9weGZ4NzRIbEloTUg1Q18yQXh3WXNzT0N3QzYxQjlBeEVwVUw4Zl9wcTB3YVRjbHdtdHN1VE1WLVFoRkt2SFdMTmo3MjEtT3NKUUw3RndwbVZfZTFVWnFtNDZ0ZzRKQlpwUWNjQkNzQUk5aTZKa0dROU8wTkdIczlXOWhoNmFBa3ZBSThLZWI4U2haTlc2Zw?oc=5",
+     "published": "2026-12-25T12:58:13+00:00",
+     "score": 0.992,
+     "source": "Starship",
+     "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time - New Castle News",
+     "topics": [
+      "starship",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWtNUE9JQnNvR0p2d1JQdHE2b3hHNGlIam1nNXlyR2VUVTkxNXlJSS1naUpmZTVDemVLZXVET0VPVy1MNmd4Q1lxaHBKcno3S3l4QUVpa1NJZGh5UlVIeWtBZ29UMTFDM0RabnBxQVlYNFR1eGlhWl9qR09CSldDeGI5TXlFVGFZc3BHOFJYN1lnTkRzN3h0VVF4TnY4MnQ0cGpnVjNB?oc=5",
+     "published": "2026-12-25T12:33:23+00:00",
+     "score": 0.98,
+     "source": "Starship",
+     "title": "New angle shows SpaceX first double catch of Starship - NBC News",
+     "topics": [
+      "starship"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGtVVUc1UGM1SXp1Y1JlNlU1OFNVTWFBWnNCVC04aGthNHZWTVJFS0FsQW5mcmpzaXdMNThpc01Scmp6bE1uSXZtSVNuOEZQdElPb0w3NDZSbDVPc1NhMXVoa2Uxa0ZjMS0tVnd5V2huTHVRbHdFSFczM0hhYlNVZjBEaw?oc=5",
+     "published": "2026-12-25T12:31:35+00:00",
+     "score": 0.98,
+     "source": "Starlink",
+     "title": "Musk Renews Accusations Against Kyiv as SpaceX Admits Restricting Ukraine\u2019s Satellite Links - EU Today",
      "topics": []
     }
    ],
    "tesla": [
     {
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX1F4N2VSakRJZzcyMlExQlRTdWJHMnRYc1dEeHViR2x1dlRrSjRreF9RRGpNa1B3cVlVblphVm1nNTdZajFqRXhscGVlNUJxZ0VRRHlNb0ZlZmZNU3BYaXNYMHd2UGVFbkU1dzZXWDQ3c3ZyaUE?oc=5",
+     "published": "2026-12-25T08:25:00+00:00",
+     "score": 6.924,
+     "source": "Humanoids",
+     "title": "Tesla Wins German Approval to Acquire EMAG Machine Tool Assets, Advancing Humanoid Robot Mass-Production Plans - BigGo Finance",
+     "topics": [
+      "optimus",
+      "production",
+      "regulatory"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZWlBNVFicXVRbGRrZmFFREtyWjFFVzgtZDNoX1ZrRER6d2MtSEdMRjFLUm1PbjU5SnZaWW1kZ0NzaHhHZndTUjZrTmZLSmJISmsxb0h4eDlueGExOTVTNFNUNjFKaFpOWkVhNnkyT0xGRE9NUUszR2IxRWpzOFNNYnpyWEl6cWxZRUlVRF9GeFZJZnA1ZGxJR3VzNnVqTGpYWnozQ08tbFhINGR0UlFWZGlnSFZYdjRPc1YwcEtQZ2JZcU9YZVBpb0htNlZQQ3p5Q2dRSkROd3FuWnF5LXJCLQ?oc=5",
+     "published": "2026-12-25T08:00:00+00:00",
+     "score": 3.416,
+     "source": "Autonomy",
+     "title": "Key facts: Tesla NHTSA probes Cybercab; first Cybercab delivered; Hamburg robotaxi talks - TradingView",
+     "topics": [
+      "autonomy",
+      "regulatory"
+     ]
+    },
+    {
      "link": "https://www.notateslaapp.com/news/5250/tesla-launches-new-aero-cargo-box-for-model-y-model-y-l",
      "published": "2026-12-24T19:34:00+00:00",
-     "score": 4.313,
+     "score": 3.051,
      "source": "Not a Tesla App",
      "title": "Tesla Launches New Aero Cargo Box for Model Y, Model Y L",
      "topics": [
@@ -341,9 +363,17 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5",
+     "published": "2026-12-25T02:45:00+00:00",
+     "score": 2.832,
+     "source": "Production",
+     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - The Motley Fool",
+     "topics": []
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xYUdYWk1IMjlGOFJvSmx1TjgwZjJuS0RkQzV5YlFwRVphRGZjc3NIdUx0ZjhIY012U09TM3NoS0FyRGtFVEFRVFdmU25wRkZxZDVqd1Rzcm5fUHNaX3l1SFppaXdENDZEMVEtUXF3ZEloWi1IelJKYTVadU04dw?oc=5",
      "published": "2026-12-24T15:52:17+00:00",
-     "score": 3.698,
+     "score": 2.435,
      "source": "Autonomy",
      "title": "Tesla Cybercab deliveries begin at $29,990 with FSD Tap to Drive update planned - Beinsure",
      "topics": [
@@ -352,27 +382,9 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5",
-     "published": "2026-12-25T02:45:00+00:00",
-     "score": 3.674,
-     "source": "Production",
-     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - The Motley Fool",
-     "topics": []
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbGxndXdoZWpORldTUVRjaGw1UVpDNnlsMDVxNFA3b1pvWnlSR29PVHoyU2lXSExCcXBaeUt6X0J2eGFXWkZYOFFVdnJGclNZZTdOdWtwQkVvY3ZqcGdubmphSGtEclF3S1BDZEFaRG1QaFpTa1UwNzREaTBKclZvM2xybmhRRFd0SjJPQjJ1ak1Jbnc?oc=5",
-     "published": "2026-12-24T10:32:37+00:00",
-     "score": 2.81,
-     "source": "Production",
-     "title": "JPMorgan Sees Tesla Q4 Deliveries at 496K, Stays Neutral - shattered.io",
-     "topics": [
-      "production"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMnEwQlZ0ODRaTDkwRUZmZ0ZnaHlaU082YTF1SVh4VlJqa0FlRExPNDlxeUVzdW1fbk9Nd2k4UG5STHd4YUpYMEllWDZ5ZGZLWjlhUE5ZSkJzbXVRVFhRaHgxaWFORGtxQUxxbU1FM1h3Nl9vdVRYRjhKZS14eXFtdERsVlVGNlgtaFpIR2ItLU1VUjg?oc=5",
      "published": "2026-12-24T16:33:00+00:00",
-     "score": 2.54,
+     "score": 1.699,
      "source": "Production",
      "title": "Elon Musk wants Tesla to begin volume solar production within 12 months - Drive Tesla Canada",
      "topics": [
@@ -380,33 +392,24 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMWk0Y3I2cXpLbjduYmJSbklCVlY3eE5nT1kwSXhFcHltZEZyUHp2UnpGVGh6cVlpOGVnRWpoT0FlWXNsc3FsZG5PSk5aa0lmaFkzam1FaU85c0o5ZlBPeUVWekVtc0w1T01tV2hEbDludU52WUFlVUd1LXByVEdMZHg4bDRHQUpSZFU0U3czMEZnNjE5STRDRTN0Q0R6VFJQYk1PVnZxMnRCTEYwNklOUnBraXlUX0dCdHp1NjN6MUJJZnBmOG5UdDRUTVNZZ0hVNkhNOEhLQU9aekhoaVZiVEFUZFd4OTdRSmtPUEY3dzY0VGNsczVSZ2dpZkNrUEFFczJwNlF5dWIxX1A2dV95NmRLVkM2Z3dKUm9xb1VmZw?oc=5",
-     "published": "2026-12-24T14:51:00+00:00",
-     "score": 2.352,
-     "source": "Humanoids",
-     "title": "Elon Musk Just Said He'd Be 'Disappointed' if Solar Isn't in Volume Production Within 12 Months. Here's What It Means for a 65-Year-Old With $200,000 in Tesla - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbGxndXdoZWpORldTUVRjaGw1UVpDNnlsMDVxNFA3b1pvWnlSR29PVHoyU2lXSExCcXBaeUt6X0J2eGFXWkZYOFFVdnJGclNZZTdOdWtwQkVvY3ZqcGdubmphSGtEclF3S1BDZEFaRG1QaFpTa1UwNzREaTBKclZvM2xybmhRRFd0SjJPQjJ1ak1Jbnc?oc=5",
+     "published": "2026-12-24T10:32:37+00:00",
+     "score": 1.547,
+     "source": "Production",
+     "title": "JPMorgan Sees Tesla Q4 Deliveries at 496K, Stays Neutral - shattered.io",
      "topics": [
       "production"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakpMN0trZnlwZU1Gbm4yZHByT2IzWmFGMFhEc2pKUVZQSnVfcVg5bEt3c2czR01vQXFfNWFpaElrdTR0clVRN2JLVHFlV1FiNkFHc1FCNEU1NUlCdWVLM0VrMWZhbHVUMC1oNXZ1SHBjU29Ea1FQUnJQRDV3RWNQYWhTZ0M5Wm1kbzY5bGZOdVIyc2d1amk4U1F3U0gtSnlQ?oc=5",
-     "published": "2026-12-24T09:41:00+00:00",
-     "score": 2.222,
-     "source": "Autonomy",
-     "title": "Tesla Wins Approval to Road-Test FSD in Taiwan From December 28 - Electric Vehicles",
-     "topics": [
-      "autonomy",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2xqLXR1NHAzc3lCZ0p3VTY1bkppTFVndUpFVlVHTlNsS1dOeTFMSkk5QlJEVkFpcE5oWGRvTUhlUnc4MjZJVEt1a1NSYjJjQlNZa3k1Qk9XQzZrNzQwc0YzbXhoM3dDTEZPbk1XZUw5MmtxUWNNN19IeFliSzE4RS1PNVotUVJuZ3lDblVXV2FwYXVrR2E1bTl1NlB2WFczcTBfZ0ZwYzdhcFF2SThNYW1iY3BxajhzX1ZfRQ?oc=5",
-     "published": "2026-12-24T13:37:00+00:00",
-     "score": 2.214,
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMWk0Y3I2cXpLbjduYmJSbklCVlY3eE5nT1kwSXhFcHltZEZyUHp2UnpGVGh6cVlpOGVnRWpoT0FlWXNsc3FsZG5PSk5aa0lmaFkzam1FaU85c0o5ZlBPeUVWekVtc0w1T01tV2hEbDludU52WUFlVUd1LXByVEdMZHg4bDRHQUpSZFU0U3czMEZnNjE5STRDRTN0Q0R6VFJQYk1PVnZxMnRCTEYwNklOUnBraXlUX0dCdHp1NjN6MUJJZnBmOG5UdDRUTVNZZ0hVNkhNOEhLQU9aekhoaVZiVEFUZFd4OTdRSmtPUEY3dzY0VGNsczVSZ2dpZkNrUEFFczJwNlF5dWIxX1A2dV95NmRLVkM2Z3dKUm9xb1VmZw?oc=5",
+     "published": "2026-12-24T14:51:00+00:00",
+     "score": 1.51,
      "source": "Production",
-     "title": "Wall Street Is Split Down the Middle on Whether Tesla Breaks Its 2023 Record - 24/7 Wall St.",
-     "topics": []
+     "title": "Elon Musk Just Said He'd Be 'Disappointed' if Solar Isn't in Volume Production Within 12 Months. Here's What It Means for a 65-Year-Old With $200,000 in Tesla - 24/7 Wall St.",
+     "topics": [
+      "production"
+     ]
     },
     {
      "link": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
@@ -420,6 +423,14 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2xqLXR1NHAzc3lCZ0p3VTY1bkppTFVndUpFVlVHTlNsS1dOeTFMSkk5QlJEVkFpcE5oWGRvTUhlUnc4MjZJVEt1a1NSYjJjQlNZa3k1Qk9XQzZrNzQwc0YzbXhoM3dDTEZPbk1XZUw5MmtxUWNNN19IeFliSzE4RS1PNVotUVJuZ3lDblVXV2FwYXVrR2E1bTl1NlB2WFczcTBfZ0ZwYzdhcFF2SThNYW1iY3BxajhzX1ZfRQ?oc=5",
+     "published": "2026-12-24T13:37:00+00:00",
+     "score": 1.373,
+     "source": "Production",
+     "title": "Wall Street Is Split Down the Middle on Whether Tesla Breaks Its 2023 Record - 24/7 Wall St.",
+     "topics": []
+    },
+    {
      "link": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
      "published": "2026-12-15T21:42:00+00:00",
      "score": 1.35,
@@ -431,64 +442,31 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SZHh6NVJaRzZiZy1TNDhUVmJjRG5URlpjbU5sSDlVY2p5LTUwbGZ0YW03V21fOG1aNDZKaEFOekpacnNjMy11WmxESk9WTjFuTlVLLQ?oc=5",
-     "published": "2026-12-25T05:00:00+00:00",
-     "score": 0.981,
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JYTNMLW9vTTM3MFZJUXJIc1B0WjUyUEVjSG9ENmhWbkJfMEdiZHZPWVEyODg0dW5fMFhxRUpWc3JhbUVWSkFGNUZfTEJycTZuR3JtMUxOd29fM1Nrc2ZqNHVub2cyMjE1a2FDZGpHWVdFdnpZLUpfNmVB?oc=5",
+     "published": "2026-12-25T12:53:16+00:00",
+     "score": 0.99,
      "source": "Autonomy",
-     "title": "Tesla sells first driverless Cybercab to private buyer - car delivers itself - AzerNews",
+     "title": "New Tesla Models 2027: Cybercab, Model Y L, Model 3 Prices and auto insurance costs - Beinsure",
      "topics": [
-      "autonomy"
+      "autonomy",
+      "production"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjJMc2VnNXJUSXI2RmtEUXdvWG1GUHR5bVFqRHQzcnNtMEQ3dnZ0TGpHYk5pNUxSaEM5aEVGVk9HX2U4SmJnbFN5MEkzZlJ3SUpCR21rM04yQkNPOG1mS3c5V3o0UUJpSDBxNndKTVllRllkei1nT29ONUg3ZUVYdjFLOU9VVElGVmt3UVNtVUpUOGRUdXdHQ3ZQa29NdFJIaHhJNFRfZC1PZXlXb1NR?oc=5",
-     "published": "2026-12-25T04:51:06+00:00",
-     "score": 0.977,
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2RtbXRLajQ3Tk55TWliWVVaVTFhemtpZjU2MlZlV1daQ0RFS2pLWm8xVHZVaTg2NEtBcXNocGpmcEJSN2FlQTVmQmszZWFuWDlwRDE4NnBqWmM0T3NDNGc1a1JGR2x5TWpmZmFFb1E4TFRsN3hmTC1mY2l3UE9PcnVwbmxsS1E?oc=5",
+     "published": "2026-12-25T12:18:56+00:00",
+     "score": 0.974,
      "source": "Autonomy",
-     "title": "EXPLAINED | Tesla Cybercab: Who Is Responsible When a Driverless Car Crashes? - Open Magazine",
-     "topics": [
-      "autonomy"
-     ]
+     "title": "2026.44.25.4 Official Tesla Release Notes - Software Updates - Not a Tesla App",
+     "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTRuWTBRTUhyREthSDBsLXZSRGZVYmRjSG1ELUJYS0xBd1pBbWtWUDY5SFFnVmdGcW1OeFVrX2VvV2lwMVJwSmdJRHFSVjhPbnFiWmZvQUpEOXNCMGo4akVaQ2F3Q0pleTZXUjdfQ3diSE9jdmRySXQyeWloZGdaM296bWhJeWhkUWJNUXVxdDdGOWVwUnhVbE1neVVhMjdIUmFWWk9Hcw?oc=5",
-     "published": "2026-12-25T04:34:09+00:00",
-     "score": 0.969,
-     "source": "Autonomy",
-     "title": "Two Months Later, Is Tesla\u2019s Robotaxi Still Compounding At 20% A Week? - CleanTechnica",
-     "topics": [
-      "autonomy"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVRaMmxYNjN6RDZwTjdEbGRGVmhsZ2lwZnFUbl94Mm81RDRLeU9XVVdGdHg2ZkJqMDVDVEVHS2dCWDB6eU83cWh3VVdtemc5TER0YjJGamE4S2o5TjB1NjBQck5EN3pnMkoyN3hMU1lBRF81STFwTUFXcG83Wl9KQWRkSXk3cTZqWnVGc0p4VkVWYmVSMWdCVFJSdVItTjRkcXlEZ0xBMXFBYjZD?oc=5",
-     "published": "2026-12-25T03:38:36+00:00",
-     "score": 0.943,
-     "source": "Autonomy",
-     "title": "Tesla delivered first Cybercab to private owner, it drove itself to his home - The Supercar Blog",
-     "topics": [
-      "autonomy"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjJCMWYtRFJYeGxKeXpjZmtYX1drTENfa1hDc3p0R1J5d2ptakliLUxrLWlrb0pLSDVISXlLM1NPSzFwd2wyd0pzTW9YTVlZcy1STXY2OFJVeUZYdzNsM0dvcEo4eHJQOUVDVzFvYklrMktfdXFiRVJJWm9vZTdEdjhQUEFzN0tqYVVITEZoUl8zSVp0TlVOVzU2dEfSAaIBQVVfeXFMTUc0NnNFV2lsNjlFMjZxRWtna3ZvdjVFRTExbFloWGZXVVpFMWJwRlNxbDA5ekRFMW15NElqaWJjMWJING00bkNhaG9XWXN0UWlGUkw0MWxoMjNyaFZCRk4xWkJROWlSMmdWX3NOUk9WYTdsVlY5QndRQmxzemJfbzVfMlJRT205ZFR0b2loN2Q1VlJpUllhWXR0a0NtSE1MNUx3?oc=5",
-     "published": "2026-12-25T03:34:36+00:00",
-     "score": 0.941,
-     "source": "Autonomy",
-     "title": "Austin man becomes first private owner of Tesla Cybercab - KXAN Austin",
-     "topics": [
-      "autonomy"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0djWF9lNzYzSDRvYmhPcWlRZWZoZGdpOGdFbWF3TW9ldWtzOUtyZkplcE5YZkc5a0U2OC1YMWJDdDZad3IxeURtWHlvNjR6V2tWdmlCSG5UVFp4YTh1eFU2OHoxUUdQV3h0WmNacElJYm1KR01hdU13MG1wc0tLT2FWTXByNVk?oc=5",
-     "published": "2026-12-25T02:45:27+00:00",
-     "score": 0.919,
-     "source": "Autonomy",
-     "title": "Tesla delivers first Cybercab to an external customer - KEYE",
-     "topics": [
-      "autonomy"
-     ]
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3FpT1p3MW02elRqNlp6SzlpVWtBRXZOMUhSNFZTNWFveS1Ydi1YYzM3Q2dNTlE4NTJZWVB5OGZrTVN2b084MEtiYVIzaURWS3Y3MGd6dFFzbmI0LTVqc3hieWVkdzRPQmd1VnRHbGdSNUlIM3FObHNSTF9jaW1uV2luWlFuWW5CVEpmZ1pxN3htb2hld1R1dW03Y1lvZlpxdFdIbFpxTEhRWk9OMkdEMnlick5uNHN3dUphQzcwTy14MXlVRlBXWHRieXhSSDRRcWwtckx3?oc=5",
+     "published": "2026-12-25T10:50:40+00:00",
+     "score": 0.933,
+     "source": "Production",
+     "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes? - TIKR.com",
+     "topics": []
     },
     {
      "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
@@ -508,20 +486,25 @@
      "source": "Electrek",
      "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
      "topics": []
+    },
+    {
+     "link": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+     "published": "2026-12-17T19:00:00+00:00",
+     "score": 0.9,
+     "source": "Electrek",
+     "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+     "topics": []
+    },
+    {
+     "link": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
+     "published": "2026-12-15T19:00:00+00:00",
+     "score": 0.9,
+     "source": "Electrek",
+     "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
+     "topics": []
     }
    ],
    "ventures": [
-    {
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXFBNERXTEw2R1gxQ3lVV0VoaXowZzFNbEI5WFJEQzMtVm9JdzVqQVpaWjZiMkNScXQ5VHVvN2dLMEp0d1MtN1p0OVcwNHVUMGs5UUY5STV2RW4wNU4xTjVsUng0dXVobTVqSlNxSmJURXZXS3kxM0x6aE5lUFBTYjNHRVlRcng3MXpWbnhuN2k3TDNZU3NveHRzRWt4dWFPU2V3QnJTVjh4a1kyZzJIWmN0T3A1elFmZzZWRmlSSjROMERST05RYnVnWHNnZHJCQ1ZjOEJaQWM3d1M2cHJ5YmtUNFNyenZnZkxfdEMtMU5BZ2tkWjdvXy1B0gH_AUFVX3lxTE40UFJJX285Z3g5Tl9KSlZmWGtFNkJOVWJBZG9ndEVDZWhLRTRkX0pGM2pheTJKVkJhMDBqQURWMEhVWjI4VUdiUUsyaExjM3Vmdjladk1xblJBWmpXcW9uSm15SmtOUG5ZMk5hRG9wa2xMMWVhVXMzQ0xnWnpxTERvMHo2cUNPTkdod1lVYUdLRzVITVJKRWMyNWltNU9oOTFvWHZsa1FKREpzZTVuNm1ERjFCcEpUMXFtVUFIa0FnMTZxbmZPQUc4Nk9lcGVwNFUwQURGMlVVU1hpOXBaVlJUcUptVVlZZFFOM0RsQkplM2Y5cllVLWx1OTRQVWJZWQ?oc=5",
-     "published": "2026-12-24T12:30:24+00:00",
-     "score": 1.568,
-     "source": "Neuralink",
-     "title": "Elon Musk's brain chip could restore sight to blind people; first human implant awaits FDA approval - Business Today",
-     "topics": [
-      "neurotech",
-      "regulatory"
-     ]
-    },
     {
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYzlaR3BRYzE1NWw1a3cycm9kbUVBSXpCSW1RTEJDejRaSlZtNkl4Q3VobDFoaVk3R09faEJnY2plN3BkTnB0Q3UwX25HaHdDVnZpYThMeG1nMGpMbmFvQk91TFFqNHdMTnZoUk1ManRhOUtEbFozT1dSU04wa2VEOUZQVHloSUxMX1U0OXNPemd3MFNK?oc=5",
      "published": "2026-12-10T08:00:00+00:00",
@@ -545,6 +528,44 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTJJMnhJZ3NlbmNxMmdpZG52Unh2S1g0end0VDVHd1g3c2Y5ZGd6T3QwazBhYlJicEJLR2xGMGNNeVphQy1yRGVlNVdNNHpfLUVSUFk0VHI4ZVVYTTBPSXFwbGpQLVBFNmJJd1FzaXdiR2pKd1YxZktjV2VtZEUwZTk1MjVKNEhCSkotdVpVS1IxbjVYSE93LVY0N3NzODA?oc=5",
+     "published": "2026-12-25T12:28:12+00:00",
+     "score": 0.978,
+     "source": "Grok",
+     "title": "Getting Grok AI Without the Friction: A Practical Guide for Heavy AI Users - Quasa.io",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
+     "published": "2026-12-25T11:51:50+00:00",
+     "score": 0.961,
+     "source": "Grok",
+     "title": "Musk Revises Grok 4.8 Plans, Announces Beta Version - ForkLog",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2NYcUlGWkNXTUROOHpfY2RvOGlibkVudVVScnNZYS1GN3dZa1VkRFhEVTU3STExd2MxdVBSUE52LWJJcFQycDlycGU4SGNXTmlhbFNucFZqSVg4RXpHZWNXRnlaVjZPMmRTTTlLQWdZaWswWjE1TVY4YXFmcnBCSzFFYWQ5Q1hxdjhhNFRUeFhtb0NGRXEyem8waG94RE9nX3NCSnlFeEJONFk4d1F2RjNiczdxWHo5UjVB?oc=5",
+     "published": "2026-12-21T22:29:42+00:00",
+     "score": 0.9,
+     "source": "Grok",
+     "title": "Elon Musk\u2019s Grok University Launches 4 Free AI Credentials For 2027 - Forbes",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnFWWmFtblBKWTlpMTFjeF9zdTNfNzFfUWZUeFZlS3BId3paWm9yRWo0eVRqcE5hT1VmOGhMVUtUc2RHemN5eUl2dEtYS3duWFMyc0xmb3BrZjVNcktyRTFlSFpuUTRkczVEaGVteDA3aGJnS2pwNU1fbXI3eC1DQ3BXQVA5cldMNHdGdC1WY2YxMHM0Z1I0MkQxcW8?oc=5",
+     "published": "2026-12-21T02:00:59+00:00",
+     "score": 0.9,
+     "source": "X",
+     "title": "Elon Musk launches 'XChat', a WhatsApp-like messaging app; what are its features? - TechPana",
+     "topics": []
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObDhtY2E4aGJ3UXZUUUtVd1VvcVFRWjBvcUtIRU9DeG9tVFFYRmFqVGlMbldVVTIzT2gwbGhZdUlQT3h5WW0yZ0NMU1JmWVo0X1o5RFBnV05EOUU0MS0yVTgtYTQ2ZXJkOFlMUXh4dkd5N2tfOTRnYXBuQl8tTTJrQlVsVnJKTUJ2TTR3bjE1aUNtX1FNWGFHS3dhRjZvZHRzM0ZIMlkyVQ?oc=5",
      "published": "2026-12-10T08:00:00+00:00",
      "score": 0.9,
@@ -552,6 +573,36 @@
      "title": "Boring Company plans launch shaft on West End Avenue, permit documents show - WSMV",
      "topics": [
       "tunnels"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGMxR1NrZkRLc0FDVXYxZGtPZTBNVVVoZlVhMlhHSmdVUFE0RkZPM2sxb3AxVHVIT3ZITVJHNEFhcUp1allmOWh6RklHMmRHSmpLeml6VzhwdktBRkFZejBwcmpsbWotN0QyUnI3X0RYZjJRQkVxVDlSQ09UaDdMdXdFWTlDR2FldnRyWEsyZmpsOWlIb1Q3ZWNGVzFzajlKdmw0ZWN1ZW5LTjkxUTFlR1owcFhtYTNDOUFrRjJDYlNRZTlxNnhjRUxlVVdnTmc0QmdwYQ?oc=5",
+     "published": "2026-12-25T09:23:31+00:00",
+     "score": 0.893,
+     "source": "Neuralink",
+     "title": "Neuralink Implants First ALS Trial Patient, Plans FDA Filing 90 Days After Twentieth - Tech Times",
+     "topics": [
+      "neurotech"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hb2ZucTd2dkY3X1poMExJQl9nbFlSdEM2U0VQV3I1TGlYNGxmaDlaNC1EME1HeXFzTkU3d1NBc3hTVjNFTURGdGZtNjZfcGNOU040Q1dSLWs0ZUVxNUZsUjVYZkh6MWs?oc=5",
+     "published": "2026-12-25T09:21:54+00:00",
+     "score": 0.892,
+     "source": "Grok",
+     "title": "Gemini Helium vs Grok 4.8: Grok Has No Model ID Yet - OrcaRouter",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYjIxNjAwYlc2Wm5JNVVuVkM2Z09ycGs5QlN0ZkUzQ1FxMzRVN2VJNklqRkJHSXJrY2hRWm8ySlpleWZZVmFjMXBacXZvM0E3LVlGV0c0OFBGVnFiMVNmSW9PRVBpOFVYRHZmSkw4WlZncGZ6VWNUc3J2cVVfTmVnQkFjWDU3MGJQU3ZmUk5HNFQ4QjlEX3RPV2Q5NXpXN3Y3eVJqRWNVMktKQXVWb2ZPYnNINWpsX01zS2I1WERna1I1LXIwMEVYZFRwUUdyclJ6SGo4UkZITFhxYV9MZFdkaFRuNNIB6AFBVV95cUxOd2tBVG5iRW9sNHYyX1N0UHJIMmtYVWVjUHpnZXFlSjhHY01KN1VGd3lFbDRTWExNemVBd0lJLTYwR1ZKWXVWQzRKY1hTOTAzOEhCNGFjYTk4dzNLUmVodHVIdE5uTlBad3BUUl9BNTR3eXFOeDNwTHI1Y2V4b0JaeTZReVc5ejR6ZnVWb01maGNCb3RXNmhxczBGdkdGNVNqOVZBVEg4NzIyRFFTVkxNTkEzME05alJkZms3ald4eG9BN0d5Uk5qeFNHQklCcWlxaUE3enljenRzeFFBM0l4U0VFLWVSVTBI?oc=5",
+     "published": "2026-12-25T05:22:13+00:00",
+     "score": 0.781,
+     "source": "Grok",
+     "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas - The Economic Times",
+     "topics": [
+      "ai"
      ]
     },
     {
@@ -641,72 +692,9 @@
       "neurotech",
       "regulatory"
      ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmk1NGhsMGpsLVQ0MlhoS19kY284S1VNQVZJMjlUaU5od0FfNjctMFZvT2FCek55RzlRSkthUFp4Y2Faa2VDX19yNFZJU0ZNR1FCakNzMEc2WnJWdVdpNU9VbXpaV3dFWkRodDJ3dmNGc0dsTUVMVGFVQ0VNanVEQg?oc=5",
-     "published": "2026-12-11T08:22:23+00:00",
-     "score": 0.75,
-     "source": "Neuralink",
-     "title": "Neuralink wins FDA approval for first pivotal brain-implant trial in U. S. - the-innovation.org",
-     "topics": [
-      "neurotech",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmYyTmtKWmtKZTVhMVBSWmRHWURVdFEzcjNfX04tVlY2djFuYlZXam5wNFJBYnVjM2hSUG5XSHN3M1VnRjJOaXhrMm1QMGVKZkxHX04xOTYyaG9qU1I2UUctbXFXNlJQVjcxTHhiVXRyQkdXWlAtUF9WYTdPaG5LWERoRDE5bXZmOXV0dWZ5YjdNOGJUT2xNSDJMS0xaN1l0eXRNWVE2Sm1iOFZHVml2WTVST29zMlJsbkpoOUtNRHZJeUU?oc=5",
-     "published": "2026-12-10T08:00:00+00:00",
-     "score": 0.75,
-     "source": "Neuralink",
-     "title": "Texas awards Neuralink nearly $6M grant for Del Valle semiconductor facility - Community Impact",
-     "topics": [
-      "neurotech"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
-     "published": "2026-12-07T08:00:00+00:00",
-     "score": 0.75,
-     "source": "Neuralink",
-     "title": "FDA Approves Pivotal Clinical Trial for Neuralink\u2019s Brain-Computer Interface - SingularityHub",
-     "topics": [
-      "neurotech",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFNvSHFoWWEzZ2lPUTNZRjl5V1dzb0NaeU9xQ1Y3SWhPeUIyU0FTZk1yQ3JablZxd2M2QkxkeGdiazRvZGw0ZTNNSnVORGw3OGRjWDFCOEZkTl9lRWVrS01WSlZURGc1azl6ekpocjJ4SmxubjBMQ2FYSkVIWUxxdUhMZ3V1MEFiaU8wUlpaMjlERGlocEhxaUlWN1ZVVjRuRjZUVVdkRQ?oc=5",
-     "published": "2026-12-10T08:00:00+00:00",
-     "score": 0.75,
-     "source": "Neuralink",
-     "title": "Neuralink Awarded $5.8 Million Texas Semiconductor Innovation Fund Grant - Texas Border Business",
-     "topics": [
-      "neurotech"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekttRU4wRV93MU5BeXZPbE00bnlBMk9NVlZfd0VVTTNfZ1RTVXhjcC1JV3ZQbXBBT2VSOVlIWDZyREZCUTRGejg5UHJYdEdab3VCdXJRT0o2bE9vVlBHX0RSdXgwVGtlc292eHdvclNGX3AyWWpvVWVFOFMxQ3dkT1ZYN0RHTG5qS0ZQRG9Ua3VvM3M1YV9zbndxT1VZRUxXNVJqZ2RIRTI?oc=5",
-     "published": "2026-12-21T19:09:40+00:00",
-     "score": 0.75,
-     "source": "Boring",
-     "title": "Vegas Loop Paradise Tunnels Get Clark County Approval - Hoodline",
-     "topics": [
-      "tunnels",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFBLdXFhLWRCNHZYMW9EeW5lbXZqb050QTFxcS1LYzNnV3lMUGhxR0dPdmsyUlhkb0cyZ0ZjdHNHR0VoUkVmX1FRc3dfZEp4UGNsQnBpekdIZHNPa3ZoVWc5MEJtaThqampLZEhJWU1QaC04NkxyZ05aSVhWSDlWakl2UHRVQWYzcU5HTFRxaldmeVRZVFdsUGx3MWUyMTgzLWVIZ1I0TXV1MEhjLWlzemtpelFETXRHSV9RYQ?oc=5",
-     "published": "2026-12-23T14:30:00+00:00",
-     "score": 0.6,
-     "source": "xAI",
-     "title": "Family files wrongful-death lawsuit against SpaceX in Texas district court - Dallas Observer",
-     "topics": [
-      "regulatory"
-     ]
     }
    ]
   }
  },
- "fetched_at": "2026-12-25T05:41:15.716430+00:00"
+ "fetched_at": "2026-12-25T13:15:40.787980+00:00"
 }

@@ -2042,7 +2042,18 @@
     "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
+     },
+     {
+      "official": true,
+      "publisher": "SpaceX",
+      "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+     }
+    ]
    },
    {
     "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
@@ -2474,5 +2485,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-25T05:41:23.110705+00:00"
+ "fetched_at": "2026-12-25T13:15:50.087565+00:00"
 }
