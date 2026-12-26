@@ -107,7 +107,7 @@
     14,
     12,
     19,
-    10,
+    11,
     19,
     15
    ],
@@ -255,16 +255,6 @@
     "top_provider": "ExPace"
    },
    {
-    "count": 5,
-    "last_net": "2026-08-10T12:02:00Z",
-    "lat": 19.618452,
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "lon": 110.955356,
-    "name": "201",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
     "count": 4,
     "last_net": "2026-12-24T14:27:00Z",
     "lat": 28.247059,
@@ -333,6 +323,16 @@
     "name": "Launch Area 130",
     "spacex": false,
     "top_provider": "CAS Space"
+   },
+   {
+    "count": 4,
+    "last_net": "2026-08-10T12:02:00Z",
+    "lat": 19.618452,
+    "location": "Wenchang Space Launch Site, People's Republic of China",
+    "lon": 110.955356,
+    "name": "201",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 3,
@@ -523,6 +523,16 @@
     "name": "Rizhao offshore launch location",
     "spacex": false,
     "top_provider": "Galactic Energy"
+   },
+   {
+    "count": 1,
+    "last_net": "2026-10-09T07:43:00Z",
+    "lat": 34.804223,
+    "location": "Vandenberg SFB, CA, USA",
+    "lon": -120.58887,
+    "name": "TP-01",
+    "spacex": false,
+    "top_provider": "Northrop Grumman Space Systems"
    },
    {
     "count": 1,
@@ -1973,7 +1983,7 @@
    "spacex_sampled": 85,
    "spacex_share": 0.425,
    "window": {
-    "from": "2026-05-11",
+    "from": "2026-05-12",
     "to": "2026-12-24"
    }
   },
@@ -2485,5 +2495,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-25T23:45:14.660437+00:00"
+ "fetched_at": "2026-12-26T04:58:39.645745+00:00"
 }
