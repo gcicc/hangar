@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 140,
+  "times_seen": 141,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 215,
+  "times_seen": 216,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 222,
+  "times_seen": 223,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 195,
+  "times_seen": 196,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 139,
+  "times_seen": 140,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 123,
+  "times_seen": 124,
   "outlets": [
    "Optimus"
   ]
@@ -142,7 +142,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 40,
+  "times_seen": 41,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -164,7 +164,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 56,
+  "times_seen": 57,
   "outlets": [
    "Starlink"
   ]
@@ -184,7 +184,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 9,
+  "times_seen": 10,
   "outlets": [
    "Production",
    "Humanoids"
@@ -205,7 +205,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 111,
+  "times_seen": 112,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -225,7 +225,7 @@
   "topics": [],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 7,
+  "times_seen": 8,
   "outlets": [
    "Production"
   ]
@@ -246,7 +246,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 58,
+  "times_seen": 59,
   "outlets": [
    "Autonomy"
   ]
@@ -267,7 +267,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 285,
+  "times_seen": 286,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -289,7 +289,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 33,
+  "times_seen": 34,
   "outlets": [
    "Optimus"
   ]
@@ -309,7 +309,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starlink"
   ]
@@ -349,7 +349,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 22,
+  "times_seen": 23,
   "outlets": [
    "TSLA"
   ]
@@ -367,9 +367,49 @@
   "topics": [],
   "primary": false,
   "last_seen": "2026-12-26",
-  "times_seen": 12,
+  "times_seen": 13,
   "outlets": [
    "TSLA"
+  ]
+ },
+ {
+  "statement": "Russia plans to complete Starlink-Like satellite network by 2028 - AzerNews",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92OTd2SkxnWGpqNUxYWDNIUzVJM2dqVGVabzBFdmZnWHNTRkJHWnBPTDhINTJyUU5CX3FTbUlzNnNKYTNaWEw1WGxCYkt5VklIZFdPOA?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-26",
+  "times_seen": 1,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Russia plans to finish rolling out its answer to Starlink by 2028 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVMNWIyMUFvXzBDTmhEblJnMEVoZTJsUTRtMGdaeTRiZFAxS0hITWkxbWJWTFdvNzlDQURyTEhLVW8wQjVHckVOc3RwZkV2QjZPR1ROOEVlcE5zbjZOdy1jN1nSAXBBVV95cUxNdnRMMVVUYzIwaFdtTXdacC1JU2F2V1hsT3VPdGI2SlhVZGNOUlI4MEZOc1ZkT1FlOUFFSDdObDVfTlAwRnlwa1NjenNtcXAtNGxhQzAtbzRBN3FvTUdzZlJ4X0o0aHdtTDctNVZqRnk1?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-26",
+  "times_seen": 1,
+  "outlets": [
+   "Starlink"
   ]
  },
  {
@@ -2406,48 +2446,6 @@
   "times_seen": 1,
   "outlets": [
    "Optimus"
-  ]
- },
- {
-  "statement": "SpaceX targets weekly Starship launches in 2027 ... - eeNews Europe",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55a0hMYXN4YVVLYUxFUjlURzJCQzFaUlZUM1dvcWQtT1BGaVUwZ1U0VC1BckxFbHZpenNwb2ZVZTIyaERyMkRyUlpWdUxfdGplSlBHRnZMYUdacTRhejhZdkR6NExubm1hOURsSklJVkJfUzduVV9leA?oc=5",
-  "first_seen": "2026-10-23",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-28",
-  "times_seen": 22,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "Tesla earnings call: Targets 5 million cars a year by 2030, says 2027 Megapack supply nearly sold out - investingLive",
-  "entity": "Tesla",
-  "horizon_phrase": "by 2030",
-  "horizon": "2030-12-31",
-  "horizon_precision": "year",
-  "quantity": "5 million cars",
-  "source": "Energy",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzgtb0JLLW12MWtVNVNBYW9USTlIbXZLWVRDTUR5WG9WQW9Gc2phdG5RNkNkZkF0RlR3RTBJeDZXQU5LQ01MWTlxaDF1dmY4UDJyV3V2ZE1LRHhGanF2ZDFmT3Vabmw1V0ZnZkpJRFVYQlZUTTZZbzJxclpuTTJWakMwUGk4MDMxN0JMdkQzN3BpTDVRS25KbE12cUE3YWRwVVUzeHZiUXZuZDdhVUpMcHliVjRDSnJ0SXAxM25KLVhFVFhzaFFxT3I1TzF4QQ?oc=5",
-  "first_seen": "2026-10-21",
-  "topics": [
-   "energy",
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-27",
-  "times_seen": 27,
-  "outlets": [
-   "Energy"
   ]
  }
 ]

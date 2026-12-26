@@ -127,46 +127,35 @@
     8,
     11,
     8,
-    8
+    9
    ]
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "lat": 34.632,
-   "lon": -120.611,
-   "mission": "Starlink Group 15-21",
+   "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
+   "lat": 36.631333,
+   "lon": 121.198361,
+   "mission": "Geely Constellation Group 07?",
    "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T20:07:45Z",
-   "net_precision": "SEC",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
+   "net_precision": "HR",
    "orbit": "LEO",
-   "pad": "Space Launch Complex 4E",
-   "pad_location": "Vandenberg SFB, CA, USA",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9 Block 5",
+   "pad": "Haiyang offshore launch location",
+   "pad_location": "Haiyang Oriental Spaceport",
+   "provider": "China Rocket Co. Ltd.",
+   "rocket": "Smart Dragon 3",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "url": "https://nextspaceflight.com/launches/details/fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "webcast_live": false,
-   "webcasts": [
-    {
-     "official": true,
-     "publisher": "The Space Devs",
-     "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
-    },
-    {
-     "official": true,
-     "publisher": "SpaceX",
-     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
-    }
-   ]
+   "webcasts": []
   },
   "pads": [
    {
-    "count": 54,
+    "count": 55,
     "last_net": "2027-01-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -267,7 +256,7 @@
    },
    {
     "count": 4,
-    "last_net": "2026-12-26T05:30:00Z",
+    "last_net": "2026-12-26T03:30:00Z",
     "lat": 62.92883,
     "location": "Plesetsk Cosmodrome, Russian Federation",
     "lon": 40.457098,
@@ -327,16 +316,6 @@
    },
    {
     "count": 4,
-    "last_net": "2026-10-14T11:40:00Z",
-    "lat": 40.91491,
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "lon": 100.245488,
-    "name": "Launch Area 96A",
-    "spacex": false,
-    "top_provider": "LandSpace"
-   },
-   {
-    "count": 4,
     "last_net": "2026-09-20T04:03:00Z",
     "lat": 40.8182,
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
@@ -374,6 +353,16 @@
     "name": "43/3 (43L)",
     "spacex": false,
     "top_provider": "Russian Space Forces"
+   },
+   {
+    "count": 3,
+    "last_net": "2026-10-14T11:40:00Z",
+    "lat": 40.91491,
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "lon": 100.245488,
+    "name": "Launch Area 96A",
+    "spacex": false,
+    "top_provider": "LandSpace"
    },
    {
     "count": 3,
@@ -668,6 +657,28 @@
   ],
   "previous": [
    {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-21",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "net": "2026-12-26T22:28:02Z",
+    "net_precision": "SEC",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
+    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
     "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
@@ -690,16 +701,16 @@
     "webcasts": []
    },
    {
-    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
     "id": "82949491-5117-4e7c-8d48-10304d2868ca",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
     "lat": 62.92883,
     "lon": 40.457098,
-    "mission": "Kosmos (EKS 7/Tundra 7?)",
+    "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
     "mission_type": "Government/Top Secret",
-    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "net": "2026-12-26T05:30:00Z",
-    "net_precision": "HR",
+    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+    "net": "2026-12-26T03:30:00Z",
+    "net_precision": "MIN",
     "orbit": "Elliptical",
     "pad": "43/4 (43R)",
     "pad_location": "Plesetsk Cosmodrome, Russian Federation",
@@ -1020,14 +1031,14 @@
     "webcasts": []
    },
    {
-    "description": "Classified satellite(s) for the Russian military.",
+    "description": "Note: Payload identities and Kosmos designation uncertain.\r\n\r\n4 classified satellites for the Russian military, presumably for optical reconnaissance purposes.",
     "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara_1.2_-_ko_image_thumbnail_20261211063000.jpeg",
     "lat": 62.927319,
     "lon": 40.574897,
-    "mission": "Kosmos (Unknown Payload)",
+    "mission": "Kosmos 2622-2625?",
     "mission_type": "Government/Top Secret",
-    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+    "name": "Angara 1.2 | Kosmos 2622-2625?",
     "net": "2026-12-11T10:50:00Z",
     "net_precision": "MIN",
     "orbit": "SSO",
@@ -1964,52 +1975,30 @@
     "url": "https://nextspaceflight.com/launches/details/9648124f-8568-46d2-86d7-4b4d6f12187f",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "HawkEye 360 is a a space-based civil global intelligence satellite network using radio frequency (RF) technology to help monitor transportation across air, land and sea and assist with emergencies, and to provide civil SIGINT (Signal Intelligence) mission.\r\n\r\nThe constellation of small satellites (named Hawk ) will collect information on specific radio signals worldwide to provide high-precision r",
-    "id": "7766f3bb-674c-4c71-b986-963bd633fcfe",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-    "lat": -39.262833,
-    "lon": 177.864469,
-    "mission": "We're Not Hawking Around (3x HawkEye 360)",
-    "mission_type": "Earth Science",
-    "name": "Electron | We're Not Hawking Around (3x HawkEye 360)",
-    "net": "2026-10-23T07:11:00Z",
-    "net_precision": "MIN",
-    "orbit": "SSO",
-    "pad": "Rocket Lab Launch Complex 1A",
-    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "provider": "Rocket Lab",
-    "rocket": "Electron",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/7766f3bb-674c-4c71-b986-963bd633fcfe",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 84,
-   "spacex_share": 0.42,
+   "spacex_sampled": 85,
+   "spacex_share": 0.425,
    "window": {
-    "from": "2026-05-14",
+    "from": "2026-05-15",
     "to": "2026-12-26"
    }
   },
   "upcoming": [
    {
-    "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+    "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
     "id": "82949491-5117-4e7c-8d48-10304d2868ca",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193901.jpeg",
     "lat": 62.92883,
     "lon": 40.457098,
-    "mission": "Kosmos (EKS 7/Tundra 7?)",
+    "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
     "mission_type": "Government/Top Secret",
-    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "net": "2026-12-26T05:30:00Z",
-    "net_precision": "HR",
+    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+    "net": "2026-12-26T03:30:00Z",
+    "net_precision": "MIN",
     "orbit": "Elliptical",
     "pad": "43/4 (43R)",
     "pad_location": "Plesetsk Cosmodrome, Russian Federation",
@@ -2052,27 +2041,32 @@
     "mission": "Starlink Group 15-21",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-26T20:07:45Z",
+    "net": "2026-12-26T22:28:02Z",
     "net_precision": "SEC",
     "orbit": "LEO",
     "pad": "Space Launch Complex 4E",
     "pad_location": "Vandenberg SFB, CA, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
+    "status": "In Flight",
+    "status_name": "Launch in Flight",
     "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
     "webcast_live": false,
     "webcasts": [
      {
       "official": true,
+      "publisher": "SpaceX",
+      "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+     },
+     {
+      "official": false,
       "publisher": "The Space Devs",
       "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
      },
      {
-      "official": true,
-      "publisher": "SpaceX",
-      "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
+      "official": false,
+      "publisher": "Spaceflight Now",
+      "url": "https://www.youtube.com/watch?v=YQo5e6UHRyY"
      }
     ]
    },
@@ -2171,18 +2165,13 @@
     "webcasts": [
      {
       "official": true,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=uIQvVStUl_k"
-     },
-     {
-      "official": true,
       "publisher": "SpaceX",
       "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
      },
      {
       "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ"
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=uIQvVStUl_k"
      }
     ]
    },
@@ -2209,18 +2198,13 @@
     "webcasts": [
      {
       "official": true,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY"
-     },
-     {
-      "official": true,
       "publisher": "SpaceX",
       "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
      },
      {
       "official": false,
-      "publisher": "SPACE AFFAIRS",
-      "url": "https://www.youtube.com/watch?v=sS0NXLyR0k4"
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY"
      }
     ]
    },
@@ -2506,5 +2490,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-26T18:40:30.516547+00:00"
+ "fetched_at": "2026-12-26T23:26:28.581243+00:00"
 }
