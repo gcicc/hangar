@@ -109,7 +109,7 @@
     19,
     11,
     19,
-    18
+    19
    ],
    "partial": [
     false,
@@ -132,26 +132,37 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
-   "lat": -39.260881,
-   "lon": 177.865826,
-   "mission": "BlackSky Gen-3 7",
+   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193950.jpeg",
+   "lat": 5.236,
+   "lon": -52.775,
+   "mission": "IRIDE 1",
    "mission_type": "Earth Science",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00Z",
-   "net_precision": "HR",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "net_precision": "SEC",
    "orbit": "LEO",
-   "pad": "Unknown Pad",
-   "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "pad_location": "Guiana Space Centre, French Guiana",
+   "provider": "Avio S.p.A",
+   "rocket": "Vega-C",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "Avio SpA",
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U"
+    },
+    {
+     "official": true,
+     "publisher": "European Space Agency, ESA",
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
+    }
+   ]
   },
   "pads": [
    {
@@ -165,7 +176,7 @@
     "top_provider": "SpaceX"
    },
    {
-    "count": 29,
+    "count": 28,
     "last_net": "2027-01-31T00:00:00Z",
     "lat": 28.56194122,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -216,16 +227,6 @@
    },
    {
     "count": 7,
-    "last_net": "2026-12-26T11:40:00Z",
-    "lat": 40.960482,
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "lon": 100.298059,
-    "name": "Launch Area 94 (SLS-2 / 603)",
-    "spacex": false,
-    "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 7,
     "last_net": "2026-12-14T12:34:00Z",
     "lat": -39.262833,
     "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -233,6 +234,16 @@
     "name": "Rocket Lab Launch Complex 1A",
     "spacex": false,
     "top_provider": "Rocket Lab"
+   },
+   {
+    "count": 6,
+    "last_net": "2026-12-26T11:40:00Z",
+    "lat": 40.960482,
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "lon": 100.298059,
+    "name": "Launch Area 94 (SLS-2 / 603)",
+    "spacex": false,
+    "top_provider": "China Aerospace Science and Technology Corporation"
    },
    {
     "count": 5,
@@ -313,6 +324,16 @@
     "name": "201",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
+   },
+   {
+    "count": 3,
+    "last_net": "2027-01-29T00:00:00Z",
+    "lat": -39.260881,
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "lon": 177.865826,
+    "name": "Unknown Pad",
+    "spacex": false,
+    "top_provider": "Rocket Lab"
    },
    {
     "count": 3,
@@ -453,16 +474,6 @@
     "name": "Satish Dhawan Space Centre First Launch Pad",
     "spacex": false,
     "top_provider": "Skyroot Aerospace"
-   },
-   {
-    "count": 2,
-    "last_net": "2027-01-29T00:00:00Z",
-    "lat": -39.260881,
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "lon": 177.865826,
-    "name": "Unknown Pad",
-    "spacex": false,
-    "top_provider": "Rocket Lab"
    },
    {
     "count": 1,
@@ -653,6 +664,16 @@
     "name": "Mu Center",
     "spacex": false,
     "top_provider": "Japan Aerospace Exploration Agency"
+   },
+   {
+    "count": 1,
+    "last_net": "2027-02-15T00:00:00Z",
+    "lat": 34.7556,
+    "location": "Vandenberg SFB, CA, USA",
+    "lon": -120.6224,
+    "name": "Space Launch Complex 2W",
+    "spacex": false,
+    "top_provider": "Firefly Aerospace"
    }
   ],
   "passengers": [
@@ -666,6 +687,28 @@
    }
   ],
   "previous": [
+   {
+    "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
+    "lat": -39.260881,
+    "lon": 177.865826,
+    "mission": "BlackSky Gen-3 7",
+    "mission_type": "Earth Science",
+    "name": "Electron | BlackSky Gen-3 7",
+    "net": "2026-12-27T12:45:00Z",
+    "net_precision": "HR",
+    "orbit": "LEO",
+    "pad": "Unknown Pad",
+    "pad_location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "provider": "Rocket Lab",
+    "rocket": "Electron",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+    "webcast_live": false,
+    "webcasts": []
+   },
    {
     "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
     "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -1963,63 +2006,19 @@
     "url": "https://nextspaceflight.com/launches/details/f6af629d-39b5-4f86-bc0c-f8776444a858",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
-    "id": "3621085f-deae-4f89-bd54-c0f96ee44421",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "lat": 40.960482,
-    "lon": 100.298059,
-    "mission": "Yaogan 53-07 to 09/56-19 to 21",
-    "mission_type": "Government/Top Secret",
-    "name": "Long March 4B | Yaogan 53-07 to 09/56-19 to 21",
-    "net": "2026-10-23T19:25:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Launch Area 94 (SLS-2 / 603)",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 4B",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/3621085f-deae-4f89-bd54-c0f96ee44421",
-    "webcast_live": false,
-    "webcasts": []
    }
   ],
   "totals": {
    "previous_sampled": 200,
    "share_caveat": "Share of the most recent orbital launches fetched, over the window shown. Not a share of all launches, and not a fixed calendar period - the window moves with every refresh.",
-   "spacex_sampled": 85,
-   "spacex_share": 0.425,
+   "spacex_sampled": 84,
+   "spacex_share": 0.42,
    "window": {
-    "from": "2026-05-15",
+    "from": "2026-05-17",
     "to": "2026-12-27"
    }
   },
   "upcoming": [
-   {
-    "description": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
-    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_thumbnail_20251209044052.jpeg",
-    "lat": 40.960482,
-    "lon": 100.298059,
-    "mission": "Yaogan 56-04 to 09",
-    "mission_type": "Government/Top Secret",
-    "name": "Long March 4B | Yaogan 56-04 to 09",
-    "net": "2026-12-26T11:40:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Launch Area 94 (SLS-2 / 603)",
-    "pad_location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "rocket": "Long March 4B",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-    "webcast_live": false,
-    "webcasts": []
-   },
    {
     "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
     "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -2095,7 +2094,7 @@
     "mission": "BlackSky Gen-3 7",
     "mission_type": "Earth Science",
     "name": "Electron | BlackSky Gen-3 7",
-    "net": "2026-12-27T12:15:00Z",
+    "net": "2026-12-27T12:45:00Z",
     "net_precision": "HR",
     "orbit": "LEO",
     "pad": "Unknown Pad",
@@ -2508,8 +2507,30 @@
     "url": "https://nextspaceflight.com/launches/details/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Tech",
+    "id": "d1a3807e-f304-467c-a095-e08b86924347",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_thumbnail_20240605174157.jpeg",
+    "lat": 34.7556,
+    "lon": -120.6224,
+    "mission": "QuickSounder",
+    "mission_type": "Earth Science",
+    "name": "Firefly Alpha Block 2 | QuickSounder",
+    "net": "2027-02-15T00:00:00Z",
+    "net_precision": "DAY",
+    "orbit": "SSO",
+    "pad": "Space Launch Complex 2W",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "Firefly Aerospace",
+    "rocket": "Firefly Alpha Block 2",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/d1a3807e-f304-467c-a095-e08b86924347",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-27T04:49:32.433025+00:00"
+ "fetched_at": "2026-12-27T12:48:32.574789+00:00"
 }

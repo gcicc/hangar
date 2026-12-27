@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 141,
+  "last_seen": "2026-12-27",
+  "times_seen": 142,
   "outlets": [
    "Autonomy",
    "Production"
@@ -35,8 +35,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 216,
+  "last_seen": "2026-12-27",
+  "times_seen": 217,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -57,8 +57,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 223,
+  "last_seen": "2026-12-27",
+  "times_seen": 224,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -79,8 +79,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 196,
+  "last_seen": "2026-12-27",
+  "times_seen": 197,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -100,8 +100,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 140,
+  "last_seen": "2026-12-27",
+  "times_seen": 141,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 124,
+  "last_seen": "2026-12-27",
+  "times_seen": 125,
   "outlets": [
    "Optimus"
   ]
@@ -141,8 +141,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 41,
+  "last_seen": "2026-12-27",
+  "times_seen": 42,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -163,8 +163,8 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 57,
+  "last_seen": "2026-12-27",
+  "times_seen": 58,
   "outlets": [
    "Starlink"
   ]
@@ -183,8 +183,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 10,
+  "last_seen": "2026-12-27",
+  "times_seen": 11,
   "outlets": [
    "Production",
    "Humanoids"
@@ -204,8 +204,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 112,
+  "last_seen": "2026-12-27",
+  "times_seen": 113,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -224,8 +224,8 @@
   "first_seen": "2026-12-25",
   "topics": [],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 8,
+  "last_seen": "2026-12-27",
+  "times_seen": 9,
   "outlets": [
    "Production"
   ]
@@ -245,10 +245,132 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 59,
+  "last_seen": "2026-12-27",
+  "times_seen": 60,
   "outlets": [
    "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla begins Optimus humanoid production with first deliveries slated by end of 2027 - Travel Tomorrow",
+  "entity": "Tesla",
+  "horizon_phrase": "by end of 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWlGOVUwM1V1bV80LTA5YU1Gc2ViSmhzYTNkU0FFbnFYSzdHZDY5QTZ0MEkxZlZaQUk5ZU9wQ1ZpUEtVTDczSFc0WkNRV0piR0NmOGhzYjNMLTRoR053bDN4eEdiRjMybWNuRUFoSHZmNGk3bTdiclc3aUJnZ3gwcEpVZ25Dd3BSQW43Z3FGdDJFRTNmNkhjSTNMVDBDMW5hajJ3MXBiajk4cF9HNktIdTVB?oc=5",
+  "first_seen": "2026-10-26",
+  "topics": [
+   "optimus",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 35,
+  "outlets": [
+   "Optimus"
+  ]
+ },
+ {
+  "statement": "Russia plans to finish Rassvet, its Starlink rival, by 2028 - The Defence Blog",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamVYRzZUbjFxdlJvOUozY19LY0VYX1hmbXM5ZWtCcjRad3Z5ejVJR2ZXU3V4Z3pKTEFXbVJlUlRMdjNKZ3pVZVhNOW1PMGZVSXZfdXJKSnFYQjFkZjQwdm9EZ1lMTUNlYWFER3BPTnBlM1hTSTQydXg5Y0dKcVpiaEJTZzk3ZkVjODE40gGQAUFVX3lxTE1hUmtMT1hGc2dzX0x1ejRDZDdhRFpyZENWanlqSWFURzJDYndwVm9TQWpMdlVEbi00LVYwa21lcHdWUlFpR0VSRFRlUHlOUEE1c0tlRS10TUYwel9BUzJmN3FCMl9sNExaclNaRzhDaGs0TVlwRWhQQ1FveVg2blBreEwzNzdMUDJEZUVWdFRSQw?oc=5",
+  "first_seen": "2026-12-25",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 6,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 24,
+  "outlets": [
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Russia plans to complete Starlink-Like satellite network by 2028 - AzerNews",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92OTd2SkxnWGpqNUxYWDNIUzVJM2dqVGVabzBFdmZnWHNTRkJHWnBPTDhINTJyUU5CX3FTbUlzNnNKYTNaWEw1WGxCYkt5VklIZFdPOA?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 2,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Russia plans to finish rolling out its answer to Starlink by 2028 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVMNWIyMUFvXzBDTmhEblJnMEVoZTJsUTRtMGdaeTRiZFAxS0hITWkxbWJWTFdvNzlDQURyTEhLVW8wQjVHckVOc3RwZkV2QjZPR1ROOEVlcE5zbjZOdy1jN1nSAXBBVV95cUxNdnRMMVVUYzIwaFdtTXdacC1JU2F2V1hsT3VPdGI2SlhVZGNOUlI4MEZOc1ZkT1FlOUFFSDdObDVfTlAwRnlwa1NjenNtcXAtNGxhQzAtbzRBN3FvTUdzZlJ4X0o0aHdtTDctNVZqRnk1?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 2,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Musk says Tesla will end Cybertruck production in 2027 - CBS News",
+  "entity": "Musk",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NGswdEUycm1SMmlwV2dEZHpDQ1JzdUUxdnNJQWRnbEhxVzFHMjJmSS1jcVNwS1FLVHNZSzE1a3FTR21KRWNLb0xSYS02Z1NqSDBuZy1ra1BSNnowQ3VLeHBEUzVIYXM1TGNyMGFtamZPa3FLdWVqTkt6V19LS0E?oc=5",
+  "first_seen": "2026-11-06",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 78,
+  "outlets": [
+   "Autonomy",
+   "Production"
   ]
  },
  {
@@ -274,47 +396,6 @@
   ]
  },
  {
-  "statement": "Tesla begins Optimus humanoid production with first deliveries slated by end of 2027 - Travel Tomorrow",
-  "entity": "Tesla",
-  "horizon_phrase": "by end of 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWlGOVUwM1V1bV80LTA5YU1Gc2ViSmhzYTNkU0FFbnFYSzdHZDY5QTZ0MEkxZlZaQUk5ZU9wQ1ZpUEtVTDczSFc0WkNRV0piR0NmOGhzYjNMLTRoR053bDN4eEdiRjMybWNuRUFoSHZmNGk3bTdiclc3aUJnZ3gwcEpVZ25Dd3BSQW43Z3FGdDJFRTNmNkhjSTNMVDBDMW5hajJ3MXBiajk4cF9HNktIdTVB?oc=5",
-  "first_seen": "2026-10-26",
-  "topics": [
-   "optimus",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 34,
-  "outlets": [
-   "Optimus"
-  ]
- },
- {
-  "statement": "Russia plans to finish Rassvet, its Starlink rival, by 2028 - The Defence Blog",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOamVYRzZUbjFxdlJvOUozY19LY0VYX1hmbXM5ZWtCcjRad3Z5ejVJR2ZXU3V4Z3pKTEFXbVJlUlRMdjNKZ3pVZVhNOW1PMGZVSXZfdXJKSnFYQjFkZjQwdm9EZ1lMTUNlYWFER3BPTnBlM1hTSTQydXg5Y0dKcVpiaEJTZzk3ZkVjODE40gGQAUFVX3lxTE1hUmtMT1hGc2dzX0x1ejRDZDdhRFpyZENWanlqSWFURzJDYndwVm9TQWpMdlVEbi00LVYwa21lcHdWUlFpR0VSRFRlUHlOUEE1c0tlRS10TUYwel9BUzJmN3FCMl9sNExaclNaRzhDaGs0TVlwRWhQQ1FveVg2blBreEwzNzdMUDJEZUVWdFRSQw?oc=5",
-  "first_seen": "2026-12-25",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 5,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
   "statement": "Tesla's Texas Solar Factory Reaches Foundation Work as Musk Says He Would Be Disappointed Without Volume Production Within 12 Months - Energy News Beat",
   "entity": "Tesla",
   "horizon_phrase": "Within 12 Months",
@@ -335,26 +416,6 @@
   ]
  },
  {
-  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 23,
-  "outlets": [
-   "TSLA"
-  ]
- },
- {
   "statement": "'Tesla Went From Zero to 2M Cars/Year,' Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year - 24/7 Wall St.",
   "entity": "Tesla",
   "horizon_phrase": "This Year",
@@ -370,46 +431,6 @@
   "times_seen": 13,
   "outlets": [
    "TSLA"
-  ]
- },
- {
-  "statement": "Russia plans to complete Starlink-Like satellite network by 2028 - AzerNews",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92OTd2SkxnWGpqNUxYWDNIUzVJM2dqVGVabzBFdmZnWHNTRkJHWnBPTDhINTJyUU5CX3FTbUlzNnNKYTNaWEw1WGxCYkt5VklIZFdPOA?oc=5",
-  "first_seen": "2026-12-26",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 1,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
-  "statement": "Russia plans to finish rolling out its answer to Starlink by 2028 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVMNWIyMUFvXzBDTmhEblJnMEVoZTJsUTRtMGdaeTRiZFAxS0hITWkxbWJWTFdvNzlDQURyTEhLVW8wQjVHckVOc3RwZkV2QjZPR1ROOEVlcE5zbjZOdy1jN1nSAXBBVV95cUxNdnRMMVVUYzIwaFdtTXdacC1JU2F2V1hsT3VPdGI2SlhVZGNOUlI4MEZOc1ZkT1FlOUFFSDdObDVfTlAwRnlwa1NjenNtcXAtNGxhQzAtbzRBN3FvTUdzZlJ4X0o0aHdtTDctNVZqRnk1?oc=5",
-  "first_seen": "2026-12-26",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 1,
-  "outlets": [
-   "Starlink"
   ]
  },
  {
@@ -473,27 +494,6 @@
   "times_seen": 26,
   "outlets": [
    "Musk"
-  ]
- },
- {
-  "statement": "Musk says Tesla will end Cybertruck production in 2027 - CBS News",
-  "entity": "Musk",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NGswdEUycm1SMmlwV2dEZHpDQ1JzdUUxdnNJQWRnbEhxVzFHMjJmSS1jcVNwS1FLVHNZSzE1a3FTR21KRWNLb0xSYS02Z1NqSDBuZy1ra1BSNnowQ3VLeHBEUzVIYXM1TGNyMGFtamZPa3FLdWVqTkt6V19LS0E?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-23",
-  "times_seen": 77,
-  "outlets": [
-   "Autonomy",
-   "Production"
   ]
  },
  {
