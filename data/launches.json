@@ -166,7 +166,7 @@
   },
   "pads": [
    {
-    "count": 55,
+    "count": 54,
     "last_net": "2027-01-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
@@ -266,6 +266,16 @@
     "top_provider": "ExPace"
    },
    {
+    "count": 5,
+    "last_net": "2027-02-27T06:50:00Z",
+    "lat": 30.400938,
+    "location": "Tanegashima Space Center, Japan",
+    "lon": 130.97564,
+    "name": "Yoshinobu Launch Complex LP-2",
+    "spacex": false,
+    "top_provider": "Mitsubishi Heavy Industries"
+   },
+   {
     "count": 4,
     "last_net": "2026-12-24T14:27:00Z",
     "lat": 28.247059,
@@ -304,16 +314,6 @@
     "name": "Space Launch Complex 41",
     "spacex": false,
     "top_provider": "United Launch Alliance"
-   },
-   {
-    "count": 4,
-    "last_net": "2027-01-10T23:00:00Z",
-    "lat": 30.400938,
-    "location": "Tanegashima Space Center, Japan",
-    "lon": 130.97564,
-    "name": "Yoshinobu Launch Complex LP-2",
-    "spacex": false,
-    "top_provider": "Mitsubishi Heavy Industries"
    },
    {
     "count": 4,
@@ -2020,44 +2020,6 @@
   },
   "upcoming": [
    {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-21",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "net": "2026-12-26T22:28:02Z",
-    "net_precision": "SEC",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "SpaceX",
-      "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=usLQWdGPMII"
-     },
-     {
-      "official": false,
-      "publisher": "Spaceflight Now",
-      "url": "https://www.youtube.com/watch?v=YQo5e6UHRyY"
-     }
-    ]
-   },
-   {
     "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
     "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
@@ -2529,8 +2491,30 @@
     "url": "https://nextspaceflight.com/launches/details/d1a3807e-f304-467c-a095-e08b86924347",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+    "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-22_liftoff__image_thumbnail_20251028183835.jpeg",
+    "lat": 30.400938,
+    "lon": 130.97564,
+    "mission": "JSDF SDA satellite",
+    "mission_type": "Government/Top Secret",
+    "name": "H3-22 | JSDF SDA satellite",
+    "net": "2027-02-27T06:50:00Z",
+    "net_precision": "MIN",
+    "orbit": "GTO",
+    "pad": "Yoshinobu Launch Complex LP-2",
+    "pad_location": "Tanegashima Space Center, Japan",
+    "provider": "Mitsubishi Heavy Industries",
+    "rocket": "H3-22",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-27T18:44:25.415925+00:00"
+ "fetched_at": "2026-12-27T23:32:26.597263+00:00"
 }
