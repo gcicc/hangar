@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 142,
+  "times_seen": 143,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 217,
+  "times_seen": 218,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 224,
+  "times_seen": 225,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 197,
+  "times_seen": 198,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 141,
+  "times_seen": 142,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 125,
+  "times_seen": 126,
   "outlets": [
    "Optimus"
   ]
@@ -142,7 +142,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 42,
+  "times_seen": 43,
   "outlets": [
    "Autonomy",
    "Optimus"
@@ -164,7 +164,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 58,
+  "times_seen": 59,
   "outlets": [
    "Starlink"
   ]
@@ -205,7 +205,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 113,
+  "times_seen": 114,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -225,7 +225,7 @@
   "topics": [],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 9,
+  "times_seen": 10,
   "outlets": [
    "Production"
   ]
@@ -246,7 +246,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 60,
+  "times_seen": 61,
   "outlets": [
    "Autonomy"
   ]
@@ -267,7 +267,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 35,
+  "times_seen": 36,
   "outlets": [
    "Optimus"
   ]
@@ -307,7 +307,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 24,
+  "times_seen": 25,
   "outlets": [
    "TSLA"
   ]
@@ -327,7 +327,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Starlink"
   ]
@@ -347,7 +347,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-27",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Starlink"
   ]
@@ -374,6 +374,26 @@
   ]
  },
  {
+  "statement": "Tesla's Texas Solar Factory Reaches Foundation Work as Musk Says He Would Be Disappointed Without Volume Production Within 12 Months - Energy News Beat",
+  "entity": "Tesla",
+  "horizon_phrase": "Within 12 Months",
+  "horizon": "2027-12-20",
+  "horizon_precision": "approx",
+  "quantity": null,
+  "source": "Production",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc1VLMndYbFJkTGxicGptTURDUWY4VDNxaHE5WmdNYVdQYTNjTlVlaVI2T1dLcGNUc3VzcGFNeUtzOHI3dWpWMG85RmpQNEloTDJWYmJrdllCRDdRY0NnZF9xSW44NDZSbDBOTkk5SWhMOHB3cnBXSkt1ZFVTWFNJRlM0MDJFNnNlSS1NTWN2TWg2UDhnQnU0WlNfa2gzMEc2TlZpTUFVWW1odG0yNzFlYVZBZlA2cmtFbzlsM2VPT0RtWUFYMmxPM1luRkxzMFlBUTZXTUpZdWduMDd5ek1sTVdma0d6VmtkYjhtcTB1TVoxRi1kQnJB?oc=5",
+  "first_seen": "2026-12-25",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-27",
+  "times_seen": 5,
+  "outlets": [
+   "Production"
+  ]
+ },
+ {
   "statement": "Tesla says FSD v15 is a \u2018step-change,\u2019 Optimus sells in 2027 - Electrek",
   "entity": "Tesla",
   "horizon_phrase": "in 2027",
@@ -393,26 +413,6 @@
   "outlets": [
    "Optimus",
    "Optimus Features"
-  ]
- },
- {
-  "statement": "Tesla's Texas Solar Factory Reaches Foundation Work as Musk Says He Would Be Disappointed Without Volume Production Within 12 Months - Energy News Beat",
-  "entity": "Tesla",
-  "horizon_phrase": "Within 12 Months",
-  "horizon": "2027-12-20",
-  "horizon_precision": "approx",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc1VLMndYbFJkTGxicGptTURDUWY4VDNxaHE5WmdNYVdQYTNjTlVlaVI2T1dLcGNUc3VzcGFNeUtzOHI3dWpWMG85RmpQNEloTDJWYmJrdllCRDdRY0NnZF9xSW44NDZSbDBOTkk5SWhMOHB3cnBXSkt1ZFVTWFNJRlM0MDJFNnNlSS1NTWN2TWg2UDhnQnU0WlNfa2gzMEc2TlZpTUFVWW1odG0yNzFlYVZBZlA2cmtFbzlsM2VPT0RtWUFYMmxPM1luRkxzMFlBUTZXTUpZdWduMDd5ek1sTVdma0d6VmtkYjhtcTB1TVoxRi1kQnJB?oc=5",
-  "first_seen": "2026-12-25",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-26",
-  "times_seen": 4,
-  "outlets": [
-   "Production"
   ]
  },
  {
