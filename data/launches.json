@@ -267,6 +267,16 @@
    },
    {
     "count": 5,
+    "last_net": "2027-02-28T00:00:00Z",
+    "lat": 5.256319,
+    "location": "Guiana Space Centre, French Guiana",
+    "lon": -52.786838,
+    "name": "Ariane Launch Area 4",
+    "spacex": false,
+    "top_provider": "Arianespace"
+   },
+   {
+    "count": 5,
     "last_net": "2027-02-27T06:50:00Z",
     "lat": 30.400938,
     "location": "Tanegashima Space Center, Japan",
@@ -297,16 +307,6 @@
    },
    {
     "count": 4,
-    "last_net": "2027-01-31T00:00:00Z",
-    "lat": 5.256319,
-    "location": "Guiana Space Centre, French Guiana",
-    "lon": -52.786838,
-    "name": "Ariane Launch Area 4",
-    "spacex": false,
-    "top_provider": "Arianespace"
-   },
-   {
-    "count": 4,
     "last_net": "2027-01-19T19:35:00Z",
     "lat": 28.58341025,
     "location": "Cape Canaveral SFS, FL, USA",
@@ -324,16 +324,6 @@
     "name": "201",
     "spacex": false,
     "top_provider": "China Aerospace Science and Technology Corporation"
-   },
-   {
-    "count": 3,
-    "last_net": "2026-12-27T00:51:00Z",
-    "lat": 36.631333,
-    "location": "Haiyang Oriental Spaceport",
-    "lon": 121.198361,
-    "name": "Haiyang offshore launch location",
-    "spacex": false,
-    "top_provider": "China Rocket Co. Ltd."
    },
    {
     "count": 3,
@@ -394,6 +384,16 @@
     "name": "Ariane Launch Area 1 (ELV)",
     "spacex": false,
     "top_provider": "Avio S.p.A"
+   },
+   {
+    "count": 2,
+    "last_net": "2026-12-27T00:51:00Z",
+    "lat": 36.631333,
+    "location": "Haiyang Oriental Spaceport",
+    "lon": 121.198361,
+    "name": "Haiyang offshore launch location",
+    "spacex": false,
+    "top_provider": "China Rocket Co. Ltd."
    },
    {
     "count": 2,
@@ -2020,34 +2020,6 @@
   },
   "upcoming": [
    {
-    "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
-    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_thumbnail_20240925074607.jpeg",
-    "lat": 36.631333,
-    "lon": 121.198361,
-    "mission": "Geely Constellation Group 07",
-    "mission_type": "Communications",
-    "name": "Smart Dragon 3 | Geely Constellation Group 07",
-    "net": "2026-12-27T00:51:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Haiyang offshore launch location",
-    "pad_location": "Haiyang Oriental Spaceport",
-    "provider": "China Rocket Co. Ltd.",
-    "rocket": "Smart Dragon 3",
-    "status": "Success",
-    "status_name": "Launch Successful",
-    "url": "https://nextspaceflight.com/launches/details/fa12ae06-9a43-447b-836b-977e5a3fdc97",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": false,
-      "publisher": "Weibo",
-      "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309"
-     }
-    ]
-   },
-   {
     "description": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
     "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193613.jpeg",
@@ -2513,8 +2485,30 @@
     "url": "https://nextspaceflight.com/launches/details/2cbdca30-7ede-47c3-bc09-61edc815dfb8",
     "webcast_live": false,
     "webcasts": []
+   },
+   {
+    "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+    "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_thumbnail_20240711132056.jpeg",
+    "lat": 5.256319,
+    "lon": -52.786838,
+    "mission": "Galileo L15 (FOC FM28 & FM31)",
+    "mission_type": "Navigation",
+    "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+    "net": "2027-02-28T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "MEO",
+    "pad": "Ariane Launch Area 4",
+    "pad_location": "Guiana Space Centre, French Guiana",
+    "provider": "Arianespace",
+    "rocket": "Ariane 62",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+    "webcast_live": false,
+    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-27T23:32:26.597263+00:00"
+ "fetched_at": "2026-12-28T05:14:03.157729+00:00"
 }

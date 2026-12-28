@@ -14,8 +14,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 144,
+  "last_seen": "2026-12-28",
+  "times_seen": 145,
   "outlets": [
    "Autonomy",
    "Production"
@@ -35,8 +35,8 @@
    "money"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 219,
+  "last_seen": "2026-12-28",
+  "times_seen": 220,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -57,8 +57,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 225,
+  "last_seen": "2026-12-28",
+  "times_seen": 226,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -79,8 +79,8 @@
    "production"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 198,
+  "last_seen": "2026-12-28",
+  "times_seen": 199,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -100,8 +100,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 142,
+  "last_seen": "2026-12-28",
+  "times_seen": 143,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -121,8 +121,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 126,
+  "last_seen": "2026-12-28",
+  "times_seen": 127,
   "outlets": [
    "Optimus"
   ]
@@ -141,8 +141,8 @@
    "optimus"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 44,
+  "last_seen": "2026-12-28",
+  "times_seen": 45,
   "outlets": [
    "Autonomy",
    "Optimus",
@@ -164,10 +164,194 @@
    "launch"
   ],
   "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 60,
+  "last_seen": "2026-12-28",
+  "times_seen": 61,
   "outlets": [
    "Starlink"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 116,
+  "outlets": [
+   "Humanoids",
+   "Optimus",
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - The Motley Fool",
+  "entity": "Tesla",
+  "horizon_phrase": "in Q4",
+  "horizon": "2026-12-31",
+  "horizon_precision": "quarter",
+  "quantity": "479,600 Vehicles",
+  "source": "Production",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5",
+  "first_seen": "2026-12-25",
+  "topics": [],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 12,
+  "outlets": [
+   "Production"
+  ]
+ },
+ {
+  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+  "first_seen": "2026-12-05",
+  "topics": [
+   "autonomy",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 63,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla begins Optimus humanoid production with first deliveries slated by end of 2027 - Travel Tomorrow",
+  "entity": "Tesla",
+  "horizon_phrase": "by end of 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Optimus",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWlGOVUwM1V1bV80LTA5YU1Gc2ViSmhzYTNkU0FFbnFYSzdHZDY5QTZ0MEkxZlZaQUk5ZU9wQ1ZpUEtVTDczSFc0WkNRV0piR0NmOGhzYjNMLTRoR053bDN4eEdiRjMybWNuRUFoSHZmNGk3bTdiclc3aUJnZ3gwcEpVZ25Dd3BSQW43Z3FGdDJFRTNmNkhjSTNMVDBDMW5hajJ3MXBiajk4cF9HNktIdTVB?oc=5",
+  "first_seen": "2026-10-26",
+  "topics": [
+   "optimus",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 37,
+  "outlets": [
+   "Optimus"
+  ]
+ },
+ {
+  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "TSLA",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
+  "first_seen": "2026-12-11",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 27,
+  "outlets": [
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Russia plans to complete Starlink-Like satellite network by 2028 - AzerNews",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92OTd2SkxnWGpqNUxYWDNIUzVJM2dqVGVabzBFdmZnWHNTRkJHWnBPTDhINTJyUU5CX3FTbUlzNnNKYTNaWEw1WGxCYkt5VklIZFdPOA?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 5,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Russia plans to finish rolling out its answer to Starlink by 2028 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
+  "entity": "Starlink",
+  "horizon_phrase": "by 2028",
+  "horizon": "2028-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVMNWIyMUFvXzBDTmhEblJnMEVoZTJsUTRtMGdaeTRiZFAxS0hITWkxbWJWTFdvNzlDQURyTEhLVW8wQjVHckVOc3RwZkV2QjZPR1ROOEVlcE5zbjZOdy1jN1nSAXBBVV95cUxNdnRMMVVUYzIwaFdtTXdacC1JU2F2V1hsT3VPdGI2SlhVZGNOUlI4MEZOc1ZkT1FlOUFFSDdObDVfTlAwRnlwa1NjenNtcXAtNGxhQzAtbzRBN3FvTUdzZlJ4X0o0aHdtTDctNVZqRnk1?oc=5",
+  "first_seen": "2026-12-26",
+  "topics": [
+   "starlink"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 5,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Musk says Tesla will end Cybertruck production in 2027 - CBS News",
+  "entity": "Musk",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NGswdEUycm1SMmlwV2dEZHpDQ1JzdUUxdnNJQWRnbEhxVzFHMjJmSS1jcVNwS1FLVHNZSzE1a3FTR21KRWNLb0xSYS02Z1NqSDBuZy1ra1BSNnowQ3VLeHBEUzVIYXM1TGNyMGFtamZPa3FLdWVqTkt6V19LS0E?oc=5",
+  "first_seen": "2026-11-06",
+  "topics": [
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 80,
+  "outlets": [
+   "Autonomy",
+   "Production"
+  ]
+ },
+ {
+  "statement": "SpaceX Starship will launch from Florida in January 2027, Elon Musk says - WKMG",
+  "entity": "SpaceX",
+  "horizon_phrase": "in January 2027",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEZIMW15dVZXM0EtZ0NKNzl3TnpucXE0ZkdsaG1mcU1manhzeEV2QktoRllnSnR2aktNQXhGc2J2aGR4bzVYalZYNjJhVW1TRFh3dzZLVFl3MEVMaklSY1JFLVVtRzR1NElmVmhIUlJHYnZEeExQTkVXTmxaNXNRaS16WlhMblphV2daaHgtVVNFcHhCX1hVZVVINGFRTzlwd2RxcDVZLVBNbzR0VTJwQ1E1UEs5cGF3SkVPNmFWRnQ?oc=5",
+  "first_seen": "2026-12-08",
+  "topics": [
+   "starship",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-28",
+  "times_seen": 35,
+  "outlets": [
+   "Starship"
   ]
  },
  {
@@ -192,88 +376,6 @@
   ]
  },
  {
-  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 115,
-  "outlets": [
-   "Humanoids",
-   "Optimus",
-   "TSLA"
-  ]
- },
- {
-  "statement": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year. - The Motley Fool",
-  "entity": "Tesla",
-  "horizon_phrase": "in Q4",
-  "horizon": "2026-12-31",
-  "horizon_precision": "quarter",
-  "quantity": "479,600 Vehicles",
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5",
-  "first_seen": "2026-12-25",
-  "topics": [],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 11,
-  "outlets": [
-   "Production"
-  ]
- },
- {
-  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-  "first_seen": "2026-12-05",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 62,
-  "outlets": [
-   "Autonomy"
-  ]
- },
- {
-  "statement": "Tesla begins Optimus humanoid production with first deliveries slated by end of 2027 - Travel Tomorrow",
-  "entity": "Tesla",
-  "horizon_phrase": "by end of 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWlGOVUwM1V1bV80LTA5YU1Gc2ViSmhzYTNkU0FFbnFYSzdHZDY5QTZ0MEkxZlZaQUk5ZU9wQ1ZpUEtVTDczSFc0WkNRV0piR0NmOGhzYjNMLTRoR053bDN4eEdiRjMybWNuRUFoSHZmNGk3bTdiclc3aUJnZ3gwcEpVZ25Dd3BSQW43Z3FGdDJFRTNmNkhjSTNMVDBDMW5hajJ3MXBiajk4cF9HNktIdTVB?oc=5",
-  "first_seen": "2026-10-26",
-  "topics": [
-   "optimus",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 36,
-  "outlets": [
-   "Optimus"
-  ]
- },
- {
   "statement": "Russia plans to finish Rassvet, its Starlink rival, by 2028 - The Defence Blog",
   "entity": "Starlink",
   "horizon_phrase": "by 2028",
@@ -291,87 +393,6 @@
   "times_seen": 6,
   "outlets": [
    "Starlink"
-  ]
- },
- {
-  "statement": "With SpaceX Merger Talks Over, Is Tesla Stock More Likely to Hit $500 or $300 in 2027? - The Motley Fool",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "TSLA",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFFRDdmNXRicWQtbEpxcDdyUDB2WDBNdV9CRjlYc0pnaGF6dXNwYnZCZmMwbEs3eGhSWUF5MDhjeTYtMVBpRHdYNDBEckxFSHg5MFR6OVhjZ3dwMFBTMG82djJrTUlwOWRpWE5abHZ2S0stcU05ZFZuVElDS0ZISnB1bktuSlRIM01talJMQUJHeE8tb1hTUU9oaXY3ejMyMFZsMTJ4T3U0aVRLdzZjbjJNd2M0ZU1uYUszS2ZjWHJKZzFjZm5aaGFDWQ?oc=5",
-  "first_seen": "2026-12-11",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 26,
-  "outlets": [
-   "TSLA"
-  ]
- },
- {
-  "statement": "Russia plans to complete Starlink-Like satellite network by 2028 - AzerNews",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92OTd2SkxnWGpqNUxYWDNIUzVJM2dqVGVabzBFdmZnWHNTRkJHWnBPTDhINTJyUU5CX3FTbUlzNnNKYTNaWEw1WGxCYkt5VklIZFdPOA?oc=5",
-  "first_seen": "2026-12-26",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 4,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
-  "statement": "Russia plans to finish rolling out its answer to Starlink by 2028 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430",
-  "entity": "Starlink",
-  "horizon_phrase": "by 2028",
-  "horizon": "2028-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qbHVMNWIyMUFvXzBDTmhEblJnMEVoZTJsUTRtMGdaeTRiZFAxS0hITWkxbWJWTFdvNzlDQURyTEhLVW8wQjVHckVOc3RwZkV2QjZPR1ROOEVlcE5zbjZOdy1jN1nSAXBBVV95cUxNdnRMMVVUYzIwaFdtTXdacC1JU2F2V1hsT3VPdGI2SlhVZGNOUlI4MEZOc1ZkT1FlOUFFSDdObDVfTlAwRnlwa1NjenNtcXAtNGxhQzAtbzRBN3FvTUdzZlJ4X0o0aHdtTDctNVZqRnk1?oc=5",
-  "first_seen": "2026-12-26",
-  "topics": [
-   "starlink"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 4,
-  "outlets": [
-   "Starlink"
-  ]
- },
- {
-  "statement": "Musk says Tesla will end Cybertruck production in 2027 - CBS News",
-  "entity": "Musk",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NGswdEUycm1SMmlwV2dEZHpDQ1JzdUUxdnNJQWRnbEhxVzFHMjJmSS1jcVNwS1FLVHNZSzE1a3FTR21KRWNLb0xSYS02Z1NqSDBuZy1ra1BSNnowQ3VLeHBEUzVIYXM1TGNyMGFtamZPa3FLdWVqTkt6V19LS0E?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-27",
-  "times_seen": 79,
-  "outlets": [
-   "Autonomy",
-   "Production"
   ]
  },
  {
@@ -593,27 +614,6 @@
   "primary": false,
   "last_seen": "2026-12-21",
   "times_seen": 35,
-  "outlets": [
-   "Starship"
-  ]
- },
- {
-  "statement": "SpaceX Starship will launch from Florida in January 2027, Elon Musk says - WKMG",
-  "entity": "SpaceX",
-  "horizon_phrase": "in January 2027",
-  "horizon": "2027-01-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEZIMW15dVZXM0EtZ0NKNzl3TnpucXE0ZkdsaG1mcU1manhzeEV2QktoRllnSnR2aktNQXhGc2J2aGR4bzVYalZYNjJhVW1TRFh3dzZLVFl3MEVMaklSY1JFLVVtRzR1NElmVmhIUlJHYnZEeExQTkVXTmxaNXNRaS16WlhMblphV2daaHgtVVNFcHhCX1hVZVVINGFRTzlwd2RxcDVZLVBNbzR0VTJwQ1E1UEs5cGF3SkVPNmFWRnQ?oc=5",
-  "first_seen": "2026-12-08",
-  "topics": [
-   "starship",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-21",
-  "times_seen": 34,
   "outlets": [
    "Starship"
   ]
