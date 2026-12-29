@@ -337,7 +337,7 @@
    },
    {
     "count": 3,
-    "last_net": "2026-12-26T03:30:00Z",
+    "last_net": "2026-12-26T03:06:00Z",
     "lat": 62.92883,
     "location": "Plesetsk Cosmodrome, Russian Federation",
     "lon": 40.457098,
@@ -713,8 +713,8 @@
     "pad_location": "Guiana Space Centre, French Guiana",
     "provider": "Avio S.p.A",
     "rocket": "Vega-C",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "webcast_live": false,
     "webcasts": []
@@ -816,7 +816,7 @@
     "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
     "mission_type": "Government/Top Secret",
     "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-    "net": "2026-12-26T03:30:00Z",
+    "net": "2026-12-26T03:06:00Z",
     "net_precision": "MIN",
     "orbit": "Elliptical",
     "pad": "43/4 (43R)",
@@ -2045,8 +2045,8 @@
     "pad_location": "Guiana Space Centre, French Guiana",
     "provider": "Avio S.p.A",
     "rocket": "Vega-C",
-    "status": "Deployed",
-    "status_name": "Payload Deployed",
+    "status": "Success",
+    "status_name": "Launch Successful",
     "url": "https://nextspaceflight.com/launches/details/912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
     "webcast_live": false,
     "webcasts": [
@@ -2520,5 +2520,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-28T15:49:09.005104+00:00"
+ "fetched_at": "2026-12-29T00:30:12.752854+00:00"
 }
