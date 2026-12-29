@@ -172,7 +172,7 @@
   "pads": [
    {
     "count": 55,
-    "last_net": "2027-02-28T00:00:00Z",
+    "last_net": "2027-01-31T00:00:00Z",
     "lat": 34.632,
     "location": "Vandenberg SFB, CA, USA",
     "lon": -120.611,
@@ -2128,6 +2128,39 @@
     "webcasts": []
    },
    {
+    "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+    "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "NROL-159",
+    "mission_type": "Government/Top Secret",
+    "name": "Falcon 9 Block 5 | NROL-159",
+    "net": "2027-01-12T18:20:00Z",
+    "net_precision": "MIN",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "Go",
+    "status_name": "Go for Launch",
+    "url": "https://nextspaceflight.com/launches/details/cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+    "webcast_live": false,
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=ebi99gdATvY"
+     },
+     {
+      "official": true,
+      "publisher": "SpaceX",
+      "url": "https://x.com/i/broadcasts/2LPVyKPjVJqlvv"
+     }
+    ]
+   },
+   {
     "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
     "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_thumbnail_20241128132937.jpeg",
@@ -2165,8 +2198,8 @@
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "United Launch Alliance",
     "rocket": "Atlas V N22",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/07e945c1-2ec6-4d29-a500-1afbe920440f",
     "webcast_live": false,
     "webcasts": []
@@ -2494,30 +2527,8 @@
     "url": "https://nextspaceflight.com/launches/details/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
     "webcast_live": false,
     "webcasts": []
-   },
-   {
-    "description": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
-    "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Transporter 19 (Dedicated SSO Rideshare)",
-    "mission_type": "Dedicated Rideshare",
-    "name": "Falcon 9 Block 5 | Transporter 19 (Dedicated SSO Rideshare)",
-    "net": "2027-02-28T00:00:00Z",
-    "net_precision": "M",
-    "orbit": "SSO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "TBD",
-    "status_name": "To Be Determined",
-    "url": "https://nextspaceflight.com/launches/details/22023c17-c196-4b56-bfd4-7fc5e9db84c0",
-    "webcast_live": false,
-    "webcasts": []
    }
   ]
  },
- "fetched_at": "2026-12-29T17:46:13.181463+00:00"
+ "fetched_at": "2026-12-29T23:13:08.780269+00:00"
 }
