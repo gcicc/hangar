@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 151,
+  "times_seen": 152,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 226,
+  "times_seen": 227,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 231,
+  "times_seen": 232,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -80,7 +80,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 204,
+  "times_seen": 205,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -101,7 +101,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 149,
+  "times_seen": 150,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -122,7 +122,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 133,
+  "times_seen": 134,
   "outlets": [
    "Optimus"
   ]
@@ -142,7 +142,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 51,
+  "times_seen": 52,
   "outlets": [
    "Autonomy",
    "Optimus",
@@ -165,7 +165,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 67,
+  "times_seen": 68,
   "outlets": [
    "Starlink"
   ]
@@ -185,7 +185,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 122,
+  "times_seen": 123,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -208,7 +208,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 43,
+  "times_seen": 44,
   "outlets": [
    "Optimus"
   ]
@@ -228,7 +228,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 33,
+  "times_seen": 34,
   "outlets": [
    "TSLA"
   ]
@@ -270,7 +270,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 41,
+  "times_seen": 42,
   "outlets": [
    "Starship"
   ]
@@ -291,7 +291,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 40,
+  "times_seen": 41,
   "outlets": [
    "Starship"
   ]
@@ -311,7 +311,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-30",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starlink"
   ]
@@ -332,6 +332,69 @@
   "times_seen": 2,
   "outlets": [
    "TSLA"
+  ]
+ },
+ {
+  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
+  "entity": "Tesla",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
+  "first_seen": "2026-12-04",
+  "topics": [
+   "optimus",
+   "autonomy"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-30",
+  "times_seen": 24,
+  "outlets": [
+   "Autonomy",
+   "Optimus",
+   "Humanoids"
+  ]
+ },
+ {
+  "statement": "NASA Administrator Isaacman hopes to see SpaceX's Starship fuel transfer test 'as early in 2027 as possible' - Starlust.org",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDFBNXRzZm9qcUZfRGJZM01ITG1udEZ1UWF1Vm5lZVgxbkpYVlVxT3FmN09KYWM1MTk4R1FtWm01QTZQeXRBcVNkaUNMY0xFTF91RXRDMHNod0czUmxXUEhpY2h5SFBBcjRSQTlGclRIanJHM0ZlM29vbVFSQW1ST1VHbEU4MUt6X1FTdzBvYm5CVWZUdUo5dXJNWkt4enJ4elY0SDlsNmZITGlXNFpkQXBIcEV5bnk3b3c?oc=5",
+  "first_seen": "2026-12-30",
+  "topics": [
+   "starship"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-30",
+  "times_seen": 1,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "Elon Musk said Grok would make a full-length version of 'The Odyssey' in 2026. X users are wondering where it is. - Business Insider",
+  "entity": "Musk",
+  "horizon_phrase": "in 2026",
+  "horizon": "2026-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Grok",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnBpcW9zRmJPSG81WVJEM1NvNEdaZnRTTTBZNktIX0tnYWk2MTU5VWd2R3Jad0E5QkNfNUZrMGNzcmdXZzhSOXJISV83d0MwdFFPdjZVT2VwVUI5T3A1WWFJYXg2aWN1QjNBWE9Pb3g4b2VYbjc5dmdBeEk5UGlLd2lCX3QxTXlUUHBqX3prNTlrOFJEbVUyVQ?oc=5",
+  "first_seen": "2026-12-30",
+  "topics": [
+   "ai"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-30",
+  "times_seen": 1,
+  "outlets": [
+   "Grok"
   ]
  },
  {
@@ -552,29 +615,6 @@
   "times_seen": 4,
   "outlets": [
    "Production"
-  ]
- },
- {
-  "statement": "Tesla Shareholder Meeting: Musk Expects Humanoid Robots in Homes Next Year, Cybercab Targets One Off the Line Every 10 Seconds - BigGo Finance",
-  "entity": "Tesla",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYi03dVhKVEpUV1VIVHNTbXN0STNDYlp3S284RFRWUElaV3BRSmZJMzVhUGRGWDFQNzVnRTNEbUVNR1NmY3NVSGp4VXBTSXVnT0Z4bUtucUtCR3RFU09lN3psWnZoWk5YaU5HVHZtaHVOT3RtbWc?oc=5",
-  "first_seen": "2026-12-04",
-  "topics": [
-   "optimus",
-   "autonomy"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-24",
-  "times_seen": 23,
-  "outlets": [
-   "Autonomy",
-   "Optimus",
-   "Humanoids"
   ]
  },
  {
@@ -2403,47 +2443,6 @@
   "outlets": [
    "SPCX",
    "Musk"
-  ]
- },
- {
-  "statement": "Elon Musk says Tesla Optimus Robot will ship to outside customers by end of 2027 - Shacknews",
-  "entity": "Musk",
-  "horizon_phrase": "by end of 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Optimus",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2hReU9QdW0yd3IwY3FCbWxhdnZmQjdGQlZEMEphQU0yYzJjeW9ndlhsMWpkeGVrYkZkaDhQa1NVTkltVmgyeUIxTHNXVXI5VWZLUmM2NkxHV25zeGVRN2JkX2s5dlFZeFVpdUU2Q3hJZ01aTkRHSGY0Q0x6aElqemh0Mzk?oc=5",
-  "first_seen": "2026-10-21",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2026-11-01",
-  "times_seen": 39,
-  "outlets": [
-   "Optimus"
-  ]
- },
- {
-  "statement": "Starlink's Chinese Rival Wants To Launch 10,000 Satellites By 2030 - BGR",
-  "entity": "Starlink",
-  "horizon_phrase": "By 2030",
-  "horizon": "2030-12-31",
-  "horizon_precision": "year",
-  "quantity": "10,000 Satellites",
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04blY0bGV1dEFwcThNZjVuZnBNZFRMSmVlT3VwTXJ1Z2dFdm1HMHRtcGpTYklmaV80XzZNbDdZVm1mTktlcm9UeHRPU2g0LU5kUmxJbkhlMWlEci1FbVFEaUlYVmd1OUpEb1pxRU9kVG1uaC1ZWklJbU1lNE9Fdw?oc=5",
-  "first_seen": "2026-10-28",
-  "topics": [
-   "starlink",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-10-31",
-  "times_seen": 10,
-  "outlets": [
-   "Starlink"
   ]
  }
 ]

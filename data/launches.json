@@ -132,15 +132,15 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "lat": 34.632,
    "lon": -120.611,
-   "mission": "Starlink Group 15-19",
-   "mission_type": "Communications",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2027-01-02T17:38:00Z",
+   "mission": "USSF-494",
+   "mission_type": "Government/Top Secret",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2027-01-04T00:11:00Z",
    "net_precision": "MIN",
    "orbit": "LEO",
    "pad": "Space Launch Complex 4E",
@@ -149,18 +149,23 @@
    "rocket": "Falcon 9 Block 5",
    "status": "Go",
    "status_name": "Go for Launch",
-   "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "url": "https://nextspaceflight.com/launches/details/0825dab9-0f0f-4855-818e-3e88038d5799",
    "webcast_live": false,
    "webcasts": [
     {
      "official": true,
-     "publisher": "X",
-     "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
+     "publisher": "SpaceX",
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
     },
     {
      "official": false,
      "publisher": "The Space Devs",
-     "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY"
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k"
+    },
+    {
+     "official": false,
+     "publisher": "Spaceflight Now",
+     "url": "https://www.youtube.com/watch?v=kHD2ATjdk3g"
     }
    ]
   },
@@ -2030,39 +2035,6 @@
   },
   "upcoming": [
    {
-    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-    "lat": 34.632,
-    "lon": -120.611,
-    "mission": "Starlink Group 15-19",
-    "mission_type": "Communications",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-    "net": "2027-01-02T17:38:00Z",
-    "net_precision": "MIN",
-    "orbit": "LEO",
-    "pad": "Space Launch Complex 4E",
-    "pad_location": "Vandenberg SFB, CA, USA",
-    "provider": "SpaceX",
-    "rocket": "Falcon 9 Block 5",
-    "status": "Go",
-    "status_name": "Go for Launch",
-    "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
-    "webcast_live": false,
-    "webcasts": [
-     {
-      "official": true,
-      "publisher": "X",
-      "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa"
-     },
-     {
-      "official": false,
-      "publisher": "The Space Devs",
-      "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY"
-     }
-    ]
-   },
-   {
     "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
     "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
@@ -2348,6 +2320,28 @@
     "webcasts": []
    },
    {
+    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+    "lat": 34.632,
+    "lon": -120.611,
+    "mission": "Starlink Group 15-19",
+    "mission_type": "Communications",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+    "net": "2027-01-31T00:00:00Z",
+    "net_precision": "M",
+    "orbit": "LEO",
+    "pad": "Space Launch Complex 4E",
+    "pad_location": "Vandenberg SFB, CA, USA",
+    "provider": "SpaceX",
+    "rocket": "Falcon 9 Block 5",
+    "status": "TBD",
+    "status_name": "To Be Determined",
+    "url": "https://nextspaceflight.com/launches/details/935c53f8-218c-425f-9644-6d083e9aa2fc",
+    "webcast_live": false,
+    "webcasts": []
+   },
+   {
     "description": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
     "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193926.jpeg",
@@ -2525,5 +2519,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-30T05:26:12.166569+00:00"
+ "fetched_at": "2026-12-30T13:49:13.733205+00:00"
 }
