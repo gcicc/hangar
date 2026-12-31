@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 154,
+  "times_seen": 155,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 229,
+  "times_seen": 230,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 234,
+  "times_seen": 235,
   "outlets": [
    "Optimus",
    "Optimus Features"
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 152,
+  "times_seen": 153,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -100,7 +100,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 136,
+  "times_seen": 137,
   "outlets": [
    "Optimus"
   ]
@@ -120,7 +120,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 125,
+  "times_seen": 126,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -143,7 +143,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 46,
+  "times_seen": 47,
   "outlets": [
    "Optimus"
   ]
@@ -163,7 +163,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 36,
+  "times_seen": 37,
   "outlets": [
    "TSLA"
   ]
@@ -184,7 +184,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 44,
+  "times_seen": 45,
   "outlets": [
    "Starship"
   ]
@@ -205,7 +205,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 43,
+  "times_seen": 44,
   "outlets": [
    "Starship"
   ]
@@ -225,7 +225,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 7,
+  "times_seen": 8,
   "outlets": [
    "Starlink"
   ]
@@ -245,7 +245,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 3,
+  "times_seen": 4,
   "outlets": [
    "Starship"
   ]
@@ -265,7 +265,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "Grok"
   ]
@@ -285,7 +285,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 2,
+  "times_seen": 3,
   "outlets": [
    "TSLA"
   ]
@@ -327,7 +327,7 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Optimus"
   ]
@@ -348,9 +348,51 @@
   ],
   "primary": false,
   "last_seen": "2026-12-31",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Optimus Features"
+  ]
+ },
+ {
+  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
+  "entity": "Starlink",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starlink",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
+  "first_seen": "2026-11-13",
+  "topics": [
+   "starlink",
+   "launch"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-31",
+  "times_seen": 69,
+  "outlets": [
+   "Starlink"
+  ]
+ },
+ {
+  "statement": "Elon Musk Pledges $10.5 Billion in SpaceX Shares to \u2018Every Kid in America\u2019 in 2027 - Yahoo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "SPCX",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjFkcGJrRnh6WVpOaW50a1R4YTRaUkp2anJ6TXFMN1VJQ1hfMWVEZEV4cnF0RUF0RHJIR1FMci00NlFtdmlKUWU2bzhnMXdkV1FjS3l0VnJKWkxsQmFmOXdjWlNYRVVUZlY2MHNYQ2l1SzBKVnRlMDhDNXZrcUprX2VCUjRHUEVTOUxqWkdBVFM?oc=5",
+  "first_seen": "2026-10-19",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2026-12-31",
+  "times_seen": 18,
+  "outlets": [
+   "SPCX",
+   "Musk"
   ]
  },
  {
@@ -395,27 +437,6 @@
    "Autonomy",
    "Optimus",
    "Humanoids"
-  ]
- },
- {
-  "statement": "Russia plans to launch hundreds more satellites for its Starlink alternative in 2027, Ukraine says - Business Insider",
-  "entity": "Starlink",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starlink",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVcwRG42dFZjTDhkUGZiVlc0VS0zdGg4TkM2SnNlWEhUOHFjNUVOSUVrYkdiN251Ynoxblc5akZlYUxuenJfd1FfZzk0ZzRuZ3FjbzFicVhPcHA0Zi1Da1BLeHVpbFZ4NzMwc0FrZEl3NmhzMnQtNGt4SW10YXZ4TDZrUEc1YXoxT3A3Wk9fTW1wcmYyXzV5S3ZrYWZTUGpicUlteGJJQmZ5cW1NY3QzVDJoNEM?oc=5",
-  "first_seen": "2026-11-13",
-  "topics": [
-   "starlink",
-   "launch"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-30",
-  "times_seen": 68,
-  "outlets": [
-   "Starlink"
   ]
  },
  {
@@ -857,27 +878,6 @@
   "outlets": [
    "Autonomy",
    "TSLA"
-  ]
- },
- {
-  "statement": "Elon Musk Pledges $10.5 Billion in SpaceX Shares to \u2018Every Kid in America\u2019 in 2027 - Yahoo Finance",
-  "entity": "Musk",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "SPCX",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjFkcGJrRnh6WVpOaW50a1R4YTRaUkp2anJ6TXFMN1VJQ1hfMWVEZEV4cnF0RUF0RHJIR1FMci00NlFtdmlKUWU2bzhnMXdkV1FjS3l0VnJKWkxsQmFmOXdjWlNYRVVUZlY2MHNYQ2l1SzBKVnRlMDhDNXZrcUprX2VCUjRHUEVTOUxqWkdBVFM?oc=5",
-  "first_seen": "2026-10-19",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-17",
-  "times_seen": 17,
-  "outlets": [
-   "SPCX",
-   "Musk"
   ]
  },
  {

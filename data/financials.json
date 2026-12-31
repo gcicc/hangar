@@ -5,8 +5,8 @@
   },
   "quotes": {
    "SPCX": {
-    "change": -3.47,
-    "change_pct": -2.25,
+    "change": -3.5,
+    "change_pct": -2.27,
     "currency": "USD",
     "exchange": "NasdaqGS",
     "first_trade": 1781271000,
@@ -150,15 +150,16 @@
      154.91,
      155.15,
      154.47,
-     154.5
+     154.5,
+     151.0
     ],
     "symbol": "SPCX",
     "week52_high": 225.64,
     "week52_low": 104.83
    },
    "TSLA": {
-    "change": 1.71,
-    "change_pct": 0.44,
+    "change": 3.3,
+    "change_pct": 0.86,
     "currency": "USD",
     "exchange": "NasdaqGS",
     "first_trade": 1277818200,
@@ -414,7 +415,8 @@
      394.02,
      393.52,
      385.83,
-     384.24
+     384.24,
+     387.54
     ],
     "symbol": "TSLA",
     "week52_high": 458.34,
@@ -1509,5 +1511,5 @@
    }
   }
  },
- "fetched_at": "2026-12-31T02:16:13.871045+00:00"
+ "fetched_at": "2026-12-31T11:58:46.342715+00:00"
 }
