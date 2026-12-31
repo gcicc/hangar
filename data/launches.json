@@ -132,7 +132,7 @@
   },
   "calls_used": 4,
   "next": {
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "lat": 28.56194122,
@@ -140,18 +140,29 @@
    "mission": "Amazon Leo (LF-05)",
    "mission_type": "Communications",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "net": "2027-01-07T23:49:00Z",
+   "net": "2027-01-07T23:59:00Z",
    "net_precision": "MIN",
    "orbit": "LEO",
    "pad": "Space Launch Complex 40",
    "pad_location": "Cape Canaveral SFS, FL, USA",
    "provider": "SpaceX",
    "rocket": "Falcon 9 Block 5",
-   "status": "TBC",
-   "status_name": "To Be Confirmed",
+   "status": "Go",
+   "status_name": "Go for Launch",
    "url": "https://nextspaceflight.com/launches/details/c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "webcast_live": false,
-   "webcasts": []
+   "webcasts": [
+    {
+     "official": true,
+     "publisher": "SpaceX",
+     "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ"
+    },
+    {
+     "official": false,
+     "publisher": "The Space Devs",
+     "url": "https://www.youtube.com/watch?v=OieIynvKKUs"
+    }
+   ]
   },
   "pads": [
    {
@@ -2009,7 +2020,7 @@
   },
   "upcoming": [
    {
-    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n",
     "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
     "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
     "lat": 28.56194122,
@@ -2017,18 +2028,29 @@
     "mission": "Amazon Leo (LF-05)",
     "mission_type": "Communications",
     "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-    "net": "2027-01-07T23:49:00Z",
+    "net": "2027-01-07T23:59:00Z",
     "net_precision": "MIN",
     "orbit": "LEO",
     "pad": "Space Launch Complex 40",
     "pad_location": "Cape Canaveral SFS, FL, USA",
     "provider": "SpaceX",
     "rocket": "Falcon 9 Block 5",
-    "status": "TBC",
-    "status_name": "To Be Confirmed",
+    "status": "Go",
+    "status_name": "Go for Launch",
     "url": "https://nextspaceflight.com/launches/details/c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
     "webcast_live": false,
-    "webcasts": []
+    "webcasts": [
+     {
+      "official": true,
+      "publisher": "SpaceX",
+      "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ"
+     },
+     {
+      "official": false,
+      "publisher": "The Space Devs",
+      "url": "https://www.youtube.com/watch?v=OieIynvKKUs"
+     }
+    ]
    },
    {
     "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works along",
@@ -2493,5 +2515,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-31T11:58:44.137335+00:00"
+ "fetched_at": "2026-12-31T19:45:18.937024+00:00"
 }

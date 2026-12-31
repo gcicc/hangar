@@ -1,6 +1,6 @@
 {
  "data": {
-  "corpus_size": 1710,
+  "corpus_size": 1695,
   "labels": {
    "market": "Markets & Filings",
    "spacex": "SpaceX",
@@ -16,9 +16,57 @@
   "sections": {
    "market": [
     {
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
+     "published": "2026-12-31T17:54:24+00:00",
+     "score": 7.59,
+     "source": "SPCX",
+     "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings - Fox Business",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FQjZVQnhZREoyMTRWNndPUnFoVENMQ3FtVXhpcDFBOWhBVDEzdXk4VWM2dVNLWUVkQjREdGo5bTdKUVdPM2JfMzU5U240dUdua2V5bVdQbDk2WDZCUVN3aWtpNHBwRUJ2Y2VlQzlUeDI1YjY1VUE?oc=5",
+     "published": "2026-12-31T14:05:00+00:00",
+     "score": 5.055,
+     "source": "TSLA",
+     "title": "Tesla Enters 2027 at 194 Times Forecast Earnings as Momentum Builds, Valuation Still Stretched - BigGo Finance",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmVjQ1hZbHM4UGNGY0p0c0xmZUc5N09Gc1k4MG0tV3VEME5QUVdlZ3RjNXBEMlhsVkhjVjdBR0RoRDFuWmRTVnBaSHI0ZG5SWUlPQXRlM2R3YU9GUjNZckpsTnZaWWJ3ek1FdEUtMmdwOEI3anFjN3U3RXJXNzd4ME10bEozWnRfcGVkdldzWVRqWWxIdlpYMS1la25iNF9DREVhUUY2dGRPRm9zMXJnUjJidXlLVERoV2pNOHJkdHZQUzd0bzVB?oc=5",
+     "published": "2026-12-31T18:34:13+00:00",
+     "score": 4.836,
+     "source": "SPCX",
+     "title": "Anthropic tops SpaceX's IPO start despite falling 27% in first week - NewsBreak: Local News & Alerts",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONURBWFE0Q3NaMno4YVlGTHJxMGNIeVdCNTluVi0wUDhUQWZCSmwzYlR3aWNuaWMwbXV6U3ZnUDF1TkhhREdfRVFFN1AyZFRpbWQybTBtNjdLbUpZUkRYblhXWEl4X1poei1TNExqOW1FZC1HRmFPSkYtZEVDTXJZU3lwelp3ZjVKTEZDcW9mMFlydw?oc=5",
+     "published": "2026-12-31T15:52:00+00:00",
+     "score": 4.46,
+     "source": "SPCX",
+     "title": "Elon Musk's Volatile 2026: SpaceX IPO, Trillionaire Peak and a $600B Drop - Briefs Finance",
+     "topics": [
+      "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkNsVDlmZFNNdFhvbk1ucEF4V0FDb2x2V2RSWnNXbHkxYno2emNaYXZKMExhWDhheTV1RlZLZDBmNk1DRk1WU3cycGRDZEJlT3ZvNXBMTTYwOUt4VTVvUWNwRUxaR2JoMVVRZVRrYUNfODMyVUpmT0ZIY1c1anF3LVExRW1lU1dYVlZra1NiTWZVU3piUDlvRmV5OGlKWnl2S21r?oc=5",
+     "published": "2026-12-31T10:50:00+00:00",
+     "score": 3.761,
+     "source": "SPCX",
+     "title": "5 storylines that defined markets in 2026, from the SpaceX and Anthropic IPOs to bitcoin's bust - Business Insider",
+     "topics": []
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1diN2ZtS3dkOVEwRnB3RXE5R1lhZmRCTTlQOFBkeUs4U19NVTQwdlFjMTJiTDZPbm03YVhpdDFtNmpTMk9nZXFwNUhkTnJra2dNSldQSjRUUmIyOFRYQmZ1Z3FQcmhxNTR3V3A5d3hJSVJSTWt6LWRUMlRaVmljbG54SVFUUzk3UFdOcmh6U0Q4ZTlQazZjMUEwNG5uM3JISXN5UjF3?oc=5",
      "published": "2026-12-31T02:04:13+00:00",
-     "score": 2.899,
+     "score": 2.035,
      "source": "TSLA",
      "title": "US Paradox Watch #2 | Tesla Near a Record Year, Stock Down About 15% in 2026 - Moomoo",
      "topics": [
@@ -26,120 +74,114 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYXp5TzFtS0Y1LUVISGNLZVhRRnE5S0VHWUtRWUtuZS1KMEtWR3ZrWGgtX2prSXF6Rk1qNkVsbkM3SXRGbGNqTktacGJ3MVpJZDdMNFIydnE0VnNZQnBKcDhXVlFsdHIzWnkxSE41ZmRUQjRRMWJ3b1dlTDl3SWYyQkN0NHdTYzBMX1dKbWRuV1kwQlBWcExCUDdGMll2dktDRFBXbW5GY1o1WWhtNGVHZDhrZWcxc1k3UXFGeVdnU293dW9scUlibS1IZElZVTVxNWlWWnVnMXJTbzVWd21pekJXOTEzMndwNjJhUG1TclZ1akJ4SENJMnEyR3lrdlF0YnFmSjVxN05qUFZhcm9EWUZGUnRwdw?oc=5",
-     "published": "2026-12-30T19:24:42+00:00",
-     "score": 2.699,
-     "source": "SPCX",
-     "title": "Coinbase\u2019s CEO Says SpaceX And Anthropic IPOs Were \u2018Great For The Companies\u2019 and \u2018Not So Great For Average Investors Who Can Only Buy At IPO Prices\u2019 - Barchart.com",
-     "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVJ5VUpKTmE5d1p6T1JCb3lCZzJwSU1hTHBEeW05ZW9JVDdGX1M1TXNPenp5S0hKRTkzcWt4SGdwRzIyV3hKYkJUOTl5YmtLZnlpb1lJVUsyMEp5Uk9JYkRjeFl5UjltZDJicEdNdEU0c0c2V19SblNzU1FjRDd0TmJvS3dOcU5VRDFOMG9xUXF1VkdtQkNB?oc=5",
-     "published": "2026-12-30T16:00:00+00:00",
-     "score": 2.225,
-     "source": "SPCX",
-     "title": "Your Favorite Stories of 2026: From Dividend Stocks to the SpaceX IPO - Morningstar",
-     "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVFMOGVJN2NqSjlmV3ZOUnNpUng0MUwxMl9oNDFUcGpkUHEwT0ZXeTJNbFNleHlHaGM4SHVmNjRlY0VILURuRmtUUHZCWEtIWGVORlVPdEFMV2R2R0lDWFhLcW9hTzJPQU9wa3pCcER4eUI2VG9UZXR5bnQ3N1BzU3ZYV0c5TnhaVVVQZXlGUzM3UnFJdnc?oc=5",
-     "published": "2026-12-30T17:36:07+00:00",
-     "score": 1.958,
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaTBrVjZ5NTh1Tng3cVoyY2ZfcjNIam9fOEtpVFFaT0lkUl9KaXZoM1ZLdzJjX3VxR0F1SVhfMGZBNEt1NzhNUTliV242NzRuYk0yTUMyTnl1LW16ZVRjWGhBQm1lNEx1V1dNLTExSlVMUmRpOXc2MVhDWE9CekFIMENrWHRoWDRVVU5LMUlXaThPUW83?oc=5",
+     "published": "2026-12-30T17:40:42+00:00",
+     "score": 1.654,
      "source": "TSLA",
-     "title": "Tesla Stock (NASDAQ:TSLA) Notches Up amid Potential Sales Record - TipRanks",
+     "title": "Tesla Stock at $384.24: FSD 1.74M, 178x 2027 Earnings - shattered.io",
      "topics": [
+      "autonomy",
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGpjTTZQY21EVU9xdWtoM3pRTGp3MzF6Y01qUW9NSGRZcGZpYUFCZkk2WDNDbnpvSGFyV1lZT1BxdmFhN2NZLUFEcGRnbGh3Zm9rWjJKREFYY0ZpTmF2MG9hOW8wSjNMdXBfU2syOHIwcGlvOFpSZ2hQZWs0Mm1lc2hfMWUtbHZ6RGF0bGR0cWZSN2VmZnhN?oc=5",
-     "published": "2026-12-31T11:00:00+00:00",
-     "score": 0.973,
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMERaal90bGdOb3hMVXVhUjJFa2w3RE9zX3IzTTJEZ1Q5aVNsTEdGb2YwQzJDS0lfNWQyYjZzX2o5UExwY2NTSkN5cHdyLXY3WjRjbnJsaVllN3ZkY29kLTV2QW9EeUFkQmVFYTBkYVJLSHpIWkROUkdzcEk4cEZtbklBU2tuRXVrLVlBUWpfQVRIMHlaQVg3N2RrOXBVaHhBOHoyRUxhUzFVQklXbkhkeVNfSmNmOWRDUmlnYmppOWpMX0xOTGc?oc=5",
+     "published": "2026-12-31T19:30:02+00:00",
+     "score": 0.993,
      "source": "SPCX",
-     "title": "Musk's SpaceX Shares for Trump Accounts Now Top 14 Million - Tesla North",
+     "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next. - The Motley Fool",
      "topics": [
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGlrazFRb2RucXF1NGVfMERwaUFhekRIZVA4Y09GcUJieUQ3YXB6dkFqMktJdnR6cVdiM2ZDOThzWnhqeGN5R055ejVCalM0QlMtSGFLQjVuWHVjOThKSDFOcXZmWkxXTzE5SW5TMnpicHl2QmhJWkZURFNLMGhLYzFick1EQ09sZGx3Ng?oc=5",
-     "published": "2026-12-31T10:33:07+00:00",
-     "score": 0.96,
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOekFIM2dSdXhHUm5rZVUzeUNwQk5OWnZGd2d1YTdnTnRsc1AzZi1JN2NDajFGeXVMcTljeGdYQzV4US1qODJSQjNHMGJOTE9uRU1lT2xUbi1hOHNyXzBHSkk2dGhyQ2VfNkdRYnk2V0g3cWx3RzFTV1ctdXlCV0ZaZzJKblFidGVJZmR5MVMtM3hkN01NRDNMWW9tN3Y2OVJUVXAwOEhXWmFYbGpwS25qbVUya25ZZ2V6bUV4dzAzWm42clZONzhJRVdUbUdXQ21uSkxFcEREN0tHUXREVE5GVmFmLVpLNnI0SjVMZkcyNkgzRnZGVGJQN244TU1RWGVjSTFtag?oc=5",
+     "published": "2026-12-31T18:57:00+00:00",
+     "score": 0.978,
      "source": "TSLA",
-     "title": "Can Tesla Stock Fall 40%? - Trefis",
+     "title": "'The Relationship With Anthropic Is Very Positive,' Says Elon Musk After Tesla Signed a Long-Term Deal. Tesla Stock Is Down 14% in 2026 - 24/7 Wall St.",
      "topics": [
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0V0RkZYcV9sNWgzZmFCQ1lQa3JlTktiSFRUcVpzTEQzTXM3dlgweDNWemVNUE5kN2lnLUl5SEczU0xwN2VWSTV4MG5hWVJCQ2xWMXVIWkdIWVRaZVVSb2lXTGJYeE1Zc2R1SXR0Q1JqTzJXUEhuVWlMRkdtN09DUU5oRTdZcVhYcU5QX25lVjMxdTMtcmFtVjhNUWJxb0nSAaQBQVVfeXFMTk0yemVyUmFXX0hMUjJPdVp0dFlwNVVzV1Z4THIweGVkbXk1MG9USThXU3FtVWFqa21qa3lscUJqaUIyVkRaR0tDUVRqUGREREFvSW1Xc2Y2aTk0MS1LY2sxRjJQOE9rYTc1N1ZKNm5DTlktUEoxdzZwczZKNDNkMU4zOXItb0R2U0lqQzFLeXdEb2pHM3hHQTFxczgxRUdUdmpCSmk?oc=5",
-     "published": "2026-12-31T10:00:55+00:00",
-     "score": 0.946,
-     "source": "SPCX",
-     "title": "Elon Musk\u2019s greatest gift to America\u2019s children didn\u2019t come in SpaceX stock - Fox News",
-     "topics": [
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNFhsTTgxVjZXOVB1Q21JMUE1MnBKQ1Q4M25vZXd2NG9MY2hqX3c1TlJUQl9DRFVwOVcyRXVyZDNrNjU4aDQ5cjV0UDljbTVQRGkteHAzU2FTa1c2T2NNcTRkSHppc3dMaEVuQWRLYTJDN2N3c2d3bmJiZUZZMWdodE9mSjdKNTVyN0VfSmNn?oc=5",
-     "published": "2026-12-29T01:30:00+00:00",
-     "score": 0.9,
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVFLUU1qTXNyUWFPYWV1WE5yejE0WmloR2lfUzRscXhoQ21uUmY3TlUybTRUYjVrZWI0cHFHMF9GZkN5eE9yVDB5dldPWWppVlV2OUF6OEljclJsMkpPeXJuN2pJaHRodEtwTVJoY0xwaDRzajZlclFRUXVoR190LXdGNS1PQ0Ry?oc=5",
+     "published": "2026-12-31T18:58:24+00:00",
+     "score": 0.978,
      "source": "TSLA",
-     "title": "Should You Buy Tesla Stock Before Earnings? - The Motley Fool",
+     "title": "Bank Of Montreal (BMO): Autocallable notes on Tesla stock priced, call level 100% of initial - Quantisnow",
      "topics": [
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOUg3UTZMMUtpZ2VrWW5TekhFWlNyTUVxamVhT3lTQkdkLUU2S0J0bktNemRsV0ZjY2JESVdZYWw2QTZtRmRUbGU2M3djZG8zbmdDRzlxQjdsVmVYRFRkSlRyOUc3SmRjR3BzeVZFdHpCVHU4aVN6WnFqaHg2Y3lPRWQ1aGFFeGFLdHBwTDlTLWxtRXNTZWl0OExhVHU3SUdEX29ER1NYeGRxOVZjSXJHLWhVRVhWdENpaGc?oc=5",
-     "published": "2026-12-29T20:21:24+00:00",
-     "score": 0.9,
-     "source": "TSLA",
-     "title": "Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk - TradingView",
-     "topics": [
-      "regulatory",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUJsMnV3eFhobTg4dlJhUkc2TWZnMWVmTFVkQ2wwbWpvbXpaeDZZTDRmdU1aeUV5Q0lWVFpLUjZPeWZVUGhaUXZnbTFaX2NRQzNOR21LT0dWUmFWTTI5T0sxWGxDWDB3S2J6N2ctSi1GV1hWRkdlYzVoT2dJMm1HcWp2SXRTemx3WENyUjd0MzVxMS1DdjhjRmdyNllrYTN3RG94VmNZcC00MHpJM2F0WXFnTQ?oc=5",
-     "published": "2026-12-31T06:50:02+00:00",
-     "score": 0.857,
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmtid0dHUU4wQXV2ZnUtU3J6MUdPOGlxLS1pZXdkWmpRSDFwLTJXQ0hONTlWd2dXZDZCOGdiNWpad0NNRmx6YlpUTVg3SjRZeXdsVDVyek5pT2cyc2VBSVRpdTU3cFBjTDg5aWtBcThYSzVyMG1KZHctQUFlSlkzTG1QX1lRY3VfbVZJUmh5R1ZMdEt0LWJlYmc4RG5aQUZC?oc=5",
+     "published": "2026-12-31T18:55:00+00:00",
+     "score": 0.977,
      "source": "SPCX",
-     "title": "2 Customers Brought In More Than Half of SpaceX's Revenue Last Quarter - The Motley Fool",
+     "title": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030. - Nasdaq",
      "topics": [
       "money"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTFJa2ppbWhmVHJKSmlvQnN3ak9OY0NpN2JiMTFuVThILTB5cmFYN1dIaVllNHFPdVpRMlhicUZib3JncEJTbHFOYVJqbUtEQjN4ODhBcVRxTmZER1pHVlVfdnU3Z1h1MFpuUldSZnMzeFFrYkZ6alBZWERETHh5eV81TkRWeGx2a2lNQnpB?oc=5",
-     "published": "2026-12-31T04:06:56+00:00",
-     "score": 0.782,
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xMEdjSE9VMXpuYjBWcGotMDlsRG9XcEIwUDRHZ21Ba0pjdXNxOTJCZEFFOG1CVHhENHFiV2w1NTNxdG5ZYVc4LXV6bk9tdXN3cWQ1ekpiS2RjbDJFMDhwNFpvVQ?oc=5",
+     "published": "2026-12-31T18:42:00+00:00",
+     "score": 0.971,
      "source": "SPCX",
-     "title": "SpaceX, Anthropic, Dell, Uber: U.S. Billionaires Donate Stock to Children - \uc870\uc120\uc77c\ubcf4",
+     "title": "Is SpaceX Stock a Buy for 2027? - Nasdaq",
      "topics": [
       "money"
      ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5",
-     "published": "2026-12-31T04:04:00+00:00",
-     "score": 0.78,
-     "source": "SPCX",
-     "title": "Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out - Investor's Business Daily",
-     "topics": []
     }
    ],
    "spacex": [
     {
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmZ1T2tCZ21lLVNBXy05Ukd6Y2lTSXNwRFlKTkZCU0ctU1U3TnVkclpKQUh1Yzdwd2tyemlvNXJyUXl3c1VtVENOZHRfejNTcmFpM2d5S3ZkSWxySW9DYnpzbVdWbTlvN2VWX2Q0NlZLQUcxd2NLbVd0ZGkyY0dFTWtFTWhIS3JiV0ptRDk5c040dGxJSlA3THJEZUk0Y1kxdndIelVBZw?oc=5",
+     "published": "2026-12-31T17:52:48+00:00",
+     "score": 5.688,
+     "source": "Starlink",
+     "title": "Starlink gets India licence, but spectrum allocation delays launch - Invezz",
+     "topics": [
+      "starlink",
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWVOZ0cxUEFWSU5HM0o0Zm1ScXc0UGNGYzZ6RjN4cGZpMlRJNDRqNkFITFR0MmY2LVJ2Y0ZPMHozR0x2dF9fM1gteWVrT1FreEs4T3k3NTRNV25EcnFWUmVfTjVidGpEbFRiU2FRRXNwYW42LV9qVEFFUzRpd1psaEdwaWpHTFprN2tTZnBEY0lqaGVRb2t0bFNiR1RiSGdkU040WWpZWC1kNFFsRXRnMUpiYktudEp2d20tTkdGVFBlZmRkNFM1SHRFc3NCMHJnQmVN?oc=5",
+     "published": "2026-12-31T17:40:30+00:00",
+     "score": 5.654,
+     "source": "Falcon",
+     "title": "Amazon Leo To Launch 24 Satellites On Falcon 9 With SpaceX On Jan 7 - TradingView",
+     "topics": [
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXZCbzFlN0JmUG85SzNDdEVTZ1pWMUdnU1ppRDhHeUNab0N1bkh4UV9ZREZ4bTJvZDczbkI2YU5DYlVuSEVvQlpKX1VYb3ZlTE1IR182ZFJxbm41VVc5dm5rTUZXZGFuRjFQN19MT1dQSVFDUzBLaFYyZFRnTTBLUlJoNVlVcHM?oc=5",
+     "published": "2026-12-31T15:27:08+00:00",
+     "score": 5.284,
+     "source": "Falcon",
+     "title": "Canada relies on SpaceX to launch satellites as Falcon 9 winds down - Quartz",
+     "topics": [
+      "launch"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0ZWTkwtTHctcDJaSjM0UC1SaWVVZlh0X1dwdno2TkNkZmpaYVJqeVJTUnZ2RWIxTWwtXzBKY0JGR1A3UkhPMW9zQjZ6OFpzN2RaSVg3empOdURLSW80S3hXSy1uNm1vNlg3WGFMaVNPTzdSa3RER2pJc25uVXV6UGs2Mmd5czI0Rm13ZHBNZlRCOGs4ODRiQzlnNXRuTE5ZNVpN?oc=5",
+     "published": "2026-12-31T12:47:42+00:00",
+     "score": 4.841,
+     "source": "Starlink",
+     "title": "Starlink India Launch: 3 Pass Security, Spectrum Pending - shattered.io",
+     "topics": [
+      "starlink",
+      "launch"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmYyd24xeFktZkZVbTN6ZWV5cm44eVE0WGoySkx1UXY5N1ZoWl9mbzlrZldoNHZNblBTOTd6eWhXdVAxMFhmWmJhMTk5bE8wX3g0SjFkaVg0TjF0enBZOFlpMWNNTWFLUDh1U3dFZmY5ajJLcDdlV21CdDhSZm5BTGZVVF9NU2EtZ2diMmZzc9IBlAFBVV95cUxNRDlFOVZIM2VLcTlRVUo4U1pzYVlFRXAzZUU5b2pSWXNVRlByWnpiYU9uYjhwQ1FfRS1OZ0gySFNpa3lsb0VHQk1sTzF3SDNoWFprM2I1TFlXVzRDOWRvZWZGSXBET2t0OVA4ZEJLZ0U0T29tZzZXWDBodEplbVJfOVhqUUhSc0lqUzBKeVVTRUpGQTR5?oc=5",
      "published": "2026-12-31T08:24:52+00:00",
-     "score": 5.407,
+     "score": 4.111,
      "source": "Starlink",
      "title": "Starlink, Jio and OneWeb get satellite licences. What\u2019s holding up their launch? - ThePrint",
      "topics": [
@@ -150,7 +192,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmgxVkRNUEVDcHBKNXJ6aWxIRFA1MWxVYUVsSk9ZdU5fRVVDd2UxUlpKX2pYWUZGLTNvbEFLTXZTallzVm9pYlBISXBSN3k0VzQ4aWZYTmdvYUJTVkJlcjVBZXJSaDVfbWdkeVRtblRoLVBiQk5XZGdZZEx4MWtUZXU0QTRGa0poU2dvckFZTC1UaERYRUVvR0pvQXlEUFM3a25vdXVDZTEtZkdYRFVRbmpNcDNBNUZXeWhGWVJGRldkaEE3Q0NzbGQ3Y3JfTTBMM2gxTkY1VWlpdDVSQXk3NTEweWxlcEV1WnBBaWxOeVhVd9IB9wFBVV95cUxOYWRLV1N4NjluNFJxVDVfWU1EZ1B2RFdlRzJNamF3alFTR1E4OGpmYUNGZkVka25uN0NwZDNzUVhuTW02dllIMVlKYUJwY0xZeUtNajlVenVsWEtLM2VtNGhkUFJlQVktR01PT2ZRSmQwUnlGZVY1aTNGVVlkMFRrQlEtUzYwODY5MHRUMDFoRzRQUUxGbjI4bkd0SnJubUN4ZDVxcVdVTUVpS2tPZjZXaE9fVTBuUVJjTlJoRDZpZWFJR2hVcDRoOHRCS1d6dGpwd0pjZ2wzVUg0WGZSN2xxSUtFeklKcnMydGkzSWUza1Zyc3hRRmFn?oc=5",
      "published": "2026-12-31T06:50:00+00:00",
-     "score": 5.143,
+     "score": 3.847,
      "source": "Starlink",
      "title": "Jio, Starlink, OneWeb get satellite internet licences, but why can't they launch services yet? - Business Standard",
      "topics": [
@@ -161,7 +203,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdURlOWkzTWNxTkdEc29MZVZWMUxjSWJjQW5fQlppeGxUdFIycVBxN25rTFpBSzVKYU9QT2s0Z1B3Q3ZJYzh0aEh1QlFqS2hkUzY5R0lFR29Ba1ZfbThLc3hWRG80TDcwNHV4S3Y0S0VWWXhabFlvNjd2WWtERVc1bzc1Q3VYX3hHN3NuYk9CX2NGZGFaWU5zZ1RnampDSTJnQkFuX2doUkIxTW1LOEJneUVleDdoRFU2?oc=5",
      "published": "2026-12-31T06:08:15+00:00",
-     "score": 5.027,
+     "score": 3.731,
      "source": "Starlink",
      "title": "Starlink, Jio and OneWeb Hold Satellite Internet Licences, but Launch Still Awaits Spectrum - The Policy Edge",
      "topics": [
@@ -172,7 +214,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnAtYkh6NUM5RW9KQmdfMGpzVTcwd3JyZU5McWx3R1M1T2JqMjY2MWRzR3RqS0kzTjJHam94bjZjZzhYUGNSM2NQdnlOLWdXaHZ4S1lqU1ctcFNNVkFUeG5mbFhvNWgxWXdHbzFLc2MyeVVOcEhWTmsweFJEZTFQYkN2WlVSQXJCV00zODFiNA?oc=5",
      "published": "2026-12-31T04:01:13+00:00",
-     "score": 4.674,
+     "score": 3.378,
      "source": "Starlink",
      "title": "Starlink Clears Security Requirements in India, But Satellite Internet Launch Awaits - NepaliTelecom",
      "topics": [
@@ -181,21 +223,9 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCVXV1VXR2b3Q5aTlsOEJOYnBDZjdmUlFabDR1LWRIWlNYVkJXa3BKSmhXeHNpaW5WT3ZwVmV1M2kzQXNydHlZRkd6OGlmM0lvS1lWOGFRS3labGdpYnVLZmg3bVIxZnhJMFJ3eERIQ3pFMDh4MHpxNG9lWS0?oc=5",
-     "published": "2026-12-30T22:43:04+00:00",
-     "score": 3.791,
-     "source": "Starlink",
-     "title": "Taking Starlink to the Moon: SpaceX Files with FCC to Launch 605 Satellites for \"Lunarlink\" Network - mashdigi.com",
-     "topics": [
-      "starlink",
-      "launch",
-      "regulatory"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnN1RnhIWW5uVk5teExWYnVXOUYtYV9ORFozdkJQckVzQ05LZktyUW1wTFpFaTNFcFZIaW96WnUwSEVlc1R6cWVpb0hCTTItWUtmMFpJdlhhQjNpN0J4QkFuWlZUVk5yQXY2QlhkdkxkOVJqOGExRy1EZnpDU2RlSzN3ekxpcW41ZWJhaVl2d0V3SXBIdTR1TU9OV2lwUWM0dVp0eVQ2T3F2YU51dTk2dFZCVVB4ZkpRTmV4Ujlidw?oc=5",
      "published": "2026-12-31T07:21:44+00:00",
-     "score": 3.488,
+     "score": 2.624,
      "source": "Starlink",
      "title": "DoT Provides Uniform GMPCS License to Starlink, Jio, OneWeb - Bisinfotech",
      "topics": [
@@ -204,24 +234,15 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmdsZkxrdEpKTWtWSFd1ZGF5RG1POEZIUWw5THdxeGVtY2ViSGN1VklEcjVzbWdLMWVtQWpPZEFpQjVKOWxMRVZMOU5IdDIyQTF3V2dQbXpFQVhCRFlaZnMwMWtySHFRbkR5WnBuaE5NT0IxWVNCcGU4SzY1T2kwUUloVHJLYW1tOEJEWUw5STNiT1pLOEZZU0sxZ2FzcHVJTGNYdE5WMHNySXV6OVhyQThvZVNudGxodlE?oc=5",
-     "published": "2026-12-31T00:01:34+00:00",
-     "score": 2.672,
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCVXV1VXR2b3Q5aTlsOEJOYnBDZjdmUlFabDR1LWRIWlNYVkJXa3BKSmhXeHNpaW5WT3ZwVmV1M2kzQXNydHlZRkd6OGlmM0lvS1lWOGFRS3labGdpYnVLZmg3bVIxZnhJMFJ3eERIQ3pFMDh4MHpxNG9lWS0?oc=5",
+     "published": "2026-12-30T22:43:04+00:00",
+     "score": 2.495,
      "source": "Starlink",
-     "title": "India Grants Satellite Broadband Licenses to Starlink, Reliance Jio and Eutelsat OneWeb - SatNews Publishers",
-     "topics": [
-      "starlink"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSko4VlFqa1V0TzRkdW1lTkdnaXBaaXVqQW04VzN1WmVBbUxobktja0p5cnZBRVRMSTlMdVpiSmg5RjQ4MGVKXzlKZkY4UEFUVW1IS1ptbmVsd2FSSVZzb3dwZm15VllwRVhRRnFPQi1FbVh0NzNpX3MzWHNzQ2pKeHdIVVMyUQ?oc=5",
-     "published": "2026-12-30T14:33:57+00:00",
-     "score": 2.432,
-     "source": "Starlink",
-     "title": "Elon Musk's SpaceX Wants to Launch 605 Satellites to Bring Starlink-Style Connectivity to the Moon - www.techtimes.co.uk",
+     "title": "Taking Starlink to the Moon: SpaceX Files with FCC to Launch 605 Satellites for \"Lunarlink\" Network - mashdigi.com",
      "topics": [
       "starlink",
-      "launch"
+      "launch",
+      "regulatory"
      ]
     },
     {
@@ -236,11 +257,11 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnRSSnRKbklXVGs4cmhPaVVIakQ0RjdqNE4xQlM3Tjd5bUd4b3BONmtvc2NFYjhYbUJfTlVZMEN2QVlMV1dSUWJTMFNqa1VCcm5WMVlwZWZyRGRoUE1pZlpIaXFoSW1zRmdmODJnQktkdVFyR25UWUtuLXZCdW9hdk1fSU1SYnYzLTNXNWh3bjBEeXBzbmU3Y2Nn0gGnAUFVX3lxTE82MFhlWGxhNE9lNFNfa0poaEYxNVE4dy1IM1Bqemt0NFRNcENpVVZGRjItZ3hiaVY2WExJanFlb3ZCVy0zaHlBWFN6QXM0ZzJnV3ZzM0ZPWndQWEIxcUdlT1NULVRPM01YTDdNX0pGVmJDdnp1WEp1ZWVjNS1RWHRuZzE0Z2llLTgtRm1uU0lTMkJRWmd3dEZQX2ZacjZLdUlSMTZiRTYw?oc=5",
-     "published": "2026-12-30T15:30:00+00:00",
-     "score": 1.725,
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmdsZkxrdEpKTWtWSFd1ZGF5RG1POEZIUWw5THdxeGVtY2ViSGN1VklEcjVzbWdLMWVtQWpPZEFpQjVKOWxMRVZMOU5IdDIyQTF3V2dQbXpFQVhCRFlaZnMwMWtySHFRbkR5WnBuaE5NT0IxWVNCcGU4SzY1T2kwUUloVHJLYW1tOEJEWUw5STNiT1pLOEZZU0sxZ2FzcHVJTGNYdE5WMHNySXV6OVhyQThvZVNudGxodlE?oc=5",
+     "published": "2026-12-31T00:01:34+00:00",
+     "score": 1.808,
      "source": "Starlink",
-     "title": "Starlink, Jio, OneWeb have licenses to provide satellite communications in India: Govt replies in Parliament months after Elon Musk called Ambani the \u2018real boss of India\u2019 - NewsGram",
+     "title": "India Grants Satellite Broadband Licenses to Starlink, Reliance Jio and Eutelsat OneWeb - SatNews Publishers",
      "topics": [
       "starlink"
      ]
@@ -253,17 +274,6 @@
      "title": "SpaceX\u2019s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
      "topics": [
       "starlink",
-      "launch"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14M08zbHg0X2VYWFBUbHpReWFwNnBERktmN0FTN1BDajhrZ28xMUZMQWJPUVhaejNyRzhXemRnS0VVb0pOSGNvUTFpckFpSGJ4dTRMOQ?oc=5",
-     "published": "2026-12-30T08:45:00+00:00",
-     "score": 1.463,
-     "source": "Starship",
-     "title": "China launches 99 rockets as SpaceX Starship fully recovers booster and ship in 2026 space race - DongA Science",
-     "topics": [
-      "starship",
       "launch"
      ]
     },
@@ -299,31 +309,20 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYU93QjVFZjhuYjNKeUpiSHp0NzVCOWQzd0ZCWnNUVDFWbWt0anJNM3FrbjhJYXd1V0lBVU1IOFpkY1l2d2FZZkNLZGxJaWN3aDBNRDVpR2lfVmlYbXZUdHYzVEZLWkRzM2FvcEtXcTYwbzF6Zi1lbnJhRmhoUDVZeUgxS3B1T09CR3hLWldxUmRtTF9xcFd4MTRNdW12S2xvbnJORXRyNTZlQWp3eERWY1FDbjh1TGwzZGpDdnB0bW01VXRsR3lLRFBGX20?oc=5",
-     "published": "2026-12-30T09:27:13+00:00",
-     "score": 1.317,
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSko4VlFqa1V0TzRkdW1lTkdnaXBaaXVqQW04VzN1WmVBbUxobktja0p5cnZBRVRMSTlMdVpiSmg5RjQ4MGVKXzlKZkY4UEFUVW1IS1ptbmVsd2FSSVZzb3dwZm15VllwRVhRRnFPQi1FbVh0NzNpX3MzWHNzQ2pKeHdIVVMyUQ?oc=5",
+     "published": "2026-12-30T14:33:57+00:00",
+     "score": 1.136,
      "source": "Starlink",
-     "title": "Govt clears satellite licences for Starlink, Jio and OneWeb, spectrum approval still pending - Industry Odisha",
+     "title": "Elon Musk's SpaceX Wants to Launch 605 Satellites to Bring Starlink-Style Connectivity to the Moon - www.techtimes.co.uk",
      "topics": [
       "starlink",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQa05SZFpaTDh6MXNOMXF1T0pOUU1UR2xKcXhGUFdpdENyWDBVTTUxT3pMMVR2SU1yU1hpNV9RSVVwSlVEZmdsa2x0bkdiZktOa0FSdUlTcTZnSUxJRzR3OTQya05uX284TEF5U21uOE4tcjVxUHFsTzRCZ0Vwcl9uelZqc0o0cEFTSnVDMkpNUDNOSnhtYlU4UmpMTWNYeDhGdlZSQjgzVm50NXhkeVhtSVFVYXkyRlBIQTZiaW9uNkVWZVZzX2VTZXBmRThldWNZLXZwNWtMM2NiZWR2VGk1TkFjWndYWjNXckJSQU50TG5uTE81T0JIRmE2bUV2NGFSZDFB0gGIAkFVX3lxTFBGRDlBYUV2bVl1X2R1c0FUTGt6TnBEaHdNU3U3XzllQlpUV0JFUzNjQWVTa3dOcE82b0lYd1hVRGhVN1NCRlJ0a0VyUGJobjB5amFRcFdOUTRFUTcwY1dZZnlQSkU0NEI5RkhvTDB5VDdrZnNmOUlmSl94YlVyRGFzRDFzYzNOZ3BVMW5YcTk1ak51RWtzeThJV2Y2dDVyTUI1VzF6c25DX25lRUxNdk5vVUVJbDBJOXBLdHRMcVZHbGVjb2JQTXpyOGZnY3V6Y1FMZ0szSGhmVXBfUkZRbWZHc3lncWt0N3VUdnN1bXAxQjVPZnVyZ3J1Z00zOVc4aVRyVFZVUWt1cw?oc=5",
-     "published": "2026-12-30T09:08:35+00:00",
-     "score": 1.273,
-     "source": "Starlink",
-     "title": "India clears Starlink, Jio and OneWeb for satellite internet services, but spectrum approval is still pending - Livemint",
-     "topics": [
-      "starlink",
-      "regulatory"
+      "launch"
      ]
     },
     {
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEenRCRlJLVmRZNGo5TjVseURGbmRXcTFyazdoSVF3UHR6dUFkWW95NzVubGRBd0JsaEJnS0NjRmdnUW43UDgyeXgzalA5VHZqbTREeU1fR3dFXzJRcXdlX0tDOTlJQ2lGaVhtX3FLQkpzeU0?oc=5",
-     "published": "2026-12-31T10:48:36+00:00",
-     "score": 0.968,
+     "published": "2026-12-31T18:18:36+00:00",
+     "score": 0.96,
      "source": "Falcon",
      "title": "Lunarlink: SpaceX wants to ring the moon with 605 satellites - Mashable",
      "topics": []
@@ -331,22 +330,51 @@
    ],
    "tesla": [
     {
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2tEU1lRd1B3dUVlZVVLamR0OGxrbzMzQlRxYWNTNXhfazBNNEM0SmlMekxRUThUZHJzT09DYXEzVlZNbnAtNVhocHVMTVB5b2Z4OS1XZ2U3RnQ1amV6NExzWnlpdEo5Z3UzZlc1SW51Sm1pbk9ILXFmODNBVTI3WXMyVVE0dUt0akctSUM2NlhFVzhKZWtN?oc=5",
-     "published": "2026-12-31T01:07:11+00:00",
-     "score": 6.286,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lM3BoZjJzTnFoalI4VXhKcmYtaGtkaml1U1lXaXhZY3FIR0xNMTkyZ1J5andQN0ZyZW83MDQ1UkdjYlFFTUt6dU1CSURtRjlISkE1NzBid3hEU296TDlzNHRZd0NJU25Nc0dXQw?oc=5",
+     "published": "2026-12-31T15:44:00+00:00",
+     "score": 5.33,
      "source": "Production",
-     "title": "Tesla (TSLA) Nears Record Deliveries Despite Weak Stock - GuruFocus",
+     "title": "Tesla Japan Ends 2026 With 45 Stores, 163 Superchargers and 60,000+ Deliveries - Drive Tesla Canada",
      "topics": [
-      "production",
-      "money"
+      "production"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDBybGxrVHBqaDA5UzZ4U1J2SmQ4bl9sWnRBbEpIVGNRZWRJemxtTVozWFpXcUFpcGFLQndJYzN4bk4zU1BUMHFmWUFkQ0NpdWNvTDg0UEYzckFjQkFhZVowdkhtRXotTmduTFpTc2hYOW9HeUhfS2VxY1lld05yY0pMZDhEUG14aUszdQ?oc=5",
-     "published": "2026-12-31T09:12:23+00:00",
-     "score": 5.539,
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGZuWXdDcllGdUpYVGRsbF9DOGE3X2RKekRQSTkwVFFtNnNvSTdLeUFvTExRbWNCYlRQRkNOZmMzYTRrVlZZUGYxUU1LY2Z2Rk1tTk5YV0dMNTVaN1FoREo2N1k0cV9BR3lob1BNNEY4cThVTkpQSk50REpFenpZaHd3YmVzbVdjRkpDeGZmQTY?oc=5",
+     "published": "2026-12-31T13:37:17+00:00",
+     "score": 4.978,
      "source": "Production",
-     "title": "TSLA: Tesla Q4 Deliveries Forecast to Rise 14.6% - GuruFocus",
+     "title": "TSLA: Tesla Q4 Deliveries Seen at 481,925 Vehicles - GuruFocus",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTXktOU5jelRfYmpHTEdNNG1xVnFfN1hGd2dCYlZtaDY3LVR0bEhKVzJxX2sycUJnZHBQZDFPNG5hOVpnTU5DSjhXTlB2dDRabEFJaHh5aUlsUy1YalRGYVVLcjd3Z2xzb2J4N3Nsa3dSeFZLWXZkSy1TM3Jub1RyQW1yZFhIcVlVVl8tZjhaV2J2dWJtTEE?oc=5",
+     "published": "2026-12-31T13:37:17+00:00",
+     "score": 4.978,
+     "source": "Production",
+     "title": "TSLA: Tesla Q4 Deliveries Seen Ending Two-Year Decline - GuruFocus",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlJ1OEpBUjJPSDJnTnp1VzB0XzhuUC1teEZXa05hZEVKZnhmb3RRZm90YlB4R0NzNThxSE1EUHQ0NEV2STNvRm9WVlBjWjlIbWI1N19PSC1QNWtFMjZLVHp6VTd1QTViWHktTnRYcmFDVDE2QnlRdE84aTgteGs5cTRRUzRsbG5La2JMUGI1X2c5TDJPbnI1NGFOMA?oc=5",
+     "published": "2026-12-31T12:47:46+00:00",
+     "score": 4.841,
+     "source": "Production",
+     "title": "Tesla 2027 Outlook: 98.3% of Deliveries, 2 Models - shattered.io",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+     "published": "2026-12-31T14:00:00+00:00",
+     "score": 4.537,
+     "source": "Not a Tesla App",
+     "title": "Tesla Q4 2026 Deliveries: What to Expect on Jan. 2",
      "topics": [
       "production"
      ]
@@ -354,7 +382,7 @@
     {
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2lPRHVVYkJ4UGRuVXRLLUo3bGh1YzJYWkFiNE5ZdDdER3JrN1ZZNFA2NUdMQ0lQNVNGdWgza0xpT3hzanh6ZE9LYzFHY0c0eU9MdzJrVVV1ZmVTd0hwQlRmRUFPVWlsMEx5VklKcDM1Y294cXNub05kU2tnUjY4emc1MlhuSGNvbktDMndFdEpGbHYzTE9HWHp1QjBkQnROM1B2aFBR?oc=5",
      "published": "2026-12-31T05:46:40+00:00",
-     "score": 4.967,
+     "score": 3.671,
      "source": "Production",
      "title": "First time in three years? Tesla's annual vehicle deliveries are poised to rebound as the European market recovers rapidly - Moomoo",
      "topics": [
@@ -364,36 +392,35 @@
     {
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSlhQN0ZWWlJHTVRtTmF2Vll0TjFjVjZBZnp0T1l5MWR5MVMtZmFJMjJVV3R2UncyM2lGLUp3N2NkY3BMMk1kSlJ5dnFmVjBHVk1RRWNFdkduRzBsOWYtLWh6WERJYlN1NnpLbkJ0cTl5ekR0c2Vja1luanVPQmQtanYycjB2TmV6ZV9GVkxLaXpBQmk1amlCTjNpdzNwclBFZUNzQmFaNW9aQmcwTUJpZm1uc1AxUERkS003bm1jYw?oc=5",
      "published": "2026-12-31T05:03:13+00:00",
-     "score": 4.846,
+     "score": 3.55,
      "source": "Production",
      "title": "Slate Pickup Built for Affordability Launches as Tesla\u2019s Premium Models Face New Challenge - NAI500",
      "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaVBxSFJ4V1gwLW1VSXlVWGx2ckFCTkdnMVhWTjRFMVZHNGcwZWJYMFBCb2hlUnBaU1B5OXRXT2ppbHJvalBxQ2tuNXpILXRMME9KTlBEVUY0d2pEdnFhelIyS2R3cGlTY1FXWGFSSnBFNGthaC1Qc0FZUUNSRlowUlpSVHcxd3QwR3RTUVpsQ0ZnbXAxVUdhd3ctb19Vd3daMTBDd2M3QTlEM29MdnlITnhIMjhoRkQzM2JBOGVicU9fQQ?oc=5",
-     "published": "2026-12-31T03:17:41+00:00",
-     "score": 4.553,
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeXdpR0VTRjdDNU9acUZQMzlmUUx1SERRNFY3OUk5d3B3RWFkWXBwdFA3VDJsV1BRbEhxTGZnZEZKbHNMTVZWUlFyUktRNEViMnVGVnhJNzBNQjNNV1Q1VEcyNXZEQldCR2hZUmdkRnFkYUIwN1l3WFhydUpTU3dLSzZxamhWM1U3eG50NDg1TkZibzB3YTRmbi1uWl82M2tFbC1ib1BvX1Yxc2lqcG9tM1FxNkNfb2FrOF9KS254ekJVY1BEQUZmNTRidFJ6eDRNbUdrOWY3U3ZoMzRGbHc?oc=5",
+     "published": "2026-12-31T03:42:28+00:00",
+     "score": 3.326,
+     "source": "Autonomy",
+     "title": "Have you seen it? Tesla Robotaxi spotted around Jacksonville, but no official launch date announced - News4JAX",
+     "topics": [
+      "autonomy"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSUtfR2k2WV8wUGpVdkdyM05PMWFMcTJUTU01Z3pwam5UT21nNk55cFYwT29kQnYzWW8zcDFiQlBjT25ibDUwdk1MTUNfWTZyVUpzUW5XaFh6R3RINzItZWJSWWIxbnBXT1FJdG9Ic0NsY3hyS2lrdFdOYnljbUV0VUtSTGNpdzNJanJZRWg3TlBFYkNsU1QzX0kwRkxXYVdVd0N0LWFOTnhfTlNFcXRmaWlodzlnVVBzZGhTeXc3UE5rejkwdjh3VDZGT3U5ODZqYWRvZ3ZnTkZmTW5qVHNuZnh3?oc=5",
+     "published": "2026-12-31T13:39:09+00:00",
+     "score": 3.322,
      "source": "Production",
-     "title": "Tesla set to post first rise in deliveries in three years | Financial Express Mumbai - newspaper - Magzter",
+     "title": "Tesla's Gigafactory Shanghai Sets New Record with 1 Million Vehicles Produced in 364 Days - Gasgoo",
      "topics": [
       "production"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGU5RHdod0JGbFgzTTg1dkFFT3pXcHJsWUU0SGZTSFNJSFFiblBBcUYwMXNMTWFrVGp0MF9UMnoxalRkSXN0QXMydjBaUmlXRmh2Z3I4R2d1QnpoMTB2c3lwYVlaVXRMZHVuaTMzVWQ3VVo0c3N3R01vNVdFSEtzRFhnRVpPaThoeUJuTXd4WWVfX3VOQXZpZktqOWs2WjFPbDFpWUdrZHRVaEFLWlB0S0E0Z1NjNU5HX3UydF92Xy1yYl95c3lXY3Zma3VucllhTk5pU0syZ1lWSHBzM0ZZakJ3YzJfemx4Q2c?oc=5",
-     "published": "2026-12-31T10:40:02+00:00",
-     "score": 4.336,
-     "source": "Production",
-     "title": "Tesla 2026 Deliveries Poised to Grow Nearly 10%, Delivery Data May Boost Short-Term Stock Price - NewsBreak: Local News & Alerts",
-     "topics": [
-      "production",
-      "money"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14MnpKWmg2cmtnTjdDNE9JaTczRUtFd1pmUWVha2hZaGVxdW5fVzVDQTl6U1RRYzIyYlpJaG8zenV0QmF6dTBIZk40WE1LXy1NUTd5UDVoTVhQM3JncWotQ0x4b2ZEbHM1eDhZSkZTS0xzcDhC?oc=5",
      "published": "2026-12-31T01:28:27+00:00",
-     "score": 4.25,
+     "score": 2.954,
      "source": "Production",
      "title": "Tesla Deliveries Set to Rise for First Time Since 2023 on European Recovery - Businesskorea",
      "topics": [
@@ -401,9 +428,20 @@
      ]
     },
     {
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaVJGd09DY1pUS2ZuSTVqcEdVUk9ubW5VbE1GVFB3bFF5ajBYN0tmeTFwUWNtU094WC1Ca2xfU3M0Qmw3THNycTB3SDNpX0hLaVhRTFlrZ2RMNlpHeWljRmNIZ3JoX1dJamExQk1SdldRQU5fS0lDMjRESlFWa2g3MVFIX3RPVTJjLTd2TnQwUDVXNGNGYi14Q2NKekU5SURHTDlvZHdycWFrYXV2azNyZjN6NDF5aVJHdGhzMTg5anU4ejBPS1JTMzJaak0tQkJ6dXdlel81ZXV1QWtOQ2gweg?oc=5",
+     "published": "2026-12-31T08:00:00+00:00",
+     "score": 2.694,
+     "source": "Autonomy",
+     "title": "Key facts: Tesla probe expands; EU backs FSD, China deployment begins; Cybercab delivered - TradingView",
+     "topics": [
+      "autonomy",
+      "regulatory"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VHN4WmZCdlptbXFTV0QxVExJclBDR1pPQ01vak1ZR2Z2b0E4WC10SWswOXhISmZJcThZaUZzOXczeXVKTUctS0QzdE9lVEs3dnpnR1FiSFUzYlJWN0Y4Y3FMaVQzRUJuc3hfZGYtQW5oVS1Ianc?oc=5",
      "published": "2026-12-30T23:55:00+00:00",
-     "score": 3.99,
+     "score": 2.694,
      "source": "Production",
      "title": "ARK Trims Tesla Ahead of Q4 Deliveries as Cybercab Era Begins - BigGo Finance",
      "topics": [
@@ -412,40 +450,9 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXQ09LU3JFTWpXbEpoZGI0b04tbGVDSHJoajNaemFKSWtscGF1ZmlOcVdNdWpXeXY0bllkS0dGdVg3MEpLaV9vMTZ5dl9DcTVQSDZVa29EbEVXclNaQXVOaUgxcmJzYV9xVktMRjNYY0xxdw?oc=5",
-     "published": "2026-12-30T23:54:16+00:00",
-     "score": 3.323,
-     "source": "Autonomy",
-     "title": "Tesla Robotaxi expansion in Las Vegas draws closer with approval of depot - Drive Tesla Canada",
-     "topics": [
-      "autonomy",
-      "regulatory"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFV6dzBkcG0wUFg4dDZtNXNxRUJPTk51cDRUaWJMbEZESDVCcVJzc2pFVjZTby11NUdGMGdxNjNWNkx0TjJGWFkwU3ZLc0oyRVFBZ0dNSHNBV3JtY3RUOElEZUVpaS1DS2xwbjdreHBkTFZBNG95ZUM2QTg1ejFvdkZJXzkxVm5y?oc=5",
-     "published": "2026-12-30T13:00:00+00:00",
-     "score": 3.256,
-     "source": "Production",
-     "title": "Tesla Q4 2026 Deliveries: What It Needs for a Record Year - Tesla North",
-     "topics": [
-      "production"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RTkpIV0owT1RoN0FHUmZ4RnZMc0NMelhrakU3X2pRUGxBaXJicjlTX0ZoSER0LW9QMUU2VXN6WDVGOG95NlN4MjExU3F3Yjg3UF9rdFFmMThOVlY4OGEtTmMweEU4dmxLU21iSUEtbw?oc=5",
-     "published": "2026-12-30T16:10:00+00:00",
-     "score": 3.148,
-     "source": "Production",
-     "title": "Tesla Sets Annual Giga Shanghai Production Record With 1 Million Vehicles - Drive Tesla Canada",
-     "topics": [
-      "production"
-     ]
-    },
-    {
      "link": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
      "published": "2026-12-30T22:33:00+00:00",
-     "score": 3.135,
+     "score": 2.055,
      "source": "Not a Tesla App",
      "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
      "topics": [
@@ -454,40 +461,9 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaTBrVjZ5NTh1Tng3cVoyY2ZfcjNIam9fOEtpVFFaT0lkUl9KaXZoM1ZLdzJjX3VxR0F1SVhfMGZBNEt1NzhNUTliV242NzRuYk0yTUMyTnl1LW16ZVRjWGhBQm1lNEx1V1dNLTExSlVMUmRpOXc2MVhDWE9CekFIMENrWHRoWDRVVU5LMUlXaThPUW83?oc=5",
-     "published": "2026-12-30T17:40:42+00:00",
-     "score": 2.951,
-     "source": "Autonomy",
-     "title": "Tesla Stock at $384.24: FSD 1.74M, 178x 2027 Earnings - shattered.io",
-     "topics": [
-      "autonomy",
-      "money"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PTnA2OVRpOFdMcjJzVnZDZy1FUktPYU1waElHVDNuNU1QYWJhWkpzb1J4R3BHNjRVemktVng2My1VUmp5c1RtVDZXamtqNlRGeHhITmt3UWIzbWRSQk50Rnln?oc=5",
-     "published": "2026-12-30T14:52:00+00:00",
-     "score": 2.896,
-     "source": "Production",
-     "title": "Tesla's Shanghai Gigafactory sets annual production record with over 1 million vehicles in 2026 - Global Times",
-     "topics": [
-      "production"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWkhhaGhSUGVycDhRM3NlNGhyd21HSXhYSkpSZ3lEMTF1YUVnVzE0LXRMRG5WMWJxY205Z3VkRzZKbmtuZGY2cHVRZlQzbmpUX3g5X3hWUUI0Z1ZQbEo2SEJLY1lTQ1ZTOTJzMVdDVXZaMVRtWnh5Z1V0QjlQWDlZcFF6ZnFOM2pZemRCQUR6SkZiQmtvTlVLLV9NOXQxaXdXTUI3S1k2WG1sZDRrLVd6VXAxWnF3bHdHU0FpaFd0Y0JILXpQNUJsWWpxb2RRVHV5WDZTQ0FBRDlTS2ZiYlE?oc=5",
-     "published": "2026-12-30T16:31:10+00:00",
-     "score": 2.757,
-     "source": "Autonomy",
-     "title": "Have you seen it? Tesla Robotaxi spotted around Jacksonville, but no official launch date announced - News4JAX",
-     "topics": [
-      "autonomy"
-     ]
-    },
-    {
      "link": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
      "published": "2026-12-30T19:44:00+00:00",
-     "score": 2.744,
+     "score": 1.664,
      "source": "Not a Tesla App",
      "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
      "topics": [
@@ -496,9 +472,20 @@
      ]
     },
     {
+     "link": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
+     "published": "2026-12-22T16:25:00+00:00",
+     "score": 1.5,
+     "source": "Not a Tesla App",
+     "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
+     "topics": [
+      "autonomy",
+      "regulatory"
+     ]
+    },
+    {
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQamJoZ1AtTEVmVDBwOEppUDBDaC04YkU1VEthd3BsUVlwQkFHaF95ZG1FZEU5cFBzZlk1ZTU5VEZITjBqMy1mYkdvM2REbVBRYnFSbkpsMkQxeHRhaGphbVJGZjhsTDlHUzdqWHZiUk1qUU9POXNoT01zX05SQnlCR0lRTmRRdW42bS1iTXA1LVkxUldJY3lZWFRlWEhrX1BfM29yZG5aUjVnTW1hQWpzMHhZVjFwY3R1UXdEdXRVYW1hS0R2YTlZR1BDdE5WNml6RUpvYzU4bXN4UW4yWWVnMXh3RjJZN0lyem5aQThLWVQ4LVYzWkFtampGMkZnd1c4NHk0NtIBigJBVV95cUxPMllLWXZpY0JqaDNTUENoNTJBVEh4aHV1QnNuM2JLMW4xT1I1bWlQaTNXWXFUUVJNNS1qTkRkMDR1bzRiREtSY3JIVzB5R1E4WHl6Y3JMcENKYThEOU1BLXVWLVFsNWU2Q2w1YTBVLU4wcTFFN2lRZnFjX0UtN1IxeEhDV2RYWTZIanpQMkhGVmpUbnlfNjlKS3BlSU5EcUVqakhOWFN2b2NXbVVMMzl6ZUJRREYtOUdLOGp6Z0ZRN05ZVnFidm1Gclp6bmxzT25IcWg2UjRVdGR6bjZFVlNtczdXV3JEZkdRN2tfeGFzU1FuY2V6bmtJZGtPNXBEU1FCRmlxanFTUzN6Zw?oc=5",
      "published": "2026-12-30T16:13:20+00:00",
-     "score": 2.708,
+     "score": 1.412,
      "source": "Production",
      "title": "Tesla eyes 1.8 million vehicle deliveries in 2026 as annual sales rebound 10% after two years of decline | Hindustan Times - Hindustan Times",
      "topics": [
@@ -506,11 +493,21 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTXBwcm5rbmR2Z2xJRVRPazhaUURQNXY3MTd6VVVXM21fNkpzMUQzbzNobWVGRFBwOHlqbHA1SFZUVU1FRjB2aXZvQ0tiSExvbXlwVVpsdzVlTHVITFJjcjFpeGgzVm1tZzBOdnBHLTBFUG9FVl81dV9mSlFIZWY0YjVtTHpDcjIyckFNNHAteHMwMWxBX3NpM1cxQVhGYXVwZ1RDWjJCUHpIUFNkVnA5aExVcHVQdlZpTW84?oc=5",
-     "published": "2026-12-30T13:20:00+00:00",
-     "score": 2.597,
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PTnA2OVRpOFdMcjJzVnZDZy1FUktPYU1waElHVDNuNU1QYWJhWkpzb1J4R3BHNjRVemktVng2My1VUmp5c1RtVDZXamtqNlRGeHhITmt3UWIzbWRSQk50Rnln?oc=5",
+     "published": "2026-12-30T14:52:00+00:00",
+     "score": 1.383,
      "source": "Production",
-     "title": "Tesla China builds 1 million EVs in 364 days, breaking its annual production record - CarNewsChina.com",
+     "title": "Tesla's Shanghai Gigafactory sets annual production record with over 1 million vehicles in 2026 - Global Times",
+     "topics": [
+      "production"
+     ]
+    },
+    {
+     "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+     "published": "2026-12-28T14:14:48+00:00",
+     "score": 1.35,
+     "source": "Electrek",
+     "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
      "topics": [
       "production"
      ]
@@ -518,61 +515,41 @@
    ],
    "ventures": [
     {
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqTWxKSWhiMkkxVnRWTEQzVE5iQkp3RDFqbGZTVVUwN2MwRVJEeVUtWmg4Ujk2ZXAweWktbjZRNE9BcUZBOTlwVDNaVG9vdFBrd1M4?oc=5",
-     "published": "2026-12-31T10:31:14+00:00",
-     "score": 0.96,
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5",
+     "published": "2026-12-31T17:38:13+00:00",
+     "score": 0.941,
      "source": "Grok",
-     "title": "Elon Musk Slams The New York Times After Reports Reveal Grok Is Secretly Distilling Claude - 36Kr",
+     "title": "Anthropic clashes with Musk\u2019s companies SpaceX and Tesla over alleged use of Claude to train Grok - Ynetnews",
      "topics": [
       "ai"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMThRUXdHZFFvRTNESUVaeUQ4N0tXTnlzcjUwVGh2bk1EN3ZiUjd2dFZXZS1YOXc2VXNsMWlUMnE0LS1Gb053akRLY0o4a2tyallkdUN1R1piam1KNXFJUUdBelZUOXh6NXZiemNRTFU3NlV5dDJORnhncUdhR2s3UUhmTGh0aDB2MVNMTmVLR2xRNWxvRXp0NGQ3TlphM2lGc05CN1FrV1pqRTTSAbgBQVVfeXFMUGpDQldnbDBvT1hzek03NVZXc3ZjMnpEMEtLd29kbmJ5RENkVU9LVlpBU1JJSVBrMEdRb1IzUVdkcFMzOUZNMkcxX0ZUNGlvQmNSWmgwUWdULWQxY0ozdG9GbXMyRWkzaHhBTnlxZUpTVTdFUmdQZ1BoNTJpWEJBeldaMWVjX0JYalUwYmJQOS1vcGpFTEcyN1hGUFpBbmFPekNWTHdqaWJFZTBaUFJzRVgyU25uREJkaQ?oc=5",
-     "published": "2026-12-31T10:05:49+00:00",
-     "score": 0.948,
-     "source": "Grok",
-     "title": "SpaceX used Anthropic\u2019s Claude to train Grok for over a year, NYT reports - The Pioneer",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZfZG9mOXR5T2ZKcEdQVkVCelZ1MFpacndlME5fRVY1eTRPdlUzY2JNM0cteGo5TTFaeDVtVnRKVl82Ql8yNXVzT1pqcmVFTFdvdVpCRWU0Ui02VC1OQU5Va0JReEhYNGJTZ2pHMGd4WW14UjBCRFhNU3RSUzlFckcwSUNFU3pLS0lEYQ?oc=5",
-     "published": "2026-12-31T10:03:09+00:00",
-     "score": 0.947,
-     "source": "Grok",
-     "title": "\ud83d\ude3a Did Claude teach Grok to code? Here\u2019s what Musk says - The Neuron",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkZy1IUDJfbi1uUzV3eUI3LVNTakh3NHpqUGIwMUdUSW9ZMTlwMlFlclNXV04tSE1ULXpRNFZXelNzb1d6RFE5SjUwWjNzSE5tVHJOZVhn?oc=5",
-     "published": "2026-12-31T09:27:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOa1pRdHd0c2hkRVlreUlWaThSWEJJNUl2c3NPOGJyUkZueGQwd215VnA3dHVXVV9mcDRfTHZuUmVYQVBrUjd4MEpyYTcwZlN5MUJLZHptOWY2OFN4c0czeGZSVVhPZk1rRVBWSzN3MTRjSmkyS01SbXRTWVFUR0Nqd05iQXRCWnVfRWFaZGpkdzBLQkJBNDd5V3RNaFdxejVTU3JVNmhSNlJpbFliR3hmckM1S1RhRTFESFlYd1pjeWpPVS0xbFBDRkZsSld0bkhsbXBtY3d2V2VzNHhtWC1kRllFLS1tcUhaS1BVRjhSRzdrZV8tdDJ6N19scjVVRERzMHoyeQ?oc=5",
+     "published": "2026-12-31T17:15:00+00:00",
      "score": 0.93,
      "source": "Grok",
-     "title": "Musk Opens Grok 5 Beta Days After Promising a Grok 4.8 Beta - Cryptonews.net",
+     "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits - TIKR.com",
      "topics": [
       "ai"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUNyUUw2T2dBcHp0Tlg1NnFkSExzZ2tXb3BvVFNONjJYUlluUDRZTjBqYTBIWUx5WGNJWGVhTVkzcFBVMWtiVlFJN2p4RldhRkVhLVYxOVZoUXRzTkpGV0c2aDYyb0JudnduX0FtcEw2SWJ4N0pGZUlnRmM1U2xWS2dUMHRIQWpBOXpOQnVBWTRNclc3cXNPcVNfeVRWYjlxZEVPVTRiMjNka05DTktVWXBOb0Z2YktTb3hKbUx4RDF5eV96SDZWbkp0QWpXQVM4RmhFMWNNb3d0eURJUTNEUGJn0gHnAUFVX3lxTE9EaUJjZ3A0SUYwU0I2bGt0UjVaWWljOXdRaG9Bd0tPbm4wblFTQUI3VlpsdkJRc25vSGE4YjNoZ3I5N203NHpQWVBFTlBTMzJNSjdKdHRhbEZDaUNSYmpJWFlYS3M2Y09mdFZPa2tOLUtISEFqYzVuVDZOZjVRWEJMT184NmZ2bWxaSzdxeGFpUWUxalUtdE9yMUZLMjlVNWhsLWNNTjJSMjI5YjJfZEdBSUZLN0g2MTdEVHVkc1NSR0gwbWNkVVl2dkVQcXNsNkdGcFkxMjNyTjByUkZKU3dxTDY2eWMxRQ?oc=5",
-     "published": "2026-12-31T09:08:23+00:00",
-     "score": 0.921,
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEo3b1FxQlk5NmVTcUFPZVRNd2J5anVZNUtlWk9QYk5uTjhnMnRsTGdEU2hsMzRfdDAyRzlmaU1SNVVWMm85Y1dRSEl4Wk5FdGJiVDZQdlNYeHVpbnkxZ0Y3X2FDWGhMTTRlUDVxT2FRVXRHRC1fZGNGc1hvX0pHNXdtUHh0akp0U1V4UFJEV3hiWnhyaTZPSDRIbUNPcVlWdnphT2w3Sm9oYW8?oc=5",
+     "published": "2026-12-31T16:57:00+00:00",
+     "score": 0.922,
      "source": "Grok",
-     "title": "Did Elon steal from Anthropic? Musk responds to report Grok trained on Claude data - India Today",
+     "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot - 24/7 Wall St.",
      "topics": [
       "ai"
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHJtUmZiUVpGT05KUUJTRlpaam9FUHZmdEFyWWhPMTdlTzRYa0t4OVp3akZ0VEdfLUJMOUtaejBrbkNzdFBuZFdtcG80UWd5bGo4S1FzYXFSWmJjNzRJZlhIOERtTmFIbV9IZ0EzTjVVRkwydjFEeWhFMEFQOTJuN0tSYXFTMkFJQ3JUZkdnZWtkaGhUcF9IOUZGNWlhMVRrdm1pXzZ0SEZGMGg0c21xNERB?oc=5",
-     "published": "2026-12-31T09:03:00+00:00",
-     "score": 0.919,
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wVUZ0Z2ZNVy1XbE8ybUdnYmtTUm1xeVI4UDRrd25fbWpScTlPVnd0MU9iU1NhZ2J3cExMeUZ5djN1ODBUSFlBM0lLMzJhbkdjQkFQdktvN1duNS0wbFAtZGxmRVZXUUxVYUZmalM1Z3J2OC1JZEJfVnFzSQ?oc=5",
+     "published": "2026-12-31T16:30:07+00:00",
+     "score": 0.91,
      "source": "Grok",
-     "title": "Grok allegedly learned from Claude \u2014 Musk says the data was barely a blip - Newswav",
+     "title": "Can You Get Grok Bot for $8 a Month? It's Rolling Out Slowly - Tesla North",
      "topics": [
       "ai"
      ]
@@ -599,26 +576,6 @@
      ]
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjFWSnlZVU5EMHVkVHJ2WU9ab3VVWVNGYUtETDdXdm1YX3F3aUtmRzdzRkYzV2NKeWU2bjlya2N1RzNtSU1wci0xaXBHdlVaSy1nWW9aT2dJTUJCSFpjMnFxSXZPcHZSVkhLWU0xQ2NSaTlzYWNoNWlaeXpYZXNsSlMxTXdsVWFzWmhkU1VyWndLc3RL?oc=5",
-     "published": "2026-12-27T08:34:27+00:00",
-     "score": 0.9,
-     "source": "Grok",
-     "title": "Grok 4.8 Artificial Analysis scores revealed before launch - TestingCatalog AI News",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWTkpUdms4Z2Z3YlhoWVAzbndCRWRvcU4tMWlnZ0I5WTh5ZmNoM2ZWNUp2ZzNtY3VaVzRRMkpNTUw5QkVZdXc?oc=5",
-     "published": "2026-12-28T18:39:56+00:00",
-     "score": 0.9,
-     "source": "Grok",
-     "title": "Grok 4.8 launch watch \u2014 Musk\u2019s chart shows a 22.4-point jump - Kingy AI",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS19LckR5aWtIMi1sb2pkVHJJbklMNmlDZFBTWVNqY2NZNWZENXBvN3VYcVg1b1JIMHI0TzJ2LUlDcWliNW93VS1VWWhueTRWTmt2VHBUUnhqU1F6TDc0RGtFd05lY3BBZzZNOXl5LS1ZWHVHekJTbTRJTm9COVZoNVdRbHNQNnltbXc?oc=5",
      "published": "2026-12-19T08:00:00+00:00",
      "score": 0.9,
@@ -627,78 +584,116 @@
      "topics": []
     },
     {
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2VDNEd5UjZLNXc4a25ma21zMTlUYUh1ampUbmZKM045LVg1RWdKUnFsenY0cHJrMzlURFlIekRaZkdSNGJFZHlpc1hfQmdPeXhJTkxMRTIxOHRmRnlPdzBFanhSbXZia3d5R0NpX1FZVWprNk1Scnd3YUU2eXN4LXFXWWJYVE1mUmpVdnZTTktHQVhzZUoxTUtUaXBDYmpFdmMtY0J5c2dzSnNCUWpFOVA1U1ZWNl9rYTNwbmxacTN6dTRmaEJhal9RWUhxNmUwTlJ1S2s4SnpUdw?oc=5",
-     "published": "2026-12-31T07:30:55+00:00",
-     "score": 0.876,
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+     "published": "2026-12-31T15:51:17+00:00",
+     "score": 0.892,
      "source": "Grok",
-     "title": "Grok Trained on Claude, NYT Says; Musk Calls Data Microscopic but Anthropic Terms Set No Minimum - Tech Times",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3N3Z3JMWnhaYUJrRzBEM0d6WUtkOEN4Vk04LTZCYW5ESFBkSjExYjJLYmhkOURmSFdaRVd6Mnhta01zOWhtbjNuWktZaF9CVVJMVEhyei1CMmR3MDN4RVdiV1pfRUZ1ejBDMWVNR3NDWUl3SjBubzlXN0xXNDFJQV9LcXM2elRNX0FSMFFjeW8wZXhCLWVWMjdjVQ?oc=5",
-     "published": "2026-12-31T07:18:32+00:00",
-     "score": 0.87,
-     "source": "Grok",
-     "title": "SpaceX used Claude to train Grok for over a year, New York Times reports - ForkLog",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaXpUcEM3T3ZZOUNaVTlaV0VsY3RXNUlKNXNKYllWMUJvYy1NNldUTnNiNUhmcU1jZUktQmROWHZXVmxYaWlPQzYtbHhtOXIwRzdPSFhiYnhEd0NfV2NVMF9oTlNhVi0xY1Z4dlJHUkstWkhUendTRWZXY3ZSOEE1LV9YYlZ0LVhwdU9rRGtSU21SWEc1Yk1rTy1XRm5qQXIybWxtblVqV1pWSG9uNlZORHpEQzZYWlJ1anRVb3BqdnFJNm5BeDBmaGxVR2g?oc=5",
-     "published": "2026-12-31T06:40:07+00:00",
-     "score": 0.853,
-     "source": "Grok",
-     "title": "SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report - Analytics India Magazine",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjBnNVhBZHVNTXFTLXRPUjI4QkxGSi1TQkRzc2ltaE5hU3dkNzdPYWlDbWZWdUZIYmxTSko0SWhIV0FlOWdtZFoxU0FsUEJWSmx0Z2x5c2JGazREdFRrOGFoVm05ajdYMjYwcGgwQjctNzYxMUdOekZ5QXZFOWNYeEhaMHBTZUg1?oc=5",
-     "published": "2026-12-31T06:13:40+00:00",
-     "score": 0.84,
-     "source": "Grok",
-     "title": "SpaceX Secretly Used Anthropic's Claude to Train Grok - \uc870\uc120\uc77c\ubcf4",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2dseDhuM2Nzb2xLbVBPMVhOOEVabVpERko1SmNyaWluTk4tZVRRTlJuVWR3cXlWejAwTWk1YUZsM3pjNFVjSEtlZ01lVU1WRWUyT1NsbVFSVWNBZkJEbXBNWEdhQWNVTmZfdlNfUW5CcFpZVmlZaWwzcnpzNFBWUGVHTnlYQjBYOWJybWN6eTFfN2dEcXVKZw?oc=5",
-     "published": "2026-12-31T04:44:29+00:00",
-     "score": 0.799,
-     "source": "Grok",
-     "title": "Musk Fires Back After Report Says SpaceX Secretly Used Anthropic's Claude to Help Train Its Grok AI Chatbot - International Business Times Australia",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SdTJLNzl3bXZzRmZSTzVEOUxxOWpMUGhhaHIzZzg0X2gtWURBVXRXYWd4YVA3RjhSRmhBWlJicDdQTGtLWWlZZ0RwQklBSVlJSUxTQTAzZERrcHM?oc=5",
-     "published": "2026-12-31T04:38:19+00:00",
-     "score": 0.796,
-     "source": "Grok",
-     "title": "NYT reported yesterday that Grok distilled Claude's chain-of-thought for training. - Longbridge",
-     "topics": [
-      "ai"
-     ]
-    },
-    {
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGtqeklCeThLanlMci10OU82RzVTbmFBNjhOWkg2YzFZcW1pcFdSZlBpWUduLXFkQUpJVklzODRVcmxXMmdSemJFWHRDeGNFbGZWcFhKQjNQbXNVUldCS1RsQzlSRXVkSWNDaHpMbF9mbkRWZXB2emRwSGRjTUh2aXZ2NU5NQ2lXRUdLQVRINHZvZ3NOVm9UMUd0dlNnR0dWSVlpSF9WNTFDQVVTYm1nLV9mQW1CV1pZWDNRY3h1RkRNU05HWmfSAcwBQVVfeXFMTnI1YkFmTE5YbkVnZHlmQVZQWVlheTMxVDk3MzRJRndmZXR0UURIblc1RzRaeXNHN3Jzd3VQRzF0ampleHdNRWZvNDZ4Vy1XQkxOZVVxQzFHZ0otbHZMVUtEaFB4UXczN2JPTHVPd3g5RzVsdmp2aUZyWmNaZ1JXVEpzVmN1SVBiVEthWTR3VzYtWGU4QVVBelpzd0tFZUswWUN1UENmQk5VdmlacGJCT3JFWTR5bGR5TXFzM2h4SExIa2Y0eGdCUlpoWmFZ?oc=5",
-     "published": "2026-12-31T04:19:55+00:00",
-     "score": 0.788,
-     "source": "Grok",
-     "title": "Did SpaceX use Claude to train Grok? Inside the AI feud hitting Musk\u2019s stock - The Financial Express",
+     "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
      "topics": [
       "ai",
       "money"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEQ3U1ZybUdnVUxpWnFJSXpXVjJiMFZaMG9xZGgzMVUtRnYyMGJ1TlJxZ2JBRkpDWS1mcFl1YzhRWmY4aWhic2pWcGNTcW9vZHVhNFV6Ykd4ZFM0Ynp5VkNseG5PY0t6QW5fM1MxbHJ2Ujlybmg1R2tsTDl6ZEdZR3lJbllRdGs2dmV5YXRwS1lJZmozbjA3Um5KaXliNTRmN1lKRFRwbGR2QlFlZ21DTENodmgtS1l2LXRjSExWN0lrOUpEaTU4RjdDMjJyQjMzanFqVm5IalI?oc=5",
+     "published": "2026-12-31T15:28:45+00:00",
+     "score": 0.881,
+     "source": "Grok",
+     "title": "Elon Musk Cuts Off Anthropic's AI at SpaceX and Tesla After Grok Training Dispute - TradingView",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yN2R4N3JwWmM4Tmd2UnBVZldyTjB3VFRWSlczX0tNRFZkR1MzRm1NMHpjQXNkcXlGZWZONXU4TDNCcml0M3ljNG84Q2p5emNXbDBja3prNkdHTHREZnNuZVY2cnlkTy1aeks1LWZZcDZmcUZLcEI5bg?oc=5",
+     "published": "2026-12-31T14:55:30+00:00",
+     "score": 0.866,
+     "source": "Grok",
+     "title": "Musk opens Grok 5 beta to select users, claims lead on engineering tests - Cryptopolitan",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSl8tZWwwcnFtRW1ZSUx4Ry12NHdhbS1JNXlTR3ZoTnQyWE9BaDRCMDdUbFpxQ3Vxc3k2Z1hmU1NUWDNIc21FQ19rWkt5anUyZS1GN2JOX3Nmbmk3blluUjhPbDQ4eXlBMXdLY3J6ZDB2SEQ3cy0wVF9OVDhWdWN0MGkxSmRjczd3UlE?oc=5",
+     "published": "2026-12-31T14:14:45+00:00",
+     "score": 0.847,
+     "source": "Grok",
+     "title": "Musk says he cut off Claude at SpaceX over data dispute - Antigua News",
+     "topics": []
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRHBNaVNodk5ZTWtoRU1GVFp1UDFteVloNGlVR21hbGxxYzlMZVFzQUxFdk03QnN4aFl1RW5qQ0dDRDFIWkRnZDZSeG13QjFKb3YwZ1dtanpCT2doekRVeHNmTVV3MUFWWHJ6WDFCR1JIR2NiWEEta3RnS1lKQzJWOVRmVWdoYlpuTFBWY1paRTZ3Szd4UW9HeEE1WVR0YUt5TlZkVENvQTNaU2tNaVRTU2tJV2ZaX0Jxa0dxNU5VSW93S1ZNbkRNRTU4cjdpdVlxSUwyZldCOFEtbFVaYVFjWFlQM1VWdzhiekdodFJJb9IB9AFBVV95cUxONTR4TEc0ZFdMNUF3TlhTYkJpR2dKMEZTdGxadmdMcDZYbHlfNEFzWjRQdC02LXVSNGR6NDAxYTBSQjFPOWFTWVc3c1FJV3ZoYXRSSjlEcmI2Z1RTMS00N1FTUEk3UmVVZ21RQUpWT1ROWDgtbFBNTkxYcDNRamhaYXEwZzM4SG9pSGduSkNzSEtYQzdMV1o2dDZpYkxqRnNhZ09ucVZ6V2VtZDRtdGFpY19ZT2hFNGxKb29OV3lJcnM0R09fNVhrb2tSbWxyTGJpSHpKckJpX3RoeXhSaWhXOUdKYlk3c3BoYU1SLVhHOEtUQkw1?oc=5",
+     "published": "2026-12-31T14:12:57+00:00",
+     "score": 0.846,
+     "source": "Grok",
+     "title": "Did Elon Musk\u2019s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla\u2019s Anthropic deal - Livemint",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
+     "published": "2026-12-31T13:32:45+00:00",
+     "score": 0.828,
+     "source": "Grok",
+     "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026) - Fello AI",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2ZvZDQyaXdiUGRQc1hhTGoyMGo1U2lMVEljazB5MjY3SnR0S1ViWFlNWjR5NWhITTI2RFB1SlpsNGR0X3kzMVNYaUt4Y0hXSVlWa0s3LTh4Y295dmJ0eUlZc3lFT0YyM1JCYTZ4N2IwUDdUdVA5SUpfMS1OSWV2dGxKZm4xaVRSeGtTdmJla2RIM1RBUUV4Sm54R0hrdG5GWWdyYmkyZkJKNFFZOVdkTHJjN3dKc1haNldOcEFmVmI?oc=5",
+     "published": "2026-12-31T13:20:21+00:00",
+     "score": 0.822,
+     "source": "Grok",
+     "title": "Elon Musk Challenges Grok AI Training Claims As SpaceX Unveils Grok 5 Beta - Crowdfund Insider",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVFlUFV2dWttbFpNRG1KaEx2LW9hSDNEOW9GYnZqT1hoZ2swV1BzV0lwTTMwRGxFaHRXWTB5c2ozcWl1OV9wTzQtc0FEQ2NVMHhPOVdqVk1VMEpOZThnLU9KWVdULW91MkhHVWFuSXJMRlQtcjdfcmJzTTRfeE5IdUhCM1gxVUMxaTQ5TGdWNV9sLXlCNzcwT1JFazUxU040aU5lNkV5UTdmMU5iNWRmRVduX1pxUQ?oc=5",
+     "published": "2026-12-31T12:37:32+00:00",
+     "score": 0.802,
+     "source": "Grok",
+     "title": "Musk hits back at SpaceX secretly using Claude to train Grok report: 'Half-truths' - Invezz",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RcEtXRFZkZ0l6dk1pOGZuU0RFdzhrNFdJc3ZodFBsU0ptWExHZHh4QTd2OVR4a2dWUGJkMHJZVTlUbWNyQThiRkVPVmY0UWFPZG5rdnJUcw?oc=5",
+     "published": "2026-12-31T12:34:23+00:00",
+     "score": 0.801,
+     "source": "Grok",
+     "title": "Is Grok Based on Claude? What the Distillation Report Shows - Fello AI",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMmJNdl95MUplR0FrLWJraFBBb1FJc1hlZTJ3RTByRWluTUNtaGxXSnhyR2ZQb2oxcVF0UmpRd1VyZ2tEcExmSUp4ZklFYWtZWHFYWDZwa2p0TGdCOFFicHJ1cEVqM1BPTEpVcTluRE9LTUNtR0dwZzZFalFFakpjU25wai1wbmxsUF9hU1dLWi1FVkN4?oc=5",
+     "published": "2026-12-31T12:28:43+00:00",
+     "score": 0.798,
+     "source": "Grok",
+     "title": "Musk Says Grok 5 Beta Is Open to a Select Group of Users - The Defiant",
+     "topics": [
+      "ai"
+     ]
+    },
+    {
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOElsTHhkRGpvZ0NHVEMxY3RVZmRDczBPOWplekJENEpRdzFkMS1saHExTExwM09EQkx2dDRDdC16aEFYWGtIVk16RE5HS0lGbElrUy1IbndidWpJbUl0WWVIUW1CeEJobmNkS2RabTBoUGVuNkFfd2o4TlAyMG13d3N3SnFvZkNMUVc5X1EyTzItdzdQLWNDSW5OQS0?oc=5",
+     "published": "2026-12-31T12:01:45+00:00",
+     "score": 0.785,
+     "source": "Grok",
+     "title": "Musk's SpaceX used Claude to train Grok for a year, NYT reports - Dealroom",
+     "topics": [
+      "ai"
      ]
     }
    ]
   }
  },
- "fetched_at": "2026-12-31T11:58:35.624951+00:00"
+ "fetched_at": "2026-12-31T19:45:10.535408+00:00"
 }
