@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 157,
+  "times_seen": 158,
   "outlets": [
    "Autonomy",
    "Production"
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 155,
+  "times_seen": 156,
   "outlets": [
    "Optimus",
    "Humanoids"
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 139,
+  "times_seen": 140,
   "outlets": [
    "Optimus"
   ]
@@ -99,7 +99,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 128,
+  "times_seen": 129,
   "outlets": [
    "Humanoids",
    "Optimus",
@@ -142,7 +142,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 39,
+  "times_seen": 40,
   "outlets": [
    "TSLA"
   ]
@@ -163,7 +163,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 47,
+  "times_seen": 48,
   "outlets": [
    "Starship"
   ]
@@ -184,7 +184,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 46,
+  "times_seen": 47,
   "outlets": [
    "Starship"
   ]
@@ -204,7 +204,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 10,
+  "times_seen": 11,
   "outlets": [
    "Starlink"
   ]
@@ -224,7 +224,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 5,
+  "times_seen": 6,
   "outlets": [
    "TSLA"
   ]
@@ -244,7 +244,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Optimus"
   ]
@@ -265,7 +265,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Optimus Features"
   ]
@@ -347,7 +347,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-01",
-  "times_seen": 1,
+  "times_seen": 2,
   "outlets": [
    "Starlink"
   ]
@@ -373,6 +373,88 @@
   ]
  },
  {
+  "statement": "NASA Administrator Isaacman hopes to see SpaceX's Starship fuel transfer test 'as early in 2027 as possible' - Starlust.org",
+  "entity": "SpaceX",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Starship",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDFBNXRzZm9qcUZfRGJZM01ITG1udEZ1UWF1Vm5lZVgxbkpYVlVxT3FmN09KYWM1MTk4R1FtWm01QTZQeXRBcVNkaUNMY0xFTF91RXRDMHNod0czUmxXUEhpY2h5SFBBcjRSQTlGclRIanJHM0ZlM29vbVFSQW1ST1VHbEU4MUt6X1FTdzBvYm5CVWZUdUo5dXJNWkt4enJ4elY0SDlsNmZITGlXNFpkQXBIcEV5bnk3b3c?oc=5",
+  "first_seen": "2026-12-30",
+  "topics": [
+   "starship"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-01",
+  "times_seen": 5,
+  "outlets": [
+   "Starship"
+  ]
+ },
+ {
+  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
+  "entity": "Tesla",
+  "horizon_phrase": "This Month",
+  "horizon": "2026-12-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
+  "first_seen": "2026-12-05",
+  "topics": [
+   "autonomy",
+   "production"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-01",
+  "times_seen": 68,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "Tesla FSD Not Allowed on Austrian Roads Despite EU Approval Due in January - Electric Vehicles",
+  "entity": "Tesla",
+  "horizon_phrase": "in January",
+  "horizon": "2027-01-31",
+  "horizon_precision": "month",
+  "quantity": null,
+  "source": "Autonomy",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbU41RFRodURpODJvNlhCeDRnY2ZNMWUwWmJHVEUxQTRtSl93UHlkYlozelZWOU9LaEhxc09KVW9BNnZlR3Fpbjg5ai0yRjlJMkVmWDNJYms3elVXUlV0N2IwM3N4UkVRcnk0akMteDhrTWo4cEZVZzM3UFZ3aFJfU2szWDllbTVHY2FkVjRKNzNuWVdXVjBGTWxLMTV2LVBNTHh2a1U4Y01zTzFUMzE0?oc=5",
+  "first_seen": "2027-01-01",
+  "topics": [
+   "autonomy",
+   "regulatory"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-01",
+  "times_seen": 1,
+  "outlets": [
+   "Autonomy"
+  ]
+ },
+ {
+  "statement": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year - 24/7 Wall St.",
+  "entity": "Musk",
+  "horizon_phrase": "This Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Musk",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU0x0MURjb2h6Q2p6NmFqWmY1RkpuYktBNFVNb2kzd3pwSGl1X1AwdF9weDNPWFFwcWFFcXdxRDc4RHpmdjlQdUxPWmNqU3MwRDJMMi1IOS1YbkFudVhsNkVoS0dTYzlSM1MtV2VSYnY2WFVuWnBlOXVEZjlRRGdtaE1XdHY4Ym5Ca0Zia0J1OUp2RnVLZjhpc3hySTlha3BmWm5VeWsyaGRtZnJzaW8ybDBMZjgyTzZaZ2d3d19TbUp1M1Z0QW1FTGZiRzZKaWF3TnlIU2N2RDBRSktoYVRCaGZpQVdKakx3VlJndUY4MDhiWERudzJObGlsSTJ6WUE5aWNMZkhkODc?oc=5",
+  "first_seen": "2027-01-01",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-01",
+  "times_seen": 1,
+  "outlets": [
+   "Musk"
+  ]
+ },
+ {
   "statement": "Tesla will start selling Optimus robots in 2027 - ukrmedia.news",
   "entity": "Tesla",
   "horizon_phrase": "in 2027",
@@ -391,26 +473,6 @@
   "outlets": [
    "Optimus",
    "Optimus Features"
-  ]
- },
- {
-  "statement": "NASA Administrator Isaacman hopes to see SpaceX's Starship fuel transfer test 'as early in 2027 as possible' - Starlust.org",
-  "entity": "SpaceX",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Starship",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDFBNXRzZm9qcUZfRGJZM01ITG1udEZ1UWF1Vm5lZVgxbkpYVlVxT3FmN09KYWM1MTk4R1FtWm01QTZQeXRBcVNkaUNMY0xFTF91RXRDMHNod0czUmxXUEhpY2h5SFBBcjRSQTlGclRIanJHM0ZlM29vbVFSQW1ST1VHbEU4MUt6X1FTdzBvYm5CVWZUdUo5dXJNWkt4enJ4elY0SDlsNmZITGlXNFpkQXBIcEV5bnk3b3c?oc=5",
-  "first_seen": "2026-12-30",
-  "topics": [
-   "starship"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-31",
-  "times_seen": 4,
-  "outlets": [
-   "Starship"
   ]
  },
  {
@@ -617,27 +679,6 @@
   "times_seen": 14,
   "outlets": [
    "Production"
-  ]
- },
- {
-  "statement": "Tesla Cybercab Deliveries Will Start Later This Month, but There\u2019s Just One Thing Not Yet Done - Car and Driver",
-  "entity": "Tesla",
-  "horizon_phrase": "This Month",
-  "horizon": "2026-12-31",
-  "horizon_precision": "month",
-  "quantity": null,
-  "source": "Autonomy",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEVwQ29iXzQzN3ZKdUtyQXYwSkZwRTlfNXVlTlBRNHdCY3dJbGk2b0RINDRKdUxaUnFiS1pna3lJU1JEVllyQWN6aDE5Ui1RcVFEVTN5R1c4Q1k1dmgyNzZ5RU9WOXZtd0NMTngyOTFpNUhVYXVRVnBsOVlEMDE0Mkc4dkNiOHFNMHl0SQ?oc=5",
-  "first_seen": "2026-12-05",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-12-29",
-  "times_seen": 67,
-  "outlets": [
-   "Autonomy"
   ]
  },
  {
@@ -2389,47 +2430,6 @@
   "quantity": null,
   "source": "Production",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGhlQldhMTI4UUhTbFlyT1FGSnEzRWl0ODVGSVlNV2hRamtjLWozOThackpjcE5ETS0zMXNyX1dWV3FfMHF3eEhYT1V4UGtObWlkUWtXVFpTNUxONnRFS2x2bmdIM2pLVXh6X2JhVERjbUR4WmxpNVhTNEx1a2xwMThZYw?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-11-06",
-  "times_seen": 1,
-  "outlets": [
-   "Production"
-  ]
- },
- {
-  "statement": "Elon Musk Announces Tesla Will Discontinue Cybertruck Production After 9 Months \u2013 He Says, \u201cTesla Will Wind Down Cybertruck Production In The Middle Of Next Year To Make Room For Cybercab Production\u201d - Torque News",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzFnTTlwdlBGQUZkMnJHZWZpMGFudi1tNGhaYUVkQjQ4WHRfRGdFTEtIUVpxelZfQ1NPSG4yMDVYdTlCZjFXc0Y4WTdYN3lKSW1ETlhReUFDWi0wNVZfeWxRRWlSSG5wQ1BybXhXd3F6RldROHZiVFlsVnNEcHlPOHZudGlPNGhfV08zZ2x5Q3pUdGp4ckZ3MUdEdDF2ZHFoM04ydktzdmNlSVR2MG83aWMxUHd0cms0SklhTWFYX0JldjhF?oc=5",
-  "first_seen": "2026-11-06",
-  "topics": [
-   "autonomy",
-   "production"
-  ],
-  "primary": false,
-  "last_seen": "2026-11-06",
-  "times_seen": 1,
-  "outlets": [
-   "Production"
-  ]
- },
- {
-  "statement": "Tesla to wind down Cybertruck production at Texas gigafactory next year, Musk says - marketscreener.com",
-  "entity": "Tesla",
-  "horizon_phrase": "next year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Production",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVpnTEZWYlBVbEhieGFWM1hsMk43Q0NlY1UzTExvQ0hSNHN3Nm5Pb2taZElBR0Q3NzRtVk15TDhjNE9nS2hzZG1KVllJbUdBdm8tSjA3Y0tQZkwtd3J4cDJUbHZhU25DcFVnMnNGckZDTmxOYkxkRWI4Q2VNbGo2TWdRT3d3NWFmYUZzbXR2UUg5RlRYR1F5T1NJRDlaRHU1dUU4OEhPc3JkYTJPcXMwMmI0WHB5Z3RRLWdIQWNEa0c1WmhJQ1VJSjVKZmtjQXM?oc=5",
   "first_seen": "2026-11-06",
   "topics": [
    "production"

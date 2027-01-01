@@ -5,10 +5,10 @@
    "added": [
     10,
     121,
-    537,
-    1393,
+    536,
+    1388,
     1776,
-    1845,
+    1842,
     3132,
     2345
    ],
@@ -16,12 +16,12 @@
    "cumulative": [
     10,
     131,
-    668,
-    2061,
-    3837,
-    5682,
-    8814,
-    11159
+    667,
+    2055,
+    3831,
+    5673,
+    8805,
+    11150
    ],
    "years": [
     2019,
@@ -35,7 +35,7 @@
    ]
   },
   "group": "starlink",
-  "in_orbit": 11159,
+  "in_orbit": 11150,
   "shells": [
    {
     "count": 3834,
@@ -50,27 +50,27 @@
     "shell": "~450 km / 97\u00b0"
    },
    {
-    "count": 864,
+    "count": 866,
     "shell": "~450 km / 70\u00b0"
    },
    {
-    "count": 735,
+    "count": 731,
     "shell": "~350 km / 53\u00b0"
    },
    {
-    "count": 360,
+    "count": 361,
     "shell": "~350 km / 43\u00b0"
    },
    {
-    "count": 201,
+    "count": 198,
     "shell": "~400 km / 53\u00b0"
    },
    {
-    "count": 117,
+    "count": 121,
     "shell": "~300 km / 53\u00b0"
    }
   ],
   "shells_caveat": "Altitude is derived from mean motion assuming a circular orbit, good to about +/-10 km, and grouped into 50 km bands. Counts are of the current fleet, not of any historical shell population."
  },
- "fetched_at": "2026-12-31T19:45:20.583581+00:00"
+ "fetched_at": "2027-01-01T09:26:07.889609+00:00"
 }
