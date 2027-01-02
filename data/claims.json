@@ -15,7 +15,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 160,
+  "times_seen": 161,
   "outlets": [
    "Autonomy",
    "Production"
@@ -36,7 +36,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 234,
+  "times_seen": 235,
   "outlets": [
    "SPCX",
    "TSLA",
@@ -58,7 +58,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 42,
+  "times_seen": 43,
   "outlets": [
    "TSLA"
   ]
@@ -79,7 +79,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 50,
+  "times_seen": 51,
   "outlets": [
    "Starship"
   ]
@@ -100,7 +100,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 49,
+  "times_seen": 50,
   "outlets": [
    "Starship"
   ]
@@ -201,7 +201,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 32,
+  "times_seen": 33,
   "outlets": [
    "Musk"
   ]
@@ -221,7 +221,7 @@
   ],
   "primary": false,
   "last_seen": "2027-01-02",
-  "times_seen": 4,
+  "times_seen": 5,
   "outlets": [
    "Starlink"
   ]
@@ -245,6 +245,49 @@
   "times_seen": 3,
   "outlets": [
    "Autonomy"
+  ]
+ },
+ {
+  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
+  "entity": "Musk",
+  "horizon_phrase": "Next Year",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "Humanoids",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
+  "first_seen": "2026-10-22",
+  "topics": [
+   "optimus"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-02",
+  "times_seen": 130,
+  "outlets": [
+   "Humanoids",
+   "Optimus",
+   "TSLA"
+  ]
+ },
+ {
+  "statement": "Elon Musk Pledges $10.5 Billion in SpaceX Shares to \u2018Every Kid in America\u2019 in 2027 - Yahoo Finance",
+  "entity": "Musk",
+  "horizon_phrase": "in 2027",
+  "horizon": "2027-12-31",
+  "horizon_precision": "year",
+  "quantity": null,
+  "source": "SPCX",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjFkcGJrRnh6WVpOaW50a1R4YTRaUkp2anJ6TXFMN1VJQ1hfMWVEZEV4cnF0RUF0RHJIR1FMci00NlFtdmlKUWU2bzhnMXdkV1FjS3l0VnJKWkxsQmFmOXdjWlNYRVVUZlY2MHNYQ2l1SzBKVnRlMDhDNXZrcUprX2VCUjRHUEVTOUxqWkdBVFM?oc=5",
+  "first_seen": "2026-10-19",
+  "topics": [
+   "money"
+  ],
+  "primary": false,
+  "last_seen": "2027-01-02",
+  "times_seen": 21,
+  "outlets": [
+   "SPCX",
+   "Musk"
   ]
  },
  {
@@ -289,28 +332,6 @@
   ]
  },
  {
-  "statement": "Musk Says Tesla Aims to Begin Humanoid Robot Sales Next Year - WSJ",
-  "entity": "Musk",
-  "horizon_phrase": "Next Year",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "Humanoids",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb09OVGpVM3FDM3I4RzJVTnVHcDk5c0Z5aHVEVS1BZ2RDRnVpQU13Yld0VTdWS0xBb3JGbWVzSHhZU0J0cVVUWjBlZWVNM3FDTGJOOWtFN2EwMTlkN1VmcjJSTDhiVnpYMFByX2c4RFhfd3pRSU0tSEhtcnlldGx1NU9GWGo3aVctSFRvTg?oc=5",
-  "first_seen": "2026-10-22",
-  "topics": [
-   "optimus"
-  ],
-  "primary": false,
-  "last_seen": "2027-01-01",
-  "times_seen": 129,
-  "outlets": [
-   "Humanoids",
-   "Optimus",
-   "TSLA"
-  ]
- },
- {
   "statement": "Tesla begins Optimus humanoid production with first deliveries slated by end of 2027 - Travel Tomorrow",
   "entity": "Tesla",
   "horizon_phrase": "by end of 2027",
@@ -350,27 +371,6 @@
   "times_seen": 5,
   "outlets": [
    "Optimus Features"
-  ]
- },
- {
-  "statement": "Elon Musk Pledges $10.5 Billion in SpaceX Shares to \u2018Every Kid in America\u2019 in 2027 - Yahoo Finance",
-  "entity": "Musk",
-  "horizon_phrase": "in 2027",
-  "horizon": "2027-12-31",
-  "horizon_precision": "year",
-  "quantity": null,
-  "source": "SPCX",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjFkcGJrRnh6WVpOaW50a1R4YTRaUkp2anJ6TXFMN1VJQ1hfMWVEZEV4cnF0RUF0RHJIR1FMci00NlFtdmlKUWU2bzhnMXdkV1FjS3l0VnJKWkxsQmFmOXdjWlNYRVVUZlY2MHNYQ2l1SzBKVnRlMDhDNXZrcUprX2VCUjRHUEVTOUxqWkdBVFM?oc=5",
-  "first_seen": "2026-10-19",
-  "topics": [
-   "money"
-  ],
-  "primary": false,
-  "last_seen": "2027-01-01",
-  "times_seen": 20,
-  "outlets": [
-   "SPCX",
-   "Musk"
   ]
  },
  {
